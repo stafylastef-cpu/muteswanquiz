@@ -1,0 +1,3090 @@
+[
+  {
+    "id": "wine-easy-01",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "What are the three standard UK pub glass measures for still wine?",
+    "options": [
+      "100 ml, 150 ml, and 200 ml",
+      "125 ml, 175 ml, and 250 ml",
+      "150 ml, 200 ml, and 275 ml",
+      "125 ml, 200 ml, and 330 ml"
+    ],
+    "correctIndex": 1,
+    "tip": "UK licensed premises must make the 125 ml small glass available by law, alongside 175 ml (medium) and 250 ml (large)."
+  },
+  {
+    "id": "wine-easy-02",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "A standard bottle of wine holds 750 ml. How many millilitres are in a half-bottle such as La Fleur d’Or Sauternes Half?",
+    "options": [
+      "250 ml",
+      "330 ml",
+      "375 ml",
+      "500 ml"
+    ],
+    "correctIndex": 2,
+    "tip": "A half-bottle holds 375 ml—exactly half of a standard 750 ml bottle, ideal for sharing a sweet dessert wine."
+  },
+  {
+    "id": "wine-easy-03",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which of these wines should be served well chilled (6–8°C)?",
+    "options": [
+      "Sparkling wine (Rotari / Franciacorta)",
+      "Full-bodied Cabernet Sauvignon",
+      "Aged Rioja Reserva",
+      "Rich Mendoza Malbec"
+    ],
+    "correctIndex": 0,
+    "tip": "Serving sparkling wine well chilled (6–8°C) keeps the bubbles fine, crisp, and lively."
+  },
+  {
+    "id": "wine-easy-04",
+    "type": "true-false",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "True or False: Sulphites are a declarable allergen in the UK, so wines containing more than 10 mg/L must carry \"Contains Sulphites\" on the label.",
+    "correctAnswer": true,
+    "tip": "True! Always check labels and allergen guidance when a guest mentions a sensitivity or allergy to sulphites."
+  },
+  {
+    "id": "wine-easy-05",
+    "type": "true-false",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "True or False: Every red wine on The Mute Swan menu should be warmed above 22°C before serving.",
+    "correctAnswer": false,
+    "tip": "False! Most reds taste best at cool cellar/room temperature (15–18°C), and light reds like Fresco di Masi shine slightly chilled (12–14°C)."
+  },
+  {
+    "id": "wine-easy-06",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which of these four Mute Swan by-the-glass wines is a WHITE wine rather than a red?",
+    "options": [
+      "Tormaresca Nèprica Primitivo",
+      "Norton Finca La Colonia Malbec",
+      "Vistamonte Barbera",
+      "Badet Clément Viognier"
+    ],
+    "correctIndex": 3,
+    "tip": "Badet Clément Viognier is an aromatic southern French white wine; Primitivo, Malbec, and Barbera are all red BTG pours."
+  },
+  {
+    "id": "wine-easy-07",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Select ALL wines below that are poured by the glass as RED wines at The Mute Swan:",
+    "options": [
+      "Tormaresca Nèprica Primitivo",
+      "Buitenverwachting Cabernet Sauvignon / Merlot",
+      "Fresco di Masi",
+      "Arcano Sauvignon Blanc"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "The Mute Swan’s five red BTG pours are Tormaresca Nèprica Primitivo, Norton Malbec, Buitenverwachting Cab/Merlot, Vistamonte Barbera, and Fresco di Masi."
+  },
+  {
+    "id": "wine-easy-08",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "A guest asks for a crisp, refreshing German white wine by the glass. Which Mute Swan pour should you serve?",
+    "options": [
+      "Picpoul",
+      "Arcano Sauvignon Blanc",
+      "Buitenverwachting Sauvignon Blanc",
+      "Weinhaus Riesling"
+    ],
+    "correctIndex": 3,
+    "tip": "Weinhaus Riesling is our German white by the glass, offering crisp citrus, green apple, and clean acidity."
+  },
+  {
+    "id": "wine-easy-09",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Match each wine service measure or format to its exact volume in millilitres:",
+    "pairs": [
+      {
+        "left": "Small UK glass of still wine",
+        "right": "125 ml"
+      },
+      {
+        "left": "Large UK glass of still wine",
+        "right": "250 ml"
+      },
+      {
+        "left": "Half-bottle (e.g. La Fleur d’Or Sauternes Half)",
+        "right": "375 ml"
+      }
+    ],
+    "tip": "Knowing 125 ml, 175 ml, 250 ml, 375 ml (half), and 750 ml (bottle) keeps pours and menu guidance spot-on."
+  },
+  {
+    "id": "wine-easy-10",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which of our five white wines by the glass is a crisp South African Sauvignon Blanc?",
+    "options": [
+      "Buitenverwachting Sauvignon Blanc",
+      "Arcano Sauvignon Blanc",
+      "Picpoul",
+      "Weinhaus Riesling"
+    ],
+    "correctIndex": 0,
+    "tip": "Buitenverwachting Sauvignon Blanc hails from Constantia, South Africa; Arcano Sauvignon Blanc is from Chile, Picpoul from France, and Weinhaus Riesling from Germany."
+  },
+  {
+    "id": "wine-easy-11",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which bold, blackcurrant-scented red grape gives structure and firm tannins to our Buitenverwachting red blend?",
+    "options": [
+      "Pinot Noir",
+      "Cabernet Sauvignon",
+      "Merlot",
+      "Barbera"
+    ],
+    "correctIndex": 1,
+    "tip": "Cabernet Sauvignon brings dark blackcurrant fruit and firm tannins, while Merlot softens the blend with ripe plum."
+  },
+  {
+    "id": "wine-easy-12",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "A guest wants a smooth, plummy red wine without heavy, drying tannins. Which classic grape fits best?",
+    "options": [
+      "Cabernet Sauvignon",
+      "Xinomavro",
+      "Merlot",
+      "Barbera"
+    ],
+    "correctIndex": 2,
+    "tip": "Merlot is celebrated for soft, rounded tannins and approachable plum and red-berry flavours."
+  },
+  {
+    "id": "wine-easy-13",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which deep-purple red grape—featured in Norton Finca La Colonia—is famous for ripe blackberry, plum, and velvety richness?",
+    "options": [
+      "Pinot Noir",
+      "Merlot",
+      "Barbera",
+      "Malbec"
+    ],
+    "correctIndex": 3,
+    "tip": "Malbec is Argentina’s flagship red grape, producing lush dark fruit and smooth tannins."
+  },
+  {
+    "id": "wine-easy-14",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which zesty white grape, poured by the glass from both Chile and South Africa on our list, is known for lime and gooseberry notes?",
+    "options": [
+      "Sauvignon Blanc",
+      "Chardonnay",
+      "Gewürztraminer",
+      "Pinot Grigio"
+    ],
+    "correctIndex": 0,
+    "tip": "Sauvignon Blanc is instantly recognisable for bright acidity, citrus zest, gooseberry, and herbaceous freshness."
+  },
+  {
+    "id": "wine-easy-15",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which highly aromatic white grape—bottled by Morandé in Chile on our list—is famous for lychee, rose petal, and gentle spice?",
+    "options": [
+      "Chardonnay",
+      "Pinot Grigio",
+      "Gewürztraminer",
+      "Sauvignon Blanc"
+    ],
+    "correctIndex": 2,
+    "tip": "Gewürztraminer (\"spice grape\") offers unmistakable floral rose-petal and tropical lychee aromas."
+  },
+  {
+    "id": "wine-easy-16",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which of these four grape varieties is a WHITE grape, whereas the other three are red grapes?",
+    "options": [
+      "Chardonnay",
+      "Pinot Noir",
+      "Syrah",
+      "Malbec"
+    ],
+    "correctIndex": 0,
+    "tip": "Chardonnay is the world’s most versatile white grape; Pinot Noir, Syrah, and Malbec are all dark-skinned red varieties."
+  },
+  {
+    "id": "wine-easy-17",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which of these four grape varieties is a RED grape, whereas the other three are white grapes?",
+    "options": [
+      "Riesling",
+      "Sauvignon Blanc",
+      "Pinot Noir",
+      "Muscat"
+    ],
+    "correctIndex": 2,
+    "tip": "Pinot Noir is a thin-skinned red grape famous for red cherry and strawberry notes; Riesling, Sauvignon Blanc, and Muscat are white varieties."
+  },
+  {
+    "id": "wine-easy-18",
+    "type": "true-false",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "True or False: Pinot Grigio (Italian) and Pinot Gris (French, as on Kooyong Pinot Gris) are actually the same grape variety.",
+    "correctAnswer": true,
+    "tip": "True! They are different language names for the same pinkish-grey grape, with Pinot Gris often made slightly richer than crisp Pinot Grigio."
+  },
+  {
+    "id": "wine-easy-19",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Select ALL grape varieties below that produce RED wines:",
+    "options": [
+      "Pinot Noir",
+      "Syrah",
+      "Riesling",
+      "Cabernet Sauvignon"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "Pinot Noir, Syrah, and Cabernet Sauvignon are red grapes; Riesling is an aromatic white grape."
+  },
+  {
+    "id": "wine-easy-20",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Select BOTH aromatic white grape varieties below that appear on The Mute Swan list in crisp dry or luscious sweet styles (such as Muré Alsace and Buitenverwachting 1769):",
+    "options": [
+      "Pinot Grigio",
+      "Riesling",
+      "Muscat",
+      "Picpoul"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "tip": "Riesling and Muscat are famously aromatic white grapes (floral, stone fruit, citrus), whereas Pinot Grigio and Picpoul are lighter, crisp, neutral-citrus whites."
+  },
+  {
+    "id": "wine-easy-21",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Match each core grape variety to its classic wine profile:",
+    "pairs": [
+      {
+        "left": "Pinot Noir",
+        "right": "Lighter-bodied red with cherry and strawberry fruit"
+      },
+      {
+        "left": "Syrah",
+        "right": "Full-bodied dark red with black pepper and blackberry"
+      },
+      {
+        "left": "Chardonnay",
+        "right": "White wine ranging from crisp unoaked to rich and creamy"
+      }
+    ],
+    "tip": "Matching body and flavour cues helps guests choose between light reds, bold peppery reds, and textured whites."
+  },
+  {
+    "id": "wine-easy-22",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Château Ksara Le Prieuré Rouge is one of the most distinctive reds on our list. Which country does it come from?",
+    "options": [
+      "Greece",
+      "Lebanon",
+      "Spain",
+      "Portugal"
+    ],
+    "correctIndex": 1,
+    "tip": "Château Ksara is produced in Lebanon’s Bekaa Valley, one of the oldest winemaking regions in the world."
+  },
+  {
+    "id": "wine-easy-23",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Norton Finca La Colonia Malbec comes from Mendoza. In which country is Mendoza located?",
+    "options": [
+      "Chile",
+      "Spain",
+      "South Africa",
+      "Argentina"
+    ],
+    "correctIndex": 3,
+    "tip": "Mendoza sits in the foothills of the Andes in Argentina and is the country’s heartland for Malbec."
+  },
+  {
+    "id": "wine-easy-24",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Dog Point Chardonnay comes from Marlborough, a world-famous wine region in which country?",
+    "options": [
+      "New Zealand",
+      "Australia",
+      "United States",
+      "South Africa"
+    ],
+    "correctIndex": 0,
+    "tip": "Marlborough sits at the top of New Zealand’s South Island and is famed for bright, concentrated white wines."
+  },
+  {
+    "id": "wine-easy-25",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Kooyong Pinot Gris is produced on the cool-climate Mornington Peninsula in which country?",
+    "options": [
+      "New Zealand",
+      "Chile",
+      "Australia",
+      "Germany"
+    ],
+    "correctIndex": 2,
+    "tip": "Mornington Peninsula lies just south of Melbourne in Victoria, Australia."
+  },
+  {
+    "id": "wine-easy-26",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Thymiopoulos Xinomavro is crafted in the mountain town of Naoussa. Which country is it from?",
+    "options": [
+      "Italy",
+      "Greece",
+      "Lebanon",
+      "Portugal"
+    ],
+    "correctIndex": 1,
+    "tip": "Naoussa in northern Greece is the spiritual home of Xinomavro, known for red fruit, savoury herbs, and lively structure."
+  },
+  {
+    "id": "wine-easy-27",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which of these wine-producing countries on our menu is a \"New World\" wine country rather than European \"Old World\"?",
+    "options": [
+      "France",
+      "Chile",
+      "Italy",
+      "Spain"
+    ],
+    "correctIndex": 1,
+    "tip": "Chile is a New World wine country alongside Argentina, South Africa, the USA, Australia, and New Zealand."
+  },
+  {
+    "id": "wine-easy-28",
+    "type": "true-false",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "True or False: Buena Vista Pinot Noir, Joel Gott 815 Cabernet Sauvignon, and Ridge Geyserville are all produced in California, USA.",
+    "correctAnswer": true,
+    "tip": "True! All three are Californian producers featured on The Mute Swan bottle list."
+  },
+  {
+    "id": "wine-easy-29",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Select ALL Southern Hemisphere countries represented on The Mute Swan wine list:",
+    "options": [
+      "South Africa (Buitenverwachting)",
+      "Chile (Arcano & Morandé)",
+      "Australia (Kooyong)",
+      "Germany (Weinhaus Riesling)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "South Africa, Chile, and Australia (plus Argentina and New Zealand) are Southern Hemisphere producers; Germany is in Europe."
+  },
+  {
+    "id": "wine-easy-30",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Match each European wine region on our list to its country:",
+    "pairs": [
+      {
+        "left": "Rioja & Ribera del Duero",
+        "right": "Spain"
+      },
+      {
+        "left": "Vinho Verde & Dão",
+        "right": "Portugal"
+      },
+      {
+        "left": "Bordeaux & Burgundy",
+        "right": "France"
+      }
+    ],
+    "tip": "Quick country recall helps orient guests scanning the bottle list by region name."
+  },
+  {
+    "id": "wine-easy-31",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Match each Mute Swan producer or wine to its home country:",
+    "pairs": [
+      {
+        "left": "Masi & Villa Antinori",
+        "right": "Italy"
+      },
+      {
+        "left": "Weinhaus Riesling",
+        "right": "Germany"
+      },
+      {
+        "left": "Château Ksara",
+        "right": "Lebanon"
+      }
+    ],
+    "tip": "The Mute Swan list spans 13 countries, from classic European estates like Masi and Antinori to Lebanon’s Château Ksara."
+  },
+  {
+    "id": "wine-easy-32",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "A guest orders Quinta da Lixa Vinho Verde and expects the wine to be green. What does \"Vinho Verde\" actually mean?",
+    "options": [
+      "Young, fresh wine released soon after harvest",
+      "White wine tinted green with vineyard herbs",
+      "Sweet fortified wine aged in emerald glass",
+      "Heavy oak-aged red wine"
+    ],
+    "correctIndex": 0,
+    "tip": "Literally \"green wine\" in Portuguese, Vinho Verde means youthful and fresh—the wine itself is pale straw-lemon in colour."
+  },
+  {
+    "id": "wine-easy-33",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Our list includes Impero \"Blanc de Pinot Noir\". What does that phrase on the label tell you?",
+    "options": [
+      "It is a crisp sparkling white from Champagne",
+      "It is a pale pink rosé made from Pinot Noir",
+      "It is a blend of Pinot Blanc and Pinot Noir",
+      "It is a white wine made from dark-skinned Pinot Noir grapes"
+    ],
+    "correctIndex": 3,
+    "tip": "\"Blanc de Pinot Noir\" literally means \"white from Pinot Noir\"—the dark grapes are pressed gently so no red pigment colours the juice."
+  },
+  {
+    "id": "wine-easy-34",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Tormaresca Calafuria is labelled \"Negroamaro Rosato\". What does the Italian word \"Rosato\" mean?",
+    "options": [
+      "Sweet dessert wine",
+      "Deeply oaked red wine",
+      "Rosé (pink) wine",
+      "Alcohol-free wine"
+    ],
+    "correctIndex": 2,
+    "tip": "\"Rosato\" is the Italian term for rosé wine—Calafuria is a crisp, pale pink rosé from Puglia."
+  },
+  {
+    "id": "wine-easy-35",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "If a guest orders La Fleur d’Or Sauternes at the end of a meal, what style of wine is it?",
+    "options": [
+      "A bone-dry sparkling aperitif",
+      "A rich, honeyed sweet dessert wine",
+      "A light, dry rosé",
+      "A smoky, full-bodied red"
+    ],
+    "correctIndex": 1,
+    "tip": "Sauternes from Bordeaux is one of the world’s classic sweet dessert wines, packed with apricot, marmalade, and honey notes."
+  },
+  {
+    "id": "wine-easy-36",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Muré Riesling Calcaires Jaunes is certified \"Organic\". What does organic winegrowing mean?",
+    "options": [
+      "Grapes are farmed without synthetic pesticides, herbicides, or artificial chemical fertilisers",
+      "The wine contains zero sulphites and must be drunk the day it is bottled",
+      "The wine is automatically certified vegan and skips all clarification",
+      "The grapes are picked exclusively from uncultivated wild forest vines"
+    ],
+    "correctIndex": 0,
+    "tip": "Organic certification focuses on natural vineyard management without synthetic chemicals, though organic wines still contain alcohol and natural sulphites."
+  },
+  {
+    "id": "wine-easy-37",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which of these four Mute Swan wines is a SPARKLING wine, rather than a still table wine?",
+    "options": [
+      "Mezzacorona Rotari Cuvée 28+",
+      "Picpoul",
+      "Arcano Sauvignon Blanc",
+      "Norton Finca La Colonia Malbec"
+    ],
+    "correctIndex": 0,
+    "tip": "Mezzacorona Rotari Cuvée 28+ is a traditional-method Italian sparkling wine from Trentino; the other three are still wines."
+  },
+  {
+    "id": "wine-easy-38",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which of these Mute Swan red wines is sold ONLY by the bottle, rather than in 125/175/250 ml by-the-glass pours?",
+    "options": [
+      "Tormaresca Nèprica Primitivo",
+      "Masi Costasera Amarone Classico",
+      "Vistamonte Barbera",
+      "Fresco di Masi"
+    ],
+    "correctIndex": 1,
+    "tip": "Masi Costasera Amarone Classico is a prestigious bottle-only red; Primitivo, Barbera, and Fresco di Masi are all on the Red BTG list."
+  },
+  {
+    "id": "wine-easy-39",
+    "type": "true-false",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "True or False: The label term \"Cuvée\" (seen on Rotari Cuvée 28+ and Franciacorta Cuvée Prestige) always means a wine tastes sweet.",
+    "correctAnswer": false,
+    "tip": "False! \"Cuvée\" simply refers to a specific blend or selected batch of wine—both Rotari Cuvée 28+ and Franciacorta Cuvée Prestige are crisp dry sparklers."
+  },
+  {
+    "id": "wine-easy-40",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Select BOTH Italian SPARKLING wines on The Mute Swan bottle list:",
+    "options": [
+      "Mezzacorona Rotari Cuvée 28+",
+      "La Fleur d’Or Sauternes Half",
+      "Ca’ del Bosco Franciacorta Cuvée Prestige Ed. 44",
+      "Tormaresca Calafuria Negroamaro Rosato"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "tip": "Rotari (Trentino) and Ca’ del Bosco Franciacorta (Lombardy) are our two sparkling bottles; Sauternes is sweet and Calafuria is a still rosé."
+  },
+  {
+    "id": "wine-easy-41",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Match each classic wine label term to its plain-English meaning:",
+    "pairs": [
+      {
+        "left": "Brut",
+        "right": "Crisp, dry sparkling wine"
+      },
+      {
+        "left": "Cuvée",
+        "right": "A selected blend or specific batch of wine"
+      },
+      {
+        "left": "Reserva",
+        "right": "Extended oak and bottle ageing (e.g. Spain)"
+      }
+    ],
+    "tip": "Knowing Brut (dry fizz), Cuvée (a selected blend), and Reserva (longer aged) helps you decode bottles quickly at the table."
+  },
+  {
+    "id": "wine-easy-42",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "During alcoholic fermentation, what do yeasts convert the natural sugars in grape juice into?",
+    "options": [
+      "Natural acidity and dark tannins",
+      "Alcohol and carbon dioxide (CO2)",
+      "Oak spice and vanilla aroma",
+      "Residual fructose and grape pigment"
+    ],
+    "correctIndex": 1,
+    "tip": "Yeast consumes grape sugar to produce ethyl alcohol and CO2 gas (which escapes for still wine or is trapped for sparkling wine)."
+  },
+  {
+    "id": "wine-easy-43",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Where does a red wine get its ruby colour and drying tannins from?",
+    "options": [
+      "Natural dark red pigment inside the grape flesh itself",
+      "Ageing white wine inside heavily charred oak barrels",
+      "Fermenting the clear juice in contact with dark grape skins",
+      "Blending crushed dark berries into the wine before bottling"
+    ],
+    "correctIndex": 2,
+    "tip": "Even most dark grapes have clear flesh and juice—colour and tannins are extracted from the skins during fermentation."
+  },
+  {
+    "id": "wine-easy-44",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "How is a dry rosé like Tormaresca Calafuria given its delicate pink colour?",
+    "options": [
+      "Blending equal parts red wine and white wine in the cellar",
+      "Using only pink-skinned grapes grown in cooler vineyards",
+      "Ageing young red wine in pale oak barrels until the colour fades",
+      "Dark grape skins stay in contact with the juice for only a few hours"
+    ],
+    "correctIndex": 3,
+    "tip": "Brief skin contact extracts just enough pigment for a pale salmon-pink hue without making the wine heavy or tannic."
+  },
+  {
+    "id": "wine-easy-45",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "What flavours and texture does ageing a wine in oak barrels commonly add?",
+    "options": [
+      "Sharp gooseberry acidity and crisp citrus zest",
+      "Natural sparkling bubbles trapped in the wood",
+      "Lighter alcohol strength and a thinner, paler body",
+      "Vanilla, toast, spice notes, and a rounder texture"
+    ],
+    "correctIndex": 3,
+    "tip": "Oak barrels impart warm notes like vanilla, cedar, toast, and baking spice while softening the wine through gentle oxygen exposure."
+  },
+  {
+    "id": "wine-easy-46",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Which tasting note typically comes from OAK BARREL AGEING rather than directly from fresh grapes?",
+    "options": [
+      "Fresh lemon zest",
+      "Crisp green apple",
+      "Toasted vanilla and cedar",
+      "Ripe gooseberry"
+    ],
+    "correctIndex": 2,
+    "tip": "Vanilla, toast, and cedar come from oak contact; citrus, green apple, and gooseberry are primary fruit aromas from the grape."
+  },
+  {
+    "id": "wine-easy-47",
+    "type": "true-false",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "True or False: The bubbles in sparkling wines like Rotari and Franciacorta come from natural carbon dioxide (CO2) trapped during a second fermentation.",
+    "correctAnswer": true,
+    "tip": "True! Sealing the wine during a second fermentation traps CO2 gas, which dissolves into the wine and forms fine bubbles when opened."
+  },
+  {
+    "id": "wine-easy-48",
+    "type": "true-false",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "True or False: White wine can ONLY be made from green- or yellow-skinned grapes—never from dark-skinned grapes.",
+    "correctAnswer": false,
+    "tip": "False! Because grape juice is naturally clear, pressing dark grapes quickly off their skins yields white wine—just like Impero Blanc de Pinot Noir."
+  },
+  {
+    "id": "wine-easy-49",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Select ALL statements below that accurately describe sweet dessert wines (such as La Fleur d’Or Sauternes or Buitenverwachting 1769 Muscat):",
+    "options": [
+      "They contain less residual sugar than bone-dry table wines",
+      "They retain natural grape sugar left unfermented in the wine",
+      "Refreshing natural acidity stops them tasting overly syrupy",
+      "They are commonly served in smaller measures or half-bottles with desserts or blue cheese"
+    ],
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "tip": "Great sweet wines balance rich residual grape sugar with bright acidity and pair brilliantly with fruit tarts or salty blue cheese."
+  },
+  {
+    "id": "wine-easy-50",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "easy",
+    "prompt": "Match each fundamental wine style to how it is made:",
+    "pairs": [
+      {
+        "left": "Red wine",
+        "right": "Fermented with dark grape skins for colour and tannin"
+      },
+      {
+        "left": "Rosé wine",
+        "right": "Brief skin contact gives a delicate pink hue"
+      },
+      {
+        "left": "Sparkling wine",
+        "right": "Second fermentation traps natural CO2 bubbles"
+      }
+    ],
+    "tip": "Skin contact time defines red versus rosé, while trapped CO2 from a second fermentation creates sparkling wine."
+  },
+  {
+    "id": "wine-medium-01",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "A guest orders a tomato-rich pasta or wood-fired pizza and wants a vibrant, lower-tannin red by the glass. Which Mute Swan wine fits best?",
+    "options": [
+      "Fresco di Masi (Rosso Verona)",
+      "Vistamonte Barbera",
+      "Tormaresca Nèprica Primitivo",
+      "Finca La Colonia Malbec, Norton"
+    ],
+    "correctIndex": 1,
+    "tip": "Vistamonte Barbera from Piedmont has bright natural acidity and juicy cherry fruit with low tannins—ideal for cutting through rich tomato sauces."
+  },
+  {
+    "id": "wine-medium-02",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Which white wine on The Mute Swan’s by-the-glass menu offers plush stone-fruit aromas of apricot and white peach—great with lightly spiced or creamy poultry dishes?",
+    "options": [
+      "Badet Clément Viognier Pays d’Oc",
+      "Weinhaus Riesling (Germany)",
+      "Buitenverwachting Sauvignon Blanc",
+      "Picpoul (Languedoc)"
+    ],
+    "correctIndex": 0,
+    "tip": "Viognier is fuller-bodied and fragrant with peach, apricot, and blossom, offering a rounder alternative to zesty Sauvignon Blanc."
+  },
+  {
+    "id": "wine-medium-03",
+    "type": "true-false",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "True or False: Light-bodied, low-tannin reds such as Duboeuf Fleurie La Madone and Buena Vista North Coast Pinot Noir taste fresher when served lightly chilled (around 12–14°C) rather than at warm room temperature.",
+    "correctAnswer": true,
+    "tip": "True! A brief cellar chill lifts bright red-berry aromatics and keeps light reds crisp instead of jammy or alcoholic."
+  },
+  {
+    "id": "wine-medium-04",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "A table orders fresh oysters, mussels, or crisp battered fish and chips and asks for a razor-sharp, citrusy white by the glass. Which Mute Swan pour is renowned for seafood?",
+    "options": [
+      "Badet Clément Viognier Pays d’Oc",
+      "Joel Gott Chardonnay",
+      "Picpoul (Languedoc)",
+      "Weinhaus Riesling (Germany)"
+    ],
+    "correctIndex": 2,
+    "tip": "Picpoul (\"lip-stinger\" in Occitan) grows near the Mediterranean coast and is prized for lemon-lime zest and sea-breeze salinity."
+  },
+  {
+    "id": "wine-medium-05",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "A table orders grilled ribeye steaks and wants a structured, full-bodied red bottle. Which of these four Mute Swan reds is the light-bodied, low-tannin odd one out better suited to roast chicken or charcuterie?",
+    "options": [
+      "Joel Gott 815 Cabernet Sauvignon",
+      "Prunotto Barbaresco",
+      "Norton Lote Negro Malbec / Cabernet Franc",
+      "Duboeuf Fleurie La Madone"
+    ],
+    "correctIndex": 3,
+    "tip": "Fleurie (Beaujolais Gamay) is silky, fragrant, and low in tannin; Joel Gott 815, Prunotto Barbaresco, and Norton Lote Negro bring bold structure for steak."
+  },
+  {
+    "id": "wine-medium-06",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Select ALL valid reasons a server might decant a bold red such as Joel Gott 815 Cabernet Sauvignon or Prunotto Barbaresco before serving:",
+    "options": [
+      "To soften firm tannins through gentle aeration",
+      "To help tightly wound aromas open up in the glass",
+      "To separate natural sediment from older or unfiltered bottles",
+      "To chill the red wine down to 6°C before pouring"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Decanting aerates young tannic reds and leaves sediment behind in mature bottles—it is never used to chill wine."
+  },
+  {
+    "id": "wine-medium-07",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "A guest wants a lush, warming, dark-fruited Italian red by the glass to match a grilled ribeye steak or slow-braised beef. Which BTG pour fits best?",
+    "options": [
+      "Vistamonte Barbera",
+      "Fresco di Masi",
+      "Buitenverwachting Cabernet / Merlot",
+      "Tormaresca Nèprica Primitivo"
+    ],
+    "correctIndex": 3,
+    "tip": "Primitivo from Puglia delivers generous blackberry, plum, and sweet spice flavours with supple richness for chargrilled steaks."
+  },
+  {
+    "id": "wine-medium-08",
+    "type": "true-false",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "True or False: Delicate, mature Burgundy Pinot Noirs like Tollot-Beaut Savigny-lès-Beaune should always be vigorously splash-decanted an hour before service.",
+    "correctAnswer": false,
+    "tip": "False! Fragile, aromatic Pinot Noir can lose delicate floral nuances with aggressive aeration; pour gently or decant briefly only for sediment."
+  },
+  {
+    "id": "wine-medium-09",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "A guest finishes dinner with blue cheese or an apricot tart and asks for our classic sweet Bordeaux wine served in a 375 ml half-bottle. Which wine do you bring?",
+    "options": [
+      "La Fleur d’Or Sauternes Half",
+      "Buitenverwachting 1769 Muscat",
+      "Mezzacorona Rotari Cuvée 28+",
+      "Charmes de Kirwan (Margaux)"
+    ],
+    "correctIndex": 0,
+    "tip": "La Fleur d’Or Sauternes comes in a 375 ml half-bottle and pairs classically with blue cheeses (like Stilton) and stone-fruit desserts."
+  },
+  {
+    "id": "wine-medium-10",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Match each Mute Swan white or rosé wine to the pub dish it pairs with best:",
+    "pairs": [
+      {
+        "left": "Tormaresca Calafuria Negroamaro Rosato",
+        "right": "Grilled prawns and Mediterranean salads"
+      },
+      {
+        "left": "Riesling Weinhaus (Germany)",
+        "right": "Spiced Asian dishes or crispy pork belly"
+      },
+      {
+        "left": "Buitenverwachting Sauvignon Blanc",
+        "right": "Goat’s cheese tart and green herb salads"
+      }
+    ],
+    "tip": "Crisp rosato shines with seafood, off-dry Riesling tames chilli heat, and zesty Sauvignon Blanc cuts cleanly through goat’s cheese."
+  },
+  {
+    "id": "wine-medium-11",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "When a guest orders Hamelin Chablis 1er Cru Vau Ligneau or Saint-Aubin, which single grape variety is in the bottle?",
+    "options": [
+      "Sauvignon Blanc",
+      "Aligoté",
+      "Chardonnay",
+      "Pinot Blanc"
+    ],
+    "correctIndex": 2,
+    "tip": "White Burgundy—from Chablis in the north to Saint-Aubin in the Côte de Beaune—is made from Chardonnay."
+  },
+  {
+    "id": "wine-medium-12",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Guests sometimes ask if Umani Ronchi Pecorino Vellodoro is flavoured with sheep’s cheese. What does \"Pecorino\" actually refer to on this wine label?",
+    "options": [
+      "A coastal DOC appellation in southern Marche",
+      "A native Italian white grape variety",
+      "A traditional blend of Pinot Grigio and Trebbiano",
+      "A sweet sparkling wine style made in Tuscany"
+    ],
+    "correctIndex": 1,
+    "tip": "Pecorino is an ancient native white grape of Marche and Abruzzo—its name links to shepherding routes, not cheese flavour."
+  },
+  {
+    "id": "wine-medium-13",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Decode each French place-named red on The Mute Swan list to its primary grape variety:",
+    "pairs": [
+      {
+        "left": "Duboeuf Fleurie La Madone",
+        "right": "Gamay"
+      },
+      {
+        "left": "Chinon Rouge (Loire)",
+        "right": "Cabernet Franc"
+      },
+      {
+        "left": "Ferraton Châteauneuf-du-Pape Le Parvis",
+        "right": "Grenache (with Syrah & Mourvèdre)"
+      }
+    ],
+    "tip": "Knowing that Fleurie is Gamay, Chinon is Cabernet Franc, and Châteauneuf-du-Pape is Grenache-led unlocks French lists."
+  },
+  {
+    "id": "wine-medium-14",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Decode each Italian place-named red on The Mute Swan list to its primary grape variety:",
+    "pairs": [
+      {
+        "left": "Prunotto Barbaresco",
+        "right": "Nebbiolo"
+      },
+      {
+        "left": "Umani Ronchi San Lorenzo Rosso Conero",
+        "right": "Montepulciano"
+      },
+      {
+        "left": "Morellino di Scansano",
+        "right": "Sangiovese"
+      }
+    ],
+    "tip": "Barbaresco is 100% Nebbiolo, Rosso Conero showcases Marche Montepulciano, and \"Morellino\" is coastal Tuscany’s name for Sangiovese."
+  },
+  {
+    "id": "wine-medium-15",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Three of these Mute Swan wines are made predominantly or entirely from Chardonnay—which one is NOT?",
+    "options": [
+      "Conde Valdemar Rioja Blanco",
+      "Mezzacorona Rotari Cuvée 28+",
+      "Dog Point Chardonnay",
+      "Antinori Castello della Sala Bramìto"
+    ],
+    "correctIndex": 0,
+    "tip": "Conde Valdemar Rioja Blanco is led by Viura (Macabeo); Rotari Cuvée 28+, Dog Point, and Antinori Bramìto are Chardonnay."
+  },
+  {
+    "id": "wine-medium-16",
+    "type": "true-false",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "True or False: Conde Valdemar Rioja Blanco is crafted predominantly from Viura (also known as Macabeo), Rioja’s classic white grape variety.",
+    "correctAnswer": true,
+    "tip": "True! Viura forms the backbone of Conde Valdemar Rioja Blanco, bringing orchard fruit, citrus freshness, and lees-aged texture."
+  },
+  {
+    "id": "wine-medium-17",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Which Spanish red grape variety leads both Fincas Valdemacuco Crianza (Ribera del Duero) and Conde Valdemar Rioja Reserva?",
+    "options": [
+      "Garnacha",
+      "Monastrell",
+      "Mencía",
+      "Tempranillo"
+    ],
+    "correctIndex": 3,
+    "tip": "Tempranillo (also known locally as Tinto Fino in Ribera del Duero) is Spain’s flagship noble red grape."
+  },
+  {
+    "id": "wine-medium-18",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Which black grape variety makes up Mánnara from Sicily on The Mute Swan red wine list?",
+    "options": [
+      "Syrah",
+      "Nero d’Avola",
+      "Primitivo",
+      "Nerello Mascalese"
+    ],
+    "correctIndex": 0,
+    "tip": "Mánnara Syrah thrives in sunny western Sicily, offering ripe blackberry, dark plum, and cracked black pepper."
+  },
+  {
+    "id": "wine-medium-19",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Three of these reds on our list are 100% Pinot Noir—which one is made from Gamay instead?",
+    "options": [
+      "Tollot-Beaut Savigny-lès-Beaune",
+      "Henri de Villamont Bourgogne Prestige",
+      "Duboeuf Fleurie La Madone",
+      "Buena Vista North Coast Red"
+    ],
+    "correctIndex": 2,
+    "tip": "Duboeuf Fleurie La Madone is a Cru Beaujolais made from Gamay; the other three are classic Pinot Noirs from Burgundy and California."
+  },
+  {
+    "id": "wine-medium-20",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Select ALL two grape varieties blended together in Norton Lote Negro from Argentina’s Uco Valley:",
+    "options": [
+      "Malbec",
+      "Primitivo",
+      "Cabernet Franc",
+      "Sangiovese"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "tip": "Norton Lote Negro pairs lush Uco Valley Malbec (~60%) with aromatic, structured Cabernet Franc (~40%)."
+  },
+  {
+    "id": "wine-medium-21",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Ridge Geyserville from Sonoma County is one of California’s benchmark heritage blends—which grape variety takes the lead role?",
+    "options": [
+      "Cabernet Sauvignon",
+      "Zinfandel",
+      "Pinot Noir",
+      "Merlot"
+    ],
+    "correctIndex": 1,
+    "tip": "Geyserville is a Zinfandel-led field blend supported by Carignane, Petite Sirah, and Alicante Bouschet/Mataro."
+  },
+  {
+    "id": "wine-medium-22",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Which renowned northern Greek appellation is home to Thymiopoulos Xinomavro?",
+    "options": [
+      "Santorini",
+      "Nemea",
+      "Naoussa",
+      "Drama"
+    ],
+    "correctIndex": 2,
+    "tip": "Naoussa in Macedonia is Xinomavro’s spiritual home, producing structured, aromatic reds often likened to Nebbiolo."
+  },
+  {
+    "id": "wine-medium-23",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Morandé Gewürztraminer on our white list is grown in which cool coastal Chilean valley?",
+    "options": [
+      "Uco Valley, Argentina",
+      "Maipo Valley, Chile",
+      "Colchagua Valley, Chile",
+      "Casablanca Valley, Chile"
+    ],
+    "correctIndex": 3,
+    "tip": "Pacific ocean fog keeps Chile’s Casablanca Valley cool—ideal for aromatic, crisp Gewürztraminer, Sauvignon Blanc, and Pinot Noir."
+  },
+  {
+    "id": "wine-medium-24",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Match each distinctive white wine on our list to its home wine region:",
+    "pairs": [
+      {
+        "left": "Casal Caeiro Albariño Sobre Lías",
+        "right": "Rías Baixas, Spain"
+      },
+      {
+        "left": "Muré Riesling Calcaires Jaunes",
+        "right": "Alsace, France"
+      },
+      {
+        "left": "Kooyong Pinot Gris",
+        "right": "Mornington Peninsula, Australia"
+      }
+    ],
+    "tip": "Cool coastal Rías Baixas, dry-climate Alsace, and maritime Mornington Peninsula each produce vivid, terroir-driven whites."
+  },
+  {
+    "id": "wine-medium-25",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Match each Italian producer on The Mute Swan wine list to its home region:",
+    "pairs": [
+      {
+        "left": "Pala Vermentino Soprasole",
+        "right": "Sardinia"
+      },
+      {
+        "left": "Tormaresca (Nèprica & Calafuria)",
+        "right": "Puglia"
+      },
+      {
+        "left": "Ca’ del Bosco Franciacorta",
+        "right": "Lombardy"
+      }
+    ],
+    "tip": "Pala is a Sardinian specialist, Tormaresca is Antinori’s estate in Puglia, and Franciacorta lies in Lombardy."
+  },
+  {
+    "id": "wine-medium-26",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Buitenverwachting—producer of our Cabernet/Merlot, Sauvignon Blanc, and 1769 Muscat—is located in which historic South African wine ward?",
+    "options": [
+      "Constantia",
+      "Stellenbosch",
+      "Franschhoek",
+      "Swartland"
+    ],
+    "correctIndex": 0,
+    "tip": "Constantia, just south of Cape Town, enjoys cool Atlantic ocean breezes ideal for crisp Sauvignon Blanc and historic sweet Muscat."
+  },
+  {
+    "id": "wine-medium-27",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Three of these Italian red wines hail from Piedmont in north-west Italy—which one comes from Veneto instead?",
+    "options": [
+      "Prunotto Barbaresco",
+      "Brolo Campofiorin Oro",
+      "Diego Morra Nebbiolo",
+      "Vistamonte Barbera"
+    ],
+    "correctIndex": 1,
+    "tip": "Masi Brolo Campofiorin Oro is a Veronese red from Veneto; Barbaresco, Diego Morra Nebbiolo, and Vistamonte Barbera are Piedmontese."
+  },
+  {
+    "id": "wine-medium-28",
+    "type": "true-false",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "True or False: Dog Point Chardonnay comes from Central Otago in New Zealand, while Morandé Gewürztraminer comes from Mendoza in Argentina.",
+    "correctAnswer": false,
+    "tip": "False! Dog Point is a benchmark Marlborough producer in New Zealand, and Morandé Gewürztraminer hails from Chile’s cool Casablanca Valley."
+  },
+  {
+    "id": "wine-medium-29",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Which Portuguese wine region produces Prunus Branco, a crisp mineral white blend led by the native Encruzado grape?",
+    "options": [
+      "Alentejo",
+      "Dão",
+      "Douro",
+      "Vinho Verde"
+    ],
+    "correctIndex": 1,
+    "tip": "Mountainous and granite-rich, Portugal’s Dão region produces vibrant, mineral white blends alongside Quinta da Lixa from Vinho Verde."
+  },
+  {
+    "id": "wine-medium-30",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Select ALL three place-named wines on The Mute Swan list that come from France:",
+    "options": [
+      "Hamelin Chablis 1er Cru Vau Ligneau",
+      "Ferraton Châteauneuf-du-Pape Le Parvis",
+      "Prunotto Barbaresco",
+      "Charmes de Kirwan"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "Chablis (Burgundy), Châteauneuf-du-Pape (Rhône), and Charmes de Kirwan (Margaux, Bordeaux) are French; Barbaresco comes from Piedmont, Italy."
+  },
+  {
+    "id": "wine-medium-31",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Which celebrated Left Bank Bordeaux appellation produces Charmes de Kirwan?",
+    "options": [
+      "Pauillac",
+      "Saint-Émilion",
+      "Saint-Julien",
+      "Margaux"
+    ],
+    "correctIndex": 3,
+    "tip": "Charmes de Kirwan is the second wine of Château Kirwan in Margaux, known for perfumed, supple Cabernet-led claret."
+  },
+  {
+    "id": "wine-medium-32",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "On Casal Caeiro Albariño Sobre Lías, what does the Spanish phrase \"Sobre Lías\" tell you about the wine?",
+    "options": [
+      "It was aged on its fine yeast lees",
+      "It was fermented in seasoned oak barrels",
+      "It was harvested late for riper fruit",
+      "It was fortified with neutral grape spirit"
+    ],
+    "correctIndex": 0,
+    "tip": "Ageing \"sobre lías\" (on the fine dead yeast lees) gives crisp Rías Baixas Albariño extra body, creamier mouthfeel, and savoury depth."
+  },
+  {
+    "id": "wine-medium-33",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Why do wines like Badet Clément Viognier and Cap au Sud Chardonnay carry the \"IGP Pays d’Oc\" label rather than a village AOC?",
+    "options": [
+      "It marks a stricter single-vineyard tier above village AOC",
+      "It certifies organic grape growing across southern France",
+      "It permits flexible varietal labelling across Languedoc",
+      "It indicates the wine is blended from imported bulk grapes"
+    ],
+    "correctIndex": 2,
+    "tip": "IGP Pays d’Oc covers the wider Languedoc-Roussillon region, letting producers label wines clearly by grape variety (like Viognier or Chardonnay) with broader blending freedom than village AOCs."
+  },
+  {
+    "id": "wine-medium-34",
+    "type": "true-false",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "True or False: In Italian wine classification, DOCG (such as Barbaresco, Chianti Classico Riserva, and Franciacorta) sits at a stricter, higher quality tier than DOC and IGT.",
+    "correctAnswer": true,
+    "tip": "True! DOCG (Denominazione di Origine Controllata e Garantita) enforces the tightest production rules and mandatory tasting checks."
+  },
+  {
+    "id": "wine-medium-35",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "On Villa Antinori Chianti Classico Riserva, what do the terms \"Classico\" and \"Riserva\" signify?",
+    "options": [
+      "Classico means old-vine fruit; Riserva means single-estate bottling",
+      "Classico means historic core zone; Riserva means extended ageing",
+      "Classico means 100% Sangiovese; Riserva means late-harvest grapes",
+      "Classico means sweet sparkling wine; Riserva means screwcap seal"
+    ],
+    "correctIndex": 1,
+    "tip": "Chianti Classico is the historic core zone between Florence and Siena, and Riserva requires longer cellar ageing (at least 24 months)."
+  },
+  {
+    "id": "wine-medium-36",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Select ALL true statements comparing Spanish ageing labels Crianza (e.g., Fincas Valdemacuco) and Reserva (e.g., Conde Valdemar Rioja):",
+    "options": [
+      "Reserva requires a longer minimum ageing period than Crianza",
+      "Crianza means the wine has never touched oak and is bottled immediately",
+      "Both indicate regulated minimum ageing times in oak and bottle before release",
+      "Reserva is a classification reserved exclusively for white wines"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "tip": "Spanish Crianza and Reserva denote legally enforced oak-and-bottle ageing tiers, with Reserva aged longer for extra spice and complexity."
+  },
+  {
+    "id": "wine-medium-37",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Three of these Italian red wines hold top DOCG status—which one is bottled as an IGT?",
+    "options": [
+      "Prunotto Barbaresco",
+      "Masi Costasera Amarone Classico",
+      "Fresco di Masi",
+      "Morellino di Scansano"
+    ],
+    "correctIndex": 2,
+    "tip": "Fresco di Masi is classified as Rosso Verona IGT; Barbaresco, Amarone della Valpolicella, and Morellino di Scansano are DOCG appellations."
+  },
+  {
+    "id": "wine-medium-38",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "What does \"1er Cru\" (Premier Cru) on Hamelin Chablis 1er Cru Vau Ligneau indicate?",
+    "options": [
+      "The highest top-tier vineyard rank in all of Burgundy",
+      "A regional wine tier ranked below village Chablis",
+      "A sparkling white wine fermented in pressurised tanks",
+      "A classified vineyard site ranked above village Chablis"
+    ],
+    "correctIndex": 3,
+    "tip": "In Burgundy, Premier Cru (1er Cru) sits between Village and Grand Cru, highlighting superior classified hillside vineyards (climats) like Vau Ligneau."
+  },
+  {
+    "id": "wine-medium-39",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "What does \"28+\" stand for on Mezzacorona Rotari Cuvée 28+ (Trentodoc)?",
+    "options": [
+      "28% Pinot Noir blended with local Chardonnay",
+      "At least 28 months of bottle ageing on yeast lees",
+      "A dosage of 28 grams per litre of added sugar",
+      "Grapes sourced from 28 different Italian regions"
+    ],
+    "correctIndex": 1,
+    "tip": "Rotari Cuvée 28+ matures on its lees in bottle for a minimum of 28 months, creating fine bubbles and brioche complexity."
+  },
+  {
+    "id": "wine-medium-40",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Which of these French wines carries a regional IGP label rather than a stricter AOC appellation?",
+    "options": [
+      "Cap au Sud Chardonnay",
+      "Tollot-Beaut Savigny-lès-Beaune",
+      "Ferraton Côtes du Rhône White",
+      "Charmes de Kirwan"
+    ],
+    "correctIndex": 0,
+    "tip": "Cap au Sud Chardonnay is IGP Pays d’Oc; Savigny-lès-Beaune, Côtes du Rhône, and Margaux are all AOC appellations."
+  },
+  {
+    "id": "wine-medium-41",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Select ALL accurate label facts about Ca’ del Bosco Franciacorta Cuvée Prestige Ed. 44:",
+    "options": [
+      "It is produced by the Charmat tank method like standard Prosecco",
+      "\"Ed. 44\" denotes the 44th edition blend crafted with reserve wines",
+      "Franciacorta holds Italy’s DOCG classification for traditional-method sparkling wine",
+      "It is a still sweet dessert wine from Sicily"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "tip": "Franciacorta is Lombardy’s flagship Metodo Classico DOCG sparkling wine, and Ed. 44 marks the 44th annual assemblage."
+  },
+  {
+    "id": "wine-medium-42",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "How does Masi Costasera Amarone Classico achieve its intense concentration, dried-fig richness, and velvety full body?",
+    "options": [
+      "By ageing the wine in charred oak for five full years",
+      "By fermenting late-harvest grapes frozen on the vine",
+      "By air-drying harvested grapes via Appassimento",
+      "By fortifying the red wine with clear Italian grappa"
+    ],
+    "correctIndex": 2,
+    "tip": "Appassimento air-dries Corvina, Rondinella, and Molinara grapes on bamboo racks (arele) for months, concentrating sugars and flavours before fermentation."
+  },
+  {
+    "id": "wine-medium-43",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "What winemaking approach defines Masi Brolo Campofiorin Oro, evolving from Masi’s celebrated Ripasso heritage?",
+    "options": [
+      "Re-fermenting young red wine with semi-dried grapes",
+      "Fermenting whole uncrushed bunches under carbon dioxide",
+      "Ageing finished Valpolicella in chestnut casks for six years",
+      "Pressing black grapes immediately with zero skin contact"
+    ],
+    "correctIndex": 0,
+    "tip": "Brolo Campofiorin Oro uses Masi’s double-fermentation method—re-fermenting young Veronese red wine with fresh semi-dried Appassimento grapes for plush richness between Valpolicella and Amarone."
+  },
+  {
+    "id": "wine-medium-44",
+    "type": "true-false",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "True or False: Both Mezzacorona Rotari Cuvée 28+ and Ca’ del Bosco Franciacorta get their bubbles from secondary fermentation in pressurised stainless-steel tanks (the Charmat method), just like Prosecco.",
+    "correctAnswer": false,
+    "tip": "False! Both Trentodoc and Franciacorta use Metodo Classico (Traditional Method)—secondary fermentation inside each individual bottle."
+  },
+  {
+    "id": "wine-medium-45",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "What natural vineyard phenomenon in Bordeaux concentrates the sugars and creates honeyed marmalade notes in La Fleur d’Or Sauternes?",
+    "options": [
+      "Deep winter frost freezing grapes on the vine",
+      "Late-autumn raisining under dry desert winds",
+      "Volcanic ash warming the vineyard overnight",
+      "Noble Rot (Botrytis cinerea) on ripe grapes"
+    ],
+    "correctIndex": 3,
+    "tip": "Morning river mists and warm afternoons encourage Botrytis cinerea (Noble Rot), which pierces grape skins and evaporates water, leaving intensely sweet juice with honey, saffron, and marmalade aromatics."
+  },
+  {
+    "id": "wine-medium-46",
+    "type": "true-false",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "True or False: Malolactic fermentation (MLF) softens sharp green-apple acidity into a rounder, creamier texture—common in oaked Chardonnays like Joel Gott.",
+    "correctAnswer": true,
+    "tip": "True! MLF converts tart malic acid into softer lactic acid, lending silky body and subtle buttery warmth to many oaked Chardonnays and nearly all red wines."
+  },
+  {
+    "id": "wine-medium-47",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "A guest prefers crisp, mineral Chardonnay without buttery oak. Comparing Hamelin Chablis 1er Cru Vau Ligneau with Joel Gott Chardonnay, how is Hamelin Chablis vinified and aged?",
+    "options": [
+      "Fermented in used French oak barrels with extended bâtonnage",
+      "Split evenly between new French oak barriques and steel tanks",
+      "Fermented and aged entirely in stainless-steel tanks",
+      "Matured for 24 months in heavily charred American oak casks"
+    ],
+    "correctIndex": 2,
+    "tip": "Domaine Hamelin vinifies and ages Vau Ligneau purely in stainless steel with zero oak to preserve razor-sharp citrus and chalky Chablis minerality."
+  },
+  {
+    "id": "wine-medium-48",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Three of these Mute Swan white wines are fermented and aged entirely without oak to keep them crisp and vibrant—which one uses oak barrel fermentation for a portion of its blend?",
+    "options": [
+      "Quinta da Lixa Vinho Verde Anjos de Portugal",
+      "Antinori Bramìto Chardonnay",
+      "Picpoul (Languedoc)",
+      "Umani Ronchi Pecorino Vellodoro"
+    ],
+    "correctIndex": 1,
+    "tip": "Antinori Castello della Sala Bramìto blends barrel-fermented Chardonnay with stainless-steel lots for creamy texture; the other three are strictly unoaked."
+  },
+  {
+    "id": "wine-medium-49",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Select ALL accurate winemaking traits of Fresco di Masi (Veneto) on our by-the-glass red list:",
+    "options": [
+      "Crafted from 100% organic grapes harvested during the coolest hours",
+      "Aged for 36 months in heavily toasted new oak barriques",
+      "Left unfiltered to preserve natural fruit purity",
+      "Zero wood ageing and a lighter, juicy, lower-alcohol profile"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "tip": "Fresco di Masi is Masi’s organic, unfiltered, zero-oak \"by subtraction\" wine—bright, fresh, and naturally lower in alcohol."
+  },
+  {
+    "id": "wine-medium-50",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "medium",
+    "prompt": "Match each Mute Swan wine to the signature winemaking process behind its style:",
+    "pairs": [
+      {
+        "left": "Masi Costasera Amarone Classico",
+        "right": "Appassimento (air-drying grapes before fermentation)"
+      },
+      {
+        "left": "Mezzacorona Rotari Cuvée 28+",
+        "right": "Metodo Classico (bottle fermentation on lees)"
+      },
+      {
+        "left": "La Fleur d’Or Sauternes Half",
+        "right": "Noble Rot (Botrytis cinerea concentrating sugars)"
+      }
+    ],
+    "tip": "Connecting key winemaking methods to specific bottles on our list helps you explain why premium wines taste—and cost—what they do."
+  },
+  {
+    "id": "wine-hard-01",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "A guest returns a freshly opened bottle of Villa Antinori Chianti Classico Riserva saying the wine smells of damp cardboard and stripped-out fruit. What caused this fault, and can decanting fix it?",
+    "options": [
+      "TCA cork taint; it is irreversible and requires a fresh bottle",
+      "Mild volatile sulphur reduction; swirling in a decanter will blow it off",
+      "Brettanomyces microbial spoilage; decanting for an hour opens the fruit",
+      "Harmless potassium tartrate crystals; chilling deeper restores the fruit"
+    ],
+    "correctIndex": 0,
+    "tip": "TCA (2,4,6-trichloroanisole) forms when airborne fungi react with chlorophenols in cork bark or winery wood; even tiny concentrations permanently mute fruit and cannot be decanted away."
+  },
+  {
+    "id": "wine-hard-02",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "An open by-the-glass bottle of Badet Clément Viognier has turned deep amber-gold and smells flat, nutty, and of bruised apples without sharp vinegar notes. Which fault has occurred?",
+    "options": [
+      "Volatile acidity from Acetobacter spoilage",
+      "Lightstrike from UV bar-fridge exposure",
+      "Premature or excessive oxidation",
+      "Harmless tartrate crystals from cold storage"
+    ],
+    "correctIndex": 2,
+    "tip": "Excess oxygen contact degrades fresh stone-fruit aromatics into acetaldehyde (bruised apple, stale sherry) and browns the wine’s colour—always reseal and chill BTG whites promptly."
+  },
+  {
+    "id": "wine-hard-03",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Upon opening a screwcapped white such as Dog Point Chardonnay, you notice a pungent whiff of struck match or boiled egg. What is the likeliest cause, and what should you try before rejecting the bottle?",
+    "options": [
+      "Elevated free sulphur dioxide; chill the bottle colder to mute it",
+      "Volatile sulphur reduction; swirl or decant briefly to aerate it",
+      "Early lightstrike spoilage; pour gently without swirling to spare it",
+      "TCA cork taint from the cap liner; discard the bottle immediately"
+    ],
+    "correctIndex": 1,
+    "tip": "Mild reductive sulphur notes (hydrogen sulphide or struck-match flintiness) often clear cleanly with a vigorous swirl or short decant, unlike irreversible TCA cork taint."
+  },
+  {
+    "id": "wine-hard-04",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "A bottle of red wine smells sharply of nail polish remover and cider vinegar on the nose. Which microbial wine fault is responsible?",
+    "options": [
+      "Tartrate crystal precipitation from cold cellaring",
+      "Brettanomyces yeast producing earthy ethyl phenols",
+      "Reductive mercaptans formed during long lees ageing",
+      "Volatile acidity (VA) from Acetobacter bacteria"
+    ],
+    "correctIndex": 3,
+    "tip": "Acetic acid bacteria (Acetobacter) thrive when oxygen meets wine, producing acetic acid (vinegar) and ethyl acetate (nail polish remover); high levels mean the bottle is faulty."
+  },
+  {
+    "id": "wine-hard-05",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "A guest notices a slight natural cloudiness in their glass of Fresco di Masi, one of The Mute Swan’s by-the-glass reds. How should a senior bartender explain this?",
+    "options": [
+      "It is deliberately unfiltered and unfined to preserve vibrant raw fruit",
+      "It underwent unintended secondary malolactic fermentation in bottle",
+      "Heat-driven protein instability occurred after warming on the bar",
+      "It was blended with unfiltered Italian wheat beer yeast at bottling"
+    ],
+    "correctIndex": 0,
+    "tip": "Masi crafts the Fresco di Masi range by \"subtraction\"—unfiltered, wild-yeast fermented, unoaked, vegan-friendly, and bottled at a lower natural ABV (~9.5–11.5%) for vibrant freshness."
+  },
+  {
+    "id": "wine-hard-06",
+    "type": "true-false",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "True or False: Because wine is fermented solely from grapes and yeast, every dry still wine on a pub list is automatically suitable for vegan guests.",
+    "correctAnswer": false,
+    "tip": "False! Many producers clarify (\"fine\") wines using animal-derived agents—such as isinglass, egg albumen, gelatine, or casein—that settle out particulates before bottling."
+  },
+  {
+    "id": "wine-hard-07",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Select ALL three traditional wine fining agents that make a wine UNSUITABLE for strict vegan guests (one option below is vegan-friendly):",
+    "options": [
+      "Isinglass",
+      "Bentonite",
+      "Albumen",
+      "Casein"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "tip": "Bentonite clay and pea protein are vegan-friendly fining options, whereas isinglass (fish), albumen (egg), casein (dairy), and gelatine are animal-derived."
+  },
+  {
+    "id": "wine-hard-08",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Three of these wine observations are harmless or often improved with air/time, while ONE is an irreversible fault requiring a replacement bottle. Spot the irreversible fault:",
+    "options": [
+      "Faint struck-match reduction on a young screwcap white",
+      "Harmless potassium bitartrate crystals in a chilled bottle",
+      "Musty damp-cardboard TCA cork taint in a newly opened red",
+      "Tight, austere tannins in a newly opened young Barbaresco"
+    ],
+    "correctIndex": 2,
+    "tip": "Tartrates are harmless, young Barbaresco softens with decanting, and mild reduction often blows off with air—but TCA cork taint is permanent."
+  },
+  {
+    "id": "wine-hard-09",
+    "type": "true-false",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "True or False: Fresco di Masi Rosso is fermented with wild yeasts, receives zero oak ageing, is left unfiltered without animal fining agents, and can be served slightly chilled.",
+    "correctAnswer": true,
+    "tip": "True! Its bright Corvina-led cherry and pomegranate fruit, vegan-friendly handling, and naturally lower alcohol make it a superb slightly chilled pour."
+  },
+  {
+    "id": "wine-hard-10",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Match each wine fault to its classic sensory signature at the bar:",
+    "pairs": [
+      {
+        "left": "TCA cork taint",
+        "right": "Damp cardboard & muted fruit"
+      },
+      {
+        "left": "Oxidation",
+        "right": "Bruised apple, nutty & browned"
+      },
+      {
+        "left": "Volatile acidity (VA)",
+        "right": "Sharp vinegar & nail polish"
+      }
+    ],
+    "tip": "Recognising each fault’s distinct aroma immediately helps you decide whether a bottle needs air or an instant replacement."
+  },
+  {
+    "id": "wine-hard-11",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Tormaresca Nèprica Primitivo (Puglia) and the Zinfandel leading Ridge Geyserville (Sonoma) share a celebrated DNA link. What did genetic profiling prove about Primitivo and Zinfandel?",
+    "options": [
+      "They are half-siblings sharing Sangiovese as their common parent grape",
+      "Zinfandel is a natural offspring of Puglian Primitivo and Negroamaro",
+      "Primitivo is actually red Pinot Noir renamed for southern Italian export",
+      "They are genetically identical clones of Croatia’s ancient Tribidrag"
+    ],
+    "correctIndex": 3,
+    "tip": "DNA testing confirmed that Puglia’s Primitivo and California’s Zinfandel are the same variety—originally Croatia’s Tribidrag (Crljenak Kaštelanski)—though terroir gives each distinct expression."
+  },
+  {
+    "id": "wine-hard-12",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Thymiopoulos Naoussa showcases Xinomavro, whose Greek name translates as \"acid black\". Which noble Italian grape does it closely mirror in pale colour, high acidity, and firm tannins?",
+    "options": [
+      "Sangiovese",
+      "Nebbiolo",
+      "Barbera",
+      "Primitivo"
+    ],
+    "correctIndex": 1,
+    "tip": "Like Piedmont’s Nebbiolo, northern Greece’s Xinomavro pours deceptively pale ruby-garnet yet delivers gripping tannins, bracing acidity, and savoury tomato-leaf/cherry complexity."
+  },
+  {
+    "id": "wine-hard-13",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "The Languedoc white grape Piquepoul—bottled as Picpoul on The Mute Swan white list—translates from Occitan as \"lip stinger\". Why did it earn that nickname?",
+    "options": [
+      "It develops high phenolic bitterness from late-harvest thick skins",
+      "It is routinely bottled petillant with brisk dissolved carbonation",
+      "It retains razor-sharp natural acidity even in hot Mediterranean sun",
+      "It undergoes extended oak-chip maceration for woody astringency"
+    ],
+    "correctIndex": 2,
+    "tip": "Piquepoul Blanc’s electric, lip-tingling acidity and saline citrus freshness make Picpoul de Pinet a classic match for oysters and crisp seafood."
+  },
+  {
+    "id": "wine-hard-14",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "A guest asks how Kooyong Pinot Gris (Mornington Peninsula) differs stylistically from light, zesty northern Italian Pinot Grigio, given both use the exact same grape:",
+    "options": [
+      "Riper fruit and barrel/lees texture make Pinot Gris richer and spicier",
+      "Extended pink-skin maceration makes Pinot Gris darker and more tannic",
+      "Appellation laws require Pinot Gris to retain 20+ g/L of residual sugar",
+      "Pinot Gris is fortified with neutral spirit, unlike dry Pinot Grigio"
+    ],
+    "correctIndex": 0,
+    "tip": "Same grape, contrasting winemaking: Kooyong uses riper fruit, wild barrel fermentation, and lees texture for pear/spice depth, unlike brisk, steel-fermented Pinot Grigio."
+  },
+  {
+    "id": "wine-hard-15",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Which thin-skinned white grape forms around 80–90% of La Fleur d’Or Sauternes because its delicate skin is ideal for noble rot (Botrytis cinerea)?",
+    "options": [
+      "Chenin Blanc",
+      "Sémillon",
+      "Sauvignon Blanc",
+      "Chardonnay"
+    ],
+    "correctIndex": 1,
+    "tip": "Sémillon provides Sauternes with lush honeyed apricot body and marmalade depth, while a smaller splash of Sauvignon Blanc supplies brisk balancing acidity."
+  },
+  {
+    "id": "wine-hard-16",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Select ALL three native Portuguese white grape varieties commonly blended in Dão Branco wines such as Prunus:",
+    "options": [
+      "Encruzado",
+      "Bical",
+      "Malvasia Fina",
+      "Sauvignon Blanc"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Encruzado is the structured flagship white grape of Portugal’s mountainous Dão DOC, supported by crisp Bical and floral Malvasia Fina (often alongside Cerceal Branco)."
+  },
+  {
+    "id": "wine-hard-17",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Select ALL three traditional Valpolicella red grape varieties blended in Masi Costasera Amarone Classico:",
+    "options": [
+      "Corvina",
+      "Rondinella",
+      "Molinara",
+      "Nebbiolo"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Corvina leads Amarone with cherry structure, supported by Rondinella (colour and herbs) and Molinara (freshness); Nebbiolo belongs to Piedmont."
+  },
+  {
+    "id": "wine-hard-18",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Three of these Mute Swan wines showcase native Italian grape varieties, while ONE showcases a classic French Rhône grape grown in Italy. Spot the odd one out:",
+    "options": [
+      "Mánnara Syrah",
+      "Tormaresca Calafuria Negroamaro",
+      "Pala Vermentino Soprasole",
+      "Umani Ronchi Pecorino Vellodoro"
+    ],
+    "correctIndex": 0,
+    "tip": "Syrah originates in France’s Northern Rhône, whereas Negroamaro, Vermentino, and Pecorino are classic Italian varieties."
+  },
+  {
+    "id": "wine-hard-19",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Three of these white wines on the list come from intensely aromatic floral, citrus, or stone-fruit varieties, whereas ONE is a classic restrained, chalky Burgundy Chardonnay. Spot the odd one out:",
+    "options": [
+      "Morandé Gewürztraminer (Casablanca)",
+      "Badet Clément Viognier Pays d’Oc",
+      "Muré Riesling Calcaires Jaunes (Alsace)",
+      "Hamelin Chablis 1er Cru Vau Ligneau"
+    ],
+    "correctIndex": 3,
+    "tip": "Gewürztraminer, Viognier, and Riesling are classic aromatic whites; Chablis is 100% Chardonnay prized for chalky mineral precision rather than grapey perfume."
+  },
+  {
+    "id": "wine-hard-20",
+    "type": "true-false",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "True or False: Tormaresca Calafuria is a pale southern Italian rosato made from Puglia’s dark-skinned Negroamaro grape, while Pala Soprasole highlights coastal Sardinian Vermentino.",
+    "correctAnswer": true,
+    "tip": "True! Negroamaro (\"black bitter\") makes vibrant, saline pink-grapefruit rosé when gently direct-pressed, and Sardinian Vermentino brings zesty citrus and Mediterranean herb salinity."
+  },
+  {
+    "id": "wine-hard-21",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Match each Mute Swan bottle to its primary grape variety:",
+    "pairs": [
+      {
+        "left": "Ridge Geyserville",
+        "right": "Zinfandel-led field blend"
+      },
+      {
+        "left": "La Fleur d’Or Sauternes",
+        "right": "Sémillon & Sauvignon Blanc"
+      },
+      {
+        "left": "Thymiopoulos Naoussa",
+        "right": "Xinomavro"
+      }
+    ],
+    "tip": "Ridge Geyserville showcases old-vine Sonoma Zinfandel, Sauternes relies on botrytis-friendly Sémillon, and Naoussa is northern Greece’s Xinomavro capital."
+  },
+  {
+    "id": "wine-hard-22",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "What geological feature beneath vineyards such as Hamelin’s Chablis 1er Cru Vau Ligneau gives Chablis its hallmark flinty, oyster-shell salinity?",
+    "options": [
+      "Portlandian chalk marl mixed with wind-blown river clay",
+      "Decomposed pink granite bedrock like Beaujolais cru hills",
+      "Black volcanic lava flows erupted during the last Ice Age",
+      "Kimmeridgian limestone rich in fossilised marine shells"
+    ],
+    "correctIndex": 3,
+    "tip": "Chablis’s 150-million-year-old Kimmeridgian seabed limestone—rich in tiny fossilised Exogyra virgula shells—is famous for imparting taut, saline minerality."
+  },
+  {
+    "id": "wine-hard-23",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "How do the large, rounded quartzite cobbles called galets roulés shape the ripening of Grenache and Syrah in Ferraton Châteauneuf-du-Pape Le Parvis?",
+    "options": [
+      "They reflect white chalk glare upward to speed early sugar build",
+      "They trap deep morning river mist to cool vines before midday heat",
+      "They store daytime heat and radiate warmth onto vines overnight",
+      "They dissolve alkaline lime into skins to keep colour pale ruby"
+    ],
+    "correctIndex": 2,
+    "tip": "Galets roulés act like thermal storage heaters on Southern Rhône terraces, helping late-ripening Grenache and Mourvèdre reach full, spicy concentration."
+  },
+  {
+    "id": "wine-hard-24",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Despite sitting at a cool northern latitude, Alsace—home to Muré Riesling Calcaires Jaunes—is one of France’s driest and sunniest wine regions. Why?",
+    "options": [
+      "Warm Foehn winds funnel directly north from the Mediterranean Sea",
+      "The Vosges Mountains create a rain shadow blocking Atlantic fronts",
+      "Wide Rhine River thermal mass deflects autumn clouds eastward",
+      "Appellation rules mandate glass canopies over Grand Cru slopes"
+    ],
+    "correctIndex": 1,
+    "tip": "Because wet Atlantic clouds drop their rain on the western slopes of the Vosges, Alsace’s eastern foothills enjoy dry, sunny ripening and crisp diurnal coolness."
+  },
+  {
+    "id": "wine-hard-25",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "How does the high altitude (roughly 1,000–1,400 m) of Mendoza’s Uco Valley influence wines such as Norton Lote Negro despite Argentina’s sunny continental setting?",
+    "options": [
+      "High UV thickens skins while cool Andean nights lock in acidity",
+      "Thin mountain air dims sunlight, yielding pale, low-tannin reds",
+      "Heavy Andean cloud cover delays ripening until late winter frost",
+      "Cold Pacific sea fog triggers annual noble rot on Malbec bunches"
+    ],
+    "correctIndex": 0,
+    "tip": "High UV boosts anthocyanins and tannins in Malbec and Cabernet Franc skins, while dramatic day-to-night temperature drops keep Uco Valley reds fresh rather than jammy."
+  },
+  {
+    "id": "wine-hard-26",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Why can Lebanon’s Bekaa Valley produce poised, balanced reds like Château Ksara Le Prieuré Rouge at a sunny eastern Mediterranean latitude?",
+    "options": [
+      "Coastal sea breezes sweep straight across low-lying valley floors",
+      "Producers harvest grapes three weeks early to avoid heat spikes",
+      "Vineyards sit at 1,000–1,300 m, bringing cool nights and snowmelt",
+      "Fermentation tanks are packed with sea ice hauled from the coast"
+    ],
+    "correctIndex": 2,
+    "tip": "Shielded by the Mount Lebanon range at ~1,000 m+ elevation, Château Ksara’s vines enjoy long sunny days followed by crisp mountain nights."
+  },
+  {
+    "id": "wine-hard-27",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Select BOTH New World cool-climate wine regions on The Mute Swan list whose freshness relies primarily on nearby ocean bays and sea breezes:",
+    "options": [
+      "Constantia, South Africa (Buitenverwachting)",
+      "Uco Valley, Mendoza, Argentina (Norton Lote Negro)",
+      "Mornington Peninsula, Victoria, Australia (Kooyong)",
+      "Alexander Valley, Sonoma, California (Ridge Geyserville)"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "tip": "Constantia is cooled by False Bay and Atlantic breezes (the \"Cape Doctor\"), while Mornington Peninsula is surrounded on three sides by Port Phillip Bay, Western Port, and Bass Strait."
+  },
+  {
+    "id": "wine-hard-28",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Three of these Mute Swan wines owe their crisp acidity primarily to coastal maritime cooling, whereas ONE relies on high inland mountain-plateau altitude (~850–920 m). Spot the mountain-altitude wine:",
+    "options": [
+      "Pala Vermentino Soprasole (Sardinia)",
+      "Fincas Valdemacuco Crianza (Ribera del Duero)",
+      "Casal Caeiro Albariño Sobre Lías (Rías Baixas)",
+      "Buitenverwachting Sauvignon Blanc (Constantia)"
+    ],
+    "correctIndex": 1,
+    "tip": "Ribera del Duero sits high inland on Spain’s Castilian plateau (Nava de Roa at 850–920 m), whereas Sardinia, Rías Baixas, and Constantia are cooled by the sea."
+  },
+  {
+    "id": "wine-hard-29",
+    "type": "true-false",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "True or False: Both Antinori Bramìto Chardonnay and Fattoria Mancini Impero Blanc de Pinot Noir are produced in Piedmont in north-west Italy.",
+    "correctAnswer": false,
+    "tip": "False! Antinori Bramìto is made at Castello della Sala in Umbria (central Italy), while Impero Blanc de Pinot Noir comes from Monte San Bartolo on the Marche coast."
+  },
+  {
+    "id": "wine-hard-30",
+    "type": "true-false",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "True or False: Morandé Gewürztraminer thrives in Chile’s Casablanca Valley because cold Humboldt Current Pacific fog and afternoon sea breezes slow ripening and lock in rose-petal and lychee aromatics.",
+    "correctAnswer": true,
+    "tip": "True! Casablanca Valley is a classic coastal Chilean cool-climate corridor where Pacific cooling preserves delicate aromatics and crisp acidity."
+  },
+  {
+    "id": "wine-hard-31",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Match each Mute Swan estate to its signature wine region and country:",
+    "pairs": [
+      {
+        "left": "Château Ksara",
+        "right": "Bekaa Valley, Lebanon"
+      },
+      {
+        "left": "Buitenverwachting",
+        "right": "Constantia, South Africa"
+      },
+      {
+        "left": "Dog Point",
+        "right": "Marlborough, New Zealand"
+      }
+    ],
+    "tip": "Connecting these flagship estates directly to their valleys and countries makes tableside recommendations effortless."
+  },
+  {
+    "id": "wine-hard-32",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Comparing Fincas Valdemacuco Crianza (Ribera del Duero DO) with Conde Valdemar Reserva (Rioja DOCa), how do their Spanish legal minimum ageing periods compare?",
+    "options": [
+      "Crianza needs 6 months in oak (24 total); Reserva needs 18 (36 total)",
+      "Both require 36 months total, with Reserva spending 24 months in oak",
+      "Crianza is legally unoaked; Reserva needs 36 months in American oak",
+      "Both need 12 months in oak; Reserva needs 36 total vs 24 for Crianza"
+    ],
+    "correctIndex": 3,
+    "tip": "Red Ribera del Duero Crianza = 24 months total (min 12 in oak); red Rioja Reserva = 36 months total (min 12 in oak + at least 6 in bottle)."
+  },
+  {
+    "id": "wine-hard-33",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Prunotto Barbaresco and Barolo DOCG are both 100% Nebbiolo from Piedmont. Why can Barbaresco legally be released a full year earlier than Barolo?",
+    "options": [
+      "Barbaresco ages 24 months (12 in wood) vs Barolo’s 36 months (24 in wood)",
+      "Barbaresco ages 26 months (9 in wood) vs Barolo’s 38 months (18 in wood)",
+      "Barbaresco uses smaller barriques by law, halving its mandatory bottle age",
+      "Barbaresco is pressed as a white wine without extended red skin contact"
+    ],
+    "correctIndex": 1,
+    "tip": "Standard Barbaresco DOCG ages 26 months (9 in wood) from November 1st of harvest year; Barolo DOCG ages 38 months (18 in wood) to tame its heavier tannins."
+  },
+  {
+    "id": "wine-hard-34",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "On Villa Antinori Chianti Classico Riserva, what do the Gallo Nero (Black Rooster) seal and \"Riserva\" tier legally confirm?",
+    "options": [
+      "Chianti Classico DOCG (80%+ Sangiovese) aged 24 months, 3 in bottle",
+      "Chianti Classico DOCG (100% Sangiovese) aged 30 months from one site",
+      "Historic Tuscan DOCG red aged 36 months in Slavonian oak plus bottle",
+      "Sweet late-harvest Tuscan red blended with 15% white Malvasia grapes"
+    ],
+    "correctIndex": 0,
+    "tip": "The Gallo Nero emblem identifies Chianti Classico DOCG (where white grapes are banned); Riserva mandates 24 months minimum ageing (min 3 in bottle) and ≥12.5% ABV."
+  },
+  {
+    "id": "wine-hard-35",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "On our Bordeaux list, what does the name \"Charmes de Kirwan\" indicate about its relationship to Margaux 1855 Third Growth Château Kirwan?",
+    "options": [
+      "A single-parcel luxury cuvée aged longer than the estate Grand Vin",
+      "A négociant brand blended from neighbouring Margaux cooperatives",
+      "Château Kirwan’s official Second Wine, made for earlier drinking",
+      "Château Kirwan’s botrytised sweet white from nearby Sauternes"
+    ],
+    "correctIndex": 2,
+    "tip": "Top Bordeaux estates create Second Wines like Charmes de Kirwan (introduced 1993, slightly higher Merlot share) so the Grand Vin stays strictly selected while offering approachable Margaux elegance sooner."
+  },
+  {
+    "id": "wine-hard-36",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "On the label \"Hamelin Chablis 1er Cru Vau Ligneau\", what does \"Vau Ligneau\" specifically identify?",
+    "options": [
+      "A reserve blend sourced across all seven Chablis Grand Cru hills",
+      "The Chablis village commune where the Hamelin winery is cellared",
+      "A statutory sweetness tier showing 12–17 g/L of residual sugar",
+      "A named Premier Cru vineyard climat on the Serein’s Left Bank"
+    ],
+    "correctIndex": 3,
+    "tip": "In Burgundy and Chablis, a named Premier Cru like Vau Ligneau (in Beine on the Serein’s Left Bank) denotes a single classified vineyard climat, famed here for taut citrus and chalky poise."
+  },
+  {
+    "id": "wine-hard-37",
+    "type": "true-false",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "True or False: The \"815\" on Joel Gott 815 Cabernet Sauvignon indicates that the wine is legally matured for 815 days in new American oak.",
+    "correctAnswer": false,
+    "tip": "False! \"815\" honours August 15th (8/15), the birthday of Joel Gott’s firstborn daughter, which coincided with his inaugural grape harvest."
+  },
+  {
+    "id": "wine-hard-38",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Under Côtes du Rhône AOC rules, white blends like Ferraton Côtes du Rhône Blanc must combine at least two grapes with ≥80% from six principal varieties. Select ALL three principal white Rhône grapes below:",
+    "options": [
+      "Grenache Blanc",
+      "Clairette",
+      "Marsanne",
+      "Chardonnay"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "The six principal Côtes du Rhône Blanc grapes are Grenache Blanc, Clairette, Marsanne, Roussanne, Bourboulenc, and Viognier (Ferraton’s Samorëns Blanc focuses on Grenache Blanc and Clairette); Chardonnay is not permitted."
+  },
+  {
+    "id": "wine-hard-39",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Three of these Mute Swan red wines are 100% single-varietal wines, while ONE is a classic Bordeaux-style blend. Spot the blend:",
+    "options": [
+      "Prunotto Barbaresco",
+      "Tollot-Beaut Savigny-lès-Beaune",
+      "Charmes de Kirwan",
+      "Vistamonte Barbera"
+    ],
+    "correctIndex": 2,
+    "tip": "Charmes de Kirwan (Margaux) is a classic Left Bank Cabernet Sauvignon/Merlot blend; Barbaresco (Nebbiolo), Savigny-lès-Beaune (Pinot Noir), and Barbera are single-grape reds."
+  },
+  {
+    "id": "wine-hard-40",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Three of these Burgundy bottles sit at Village or Premier Cru level, while ONE sits at the broader Regional tier. Spot the Regional wine:",
+    "options": [
+      "Savigny-lès-Beaune (Tollot-Beaut)",
+      "Bourgogne Pinot Noir (Villamont)",
+      "Chablis 1er Cru Vau Ligneau (Hamelin)",
+      "Saint-Aubin Blanc (Chardonnay)"
+    ],
+    "correctIndex": 1,
+    "tip": "Savigny-lès-Beaune and Saint-Aubin are Côte de Beaune Village appellations, and Vau Ligneau is a Chablis 1er Cru; \"Bourgogne\" denotes the regional tier."
+  },
+  {
+    "id": "wine-hard-41",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Match each wine label term to its meaning at the table:",
+    "pairs": [
+      {
+        "left": "Gallo Nero (Black Rooster)",
+        "right": "Chianti Classico DOCG heritage seal"
+      },
+      {
+        "left": "Second Wine (e.g. Charmes de Kirwan)",
+        "right": "Approachable sister wine of a top château"
+      },
+      {
+        "left": "1er Cru Climat (e.g. Vau Ligneau)",
+        "right": "Classified hillside vineyard in Burgundy"
+      }
+    ],
+    "tip": "Decoding these heritage terms lets you explain pedigree and value confidently to curious guests."
+  },
+  {
+    "id": "wine-hard-42",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "How does malolactic fermentation (MLF)—used selectively in the oak-fermented portion of Antinori Bramìto Chardonnay—transform a wine compared with non-MLF whites like Picpoul?",
+    "options": [
+      "Wild yeast converts tartaric acid into glycerol for fuller palate weight",
+      "Bacteria soften crisp apple-like acid into creamy smoothness",
+      "Extended barrel lees contact strips sharp citric acid and boosts oak spice",
+      "Prolonged grape-skin contact turns white juice amber with firm seed tannin"
+    ],
+    "correctIndex": 1,
+    "tip": "Antinori splits Bramìto: the barrique lot goes through MLF for creamy richness, while the stainless-steel lot skips MLF to retain crisp citrus drive."
+  },
+  {
+    "id": "wine-hard-43",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Why does semi-carbonic maceration give Gamay in Georges Duboeuf Fleurie \"La Madone\" such vivid red-berry and floral aromatics with silky, low tannins?",
+    "options": [
+      "Whole berries ferment under CO₂, lifting esters while keeping tannins low",
+      "Crushed must is cold-soaked at 4°C before hot cultured-yeast fermentation",
+      "Early saignée pressing removes half the skins mid-ferment to cut tannin",
+      "Grapes are dried on straw racks for 100 days before new-oak fermentation"
+    ],
+    "correctIndex": 0,
+    "tip": "Intracellular fermentation inside intact berries creates fragrant strawberry/peony esters and keeps harsh seed tannins out—making Fleurie wonderfully food-friendly and great lightly chilled."
+  },
+  {
+    "id": "wine-hard-44",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "During 5–6 months of sobre lías ageing in Casal Caeiro Albariño—or bâtonnage in white Burgundy like Saint-Aubin—how does yeast autolysis change the wine?",
+    "options": [
+      "Live yeast metabolises residual malic acid into rich buttery diacetyl notes",
+      "Settled yeast absorbs harsh tannins while lifting crisp green-apple acidity",
+      "Spent yeast cells turn the white wine pale pink by releasing red pigments",
+      "Spent yeast breaks down, adding creamy texture and savoury depth"
+    ],
+    "correctIndex": 3,
+    "tip": "Yeast autolysis (\"self-digestion\") adds silkiness and bready complexity without relying on sweet oak; stirring the lees (bâtonnage) accelerates this textural gain."
+  },
+  {
+    "id": "wine-hard-45",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Tormaresca Calafuria Negroamaro Rosato is made via the direct-press method rather than saignée. How do those two rosé techniques differ?",
+    "options": [
+      "Direct press macerates skins for 48 hours first; saignée presses whole clusters fast",
+      "Direct press ferments free-run juice in oak; saignée blends light red into white wine",
+      "Direct press crushes dedicated grapes immediately; saignée bleeds off red-vat juice",
+      "Direct press needs Botrytis noble rot; saignée freezes red berries before crushing"
+    ],
+    "correctIndex": 2,
+    "tip": "Direct pressing grapes picked specifically for rosé (like Calafuria) yields delicate coral colour, high acidity, and bright grapefruit/peach freshness rather than heavy extracted tannins."
+  },
+  {
+    "id": "wine-hard-46",
+    "type": "true-false",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "True or False: Dog Point Chardonnay is fermented with wild (indigenous) yeasts in French oak barrels—yielding complex struck-match, flint, and nutty depth rather than simple cultured-yeast fruit.",
+    "correctAnswer": true,
+    "tip": "True! Wild yeast fermentation plus around 18 months on full lees in mostly older French oak (only ~10% new) gives Dog Point its benchmark savoury Marlborough signature."
+  },
+  {
+    "id": "wine-hard-47",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Three of these white wines avoid oak ageing and malolactic fermentation to preserve brisk, linear citrus purity, whereas ONE uses barrel fermentation, MLF, and 18 months on lees for rich savoury texture. Spot the barrel-and-MLF white:",
+    "options": [
+      "Dog Point Chardonnay (Marlborough)",
+      "Ferraton Côtes du Rhône Blanc (Samorëns)",
+      "Quinta da Lixa Vinho Verde",
+      "Picpoul (Languedoc)"
+    ],
+    "correctIndex": 0,
+    "tip": "Ferraton’s Samorëns Blanc, Vinho Verde, and Picpoul are raised in inert tanks without MLF to stay razor-fresh; Dog Point Chardonnay embraces barrel ferment, MLF, and extended lees ageing."
+  },
+  {
+    "id": "wine-hard-48",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Select BOTH sweet wines on The Mute Swan list that owe their honeyed concentration to Botrytis cinerea (Noble Rot) dehydrating late-harvested grapes on the vine:",
+    "options": [
+      "Buitenverwachting 1769 Muscat (Constantia)",
+      "Masi Costasera Amarone Classico (Veneto)",
+      "La Fleur d’Or Sauternes Half (Bordeaux)",
+      "Ca’ del Bosco Franciacorta Cuvée Prestige Ed. 44"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "tip": "Both Buitenverwachting 1769 (Noble Late Harvest Muscat de Frontignan) and La Fleur d’Or Sauternes rely on vineyard Botrytis; Amarone dries grapes indoors off the vine and ferments dry."
+  },
+  {
+    "id": "wine-hard-49",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Match each winemaking process to its signature effect on the finished wine:",
+    "pairs": [
+      {
+        "left": "Malolactic fermentation (MLF)",
+        "right": "Soft lactic texture & buttery diacetyl"
+      },
+      {
+        "left": "Semi-carbonic maceration",
+        "right": "Vibrant berry esters & silky low tannins"
+      },
+      {
+        "left": "Yeast autolysis (sobre lías)",
+        "right": "Creamy mid-palate & savoury depth"
+      }
+    ],
+    "tip": "Understanding how acid conversion, whole-berry fermentation, and lees breakdown shape texture lets you predict a bottle’s style from its tech sheet."
+  },
+  {
+    "id": "wine-hard-50",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "hard",
+    "prompt": "Match each Mute Swan wine to its defining production method:",
+    "pairs": [
+      {
+        "left": "Dog Point Chardonnay",
+        "right": "Wild yeast + 18-month oak barrel lees"
+      },
+      {
+        "left": "Tormaresca Calafuria Rosato",
+        "right": "Direct-press Negroamaro in stainless steel"
+      },
+      {
+        "left": "Antinori Bramìto della Sala",
+        "right": "Split steel (no MLF) + barrique (MLF) blend"
+      }
+    ],
+    "tip": "Three contrasting modern cellar approaches that explain why each wine tastes distinct in the glass."
+  },
+  {
+    "id": "wine-extreme-01",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "What causes the harmless, translucent \"wine diamonds\" occasionally seen on the cork or bottom of a chilled bottle like Hamelin Chablis?",
+    "options": [
+      "Natural tartaric acid crystallising when chilled (potassium bitartrate)",
+      "Grape proteins solidifying after contact with free sulphur dioxide",
+      "Residual grape sugar freezing out of dry wine in the bar fridge",
+      "Tiny shards of glass flaking off the inside of the bottle neck"
+    ],
+    "correctIndex": 0,
+    "tip": "Potassium bitartrate crystals are completely harmless and tasteless; winemakers prevent them via cold stabilisation (chilling to around -2°C to -4°C) or leave wines minimally treated to preserve texture."
+  },
+  {
+    "id": "wine-extreme-02",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Why does a 375 ml half-bottle such as La Fleur d'Or Sauternes Half mature and oxidise noticeably faster than the exact same vintage bottled in a standard 750 ml format?",
+    "options": [
+      "EU wine rules cap free sulphur dioxide at a stricter level for 375 ml bottles",
+      "Half the liquid volume receives nearly the same cork oxygen ingress and neck headspace",
+      "Narrower filling spouts create greater turbulence at bottling, raising dissolved air",
+      "Thinner half-bottle flint glass lets cellar light degrade grape phenolics much faster"
+    ],
+    "correctIndex": 1,
+    "tip": "Oxygen enters through the closure and headspace at roughly the same absolute rate regardless of bottle size, giving half-bottles around double the oxygen exposure per millilitre of wine compared with 750 ml bottles."
+  },
+  {
+    "id": "wine-extreme-03",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Why do top collectors prize Magnum (1.5 L) bottles for long-term cellaring over standard 750 ml bottles?",
+    "options": [
+      "Magnums are legally required to use thicker synthetic stoppers",
+      "Magnums contain twice the added sulphites to halt bottle ageing",
+      "Double the wine volume shares the same neck air, slowing evolution",
+      "Magnums are fermented separately inside smaller oak barrels"
+    ],
+    "correctIndex": 2,
+    "tip": "A Magnum’s lower air-to-wine ratio slows oxidation gracefully—giving fine Bordeaux, Burgundy, or Franciacorta extra complexity and longevity."
+  },
+  {
+    "id": "wine-extreme-04",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "In sunny, warm vineyards (such as Puglia or California), why do winemakers taste grape skins and seeds rather than harvesting purely on sugar levels?",
+    "options": [
+      "Seeds always ripen weeks before sugar rises, causing overly jammy flavours",
+      "Natural acidity vanishes before sugar develops, halting fermentation",
+      "Red skin colour disappears once grape sugar passes 13% potential ABV",
+      "Sugar can outpace skin and seed ripeness, risking bitter green tannins"
+    ],
+    "correctIndex": 3,
+    "tip": "In warm regions, sugar ripeness often races ahead of skin and seed maturity (\"phenolic ripeness\")—harvesting too early leaves green astringency, while waiting too long spikes alcohol."
+  },
+  {
+    "id": "wine-extreme-05",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Why does lightly chilling a high-acid, low-tannin red like Duboeuf Fleurie La Madone or Chinon Rouge enhance drinkability, whereas serving Prunotto Barbaresco below 12°C backfires?",
+    "options": [
+      "Cold temperatures mute aromatic esters and accentuate the harsh bite of phenolic tannins",
+      "Chilling suppresses perceived acidity in Nebbiolo while amplifying ethanol heat on the finish",
+      "Low temperatures force Nebbiolo’s unstable pigments and tannins to drop out as bitter sediment",
+      "Chilled glassware causes Barbaresco’s residual grape sugars to crystallise on the mid-palate"
+    ],
+    "correctIndex": 0,
+    "tip": "Cold tightens tannins and exaggerates bitterness/astringency while lifting crisp acidity—ideal for low-tannin, juicy Gamay or Cabernet Franc at 12–14°C, punishing for fiercely tannic Nebbiolo."
+  },
+  {
+    "id": "wine-extreme-06",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Three of these classic wine styles deliberately embrace oxidative ageing for nutty, caramel complexity, while ONE prizes ultra-fresh, oxygen-free fruit. Spot the fresh, unoxidised style:",
+    "options": [
+      "Tawny Port",
+      "Oloroso Sherry",
+      "Vinho Verde",
+      "Bual Madeira"
+    ],
+    "correctIndex": 2,
+    "tip": "Vinho Verde is bottled young and bright in stainless steel to lock in zesty citrus freshness, whereas Tawny Port, Oloroso Sherry, and Madeira celebrate nutty oxidative ageing."
+  },
+  {
+    "id": "wine-extreme-07",
+    "type": "true-false",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "True or False: Unlike Spain’s legally regulated \"Reserva\" tier, the word \"Reserve\" on a Californian or Australian wine label has no strict legal ageing requirement.",
+    "correctAnswer": true,
+    "tip": "True! In Spain and Italy (\"Reserva\" / \"Riserva\"), ageing is strictly regulated by law—whereas in the US or Australia, \"Reserve\" is simply a producer’s marketing choice."
+  },
+  {
+    "id": "wine-extreme-08",
+    "type": "true-false",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "True or False: In Bordeaux, \"Grand Cru Classé\" applies to a specific château estate, whereas in Burgundy, \"Grand Cru\" applies to a specific classified vineyard plot.",
+    "correctAnswer": true,
+    "tip": "True! That is a classic sommelier distinction: in Bordeaux an estate can buy neighbouring vines and keep its rank, while Burgundy’s Grand Cru status is tied permanently to the land."
+  },
+  {
+    "id": "wine-extreme-09",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Select ALL sommelier-correct service practices when presenting mature or structured Mute Swan reds:",
+    "options": [
+      "Stand an older bottle such as Charmes de Kirwan or Costasera Amarone upright ahead of service and decant gently over a light solely to separate sediment",
+      "Chill Thymiopoulos Xinomavro to 6°C to soften its firm tannins before pouring",
+      "Splash-decant a youthful, tightly wound red like Norton Lote Negro or Ridge Geyserville to open aromatics and disperse mild reduction",
+      "Recommend protein- and fat-rich dishes alongside high-tannin reds because food proteins bind tannins before they strip salivary lubrication"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "tip": "Aged reds need gentle sediment decanting without violent aeration that shatters delicate tertiary bouquet, while young powerful reds benefit from vigorous aeration; never ice-chill high-tannin Xinomavro."
+  },
+  {
+    "id": "wine-extreme-10",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Match each wine bottle format to its volume and ageing behaviour:",
+    "pairs": [
+      {
+        "left": "Half-bottle (375 ml)",
+        "right": "Matures fastest due to higher air-to-wine ratio"
+      },
+      {
+        "left": "Standard bottle (750 ml)",
+        "right": "Classic six-glass (125 ml) restaurant format"
+      },
+      {
+        "left": "Magnum (1.5 L)",
+        "right": "Double volume; ages slowest and most gracefully"
+      }
+    ],
+    "tip": "Bottle size directly shapes ageing speed—half-bottles open up early, while Magnums preserve freshness and evolve slowly over decades."
+  },
+  {
+    "id": "wine-extreme-11",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Ridge Geyserville from Sonoma's Alexander Valley is co-fermented as an old-vine field blend anchored by Zinfandel. Which heritage trio completes its classic blend?",
+    "options": [
+      "Cabernet Sauvignon, Cabernet Franc, and Malbec",
+      "Carignane, Petite Sirah, and Alicante Bouschet",
+      "Syrah, Grenache Noir, and Tempranillo Tinto",
+      "Pinot Noir, Gewürztraminer, and Sauvignon Blanc"
+    ],
+    "correctIndex": 1,
+    "tip": "First bottled by Ridge in 1966, Geyserville typically pairs ~65–76% Zinfandel with Carignane (bright acidity), Petite Sirah (dark colour/tannin), and minor Alicante Bouschet & Mataro (Mourvèdre)."
+  },
+  {
+    "id": "wine-extreme-12",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Which near-extinct native Veronese red grape did Masi rediscover and replant in the 1980s to add deep colour, acidity, and firm tannins alongside Corvina and Rondinella in Brolo Campofiorin Oro?",
+    "options": [
+      "Refosco",
+      "Schiava",
+      "Oseleta",
+      "Lagrein"
+    ],
+    "correctIndex": 2,
+    "tip": "Small-berried Oseleta has thick skins rich in polyphenols and acidity, elevating Brolo Campofiorin Oro (plus Costasera Riserva) with serious ageing structure."
+  },
+  {
+    "id": "wine-extreme-13",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Which noble Tuscan red grape—backbone of Chianti Classico and Brunello di Montalcino—is called \"Morellino\" on the coast and \"Prugnolo Gentile\" in Montepulciano?",
+    "options": [
+      "Nebbiolo",
+      "Montepulciano",
+      "Barbera",
+      "Sangiovese"
+    ],
+    "correctIndex": 3,
+    "tip": "Sangiovese goes by several local Tuscan names (Morellino, Brunello, Prugnolo Gentile)—and note that \"Vino Nobile di Montepulciano\" is made from Sangiovese, not the Montepulciano grape!"
+  },
+  {
+    "id": "wine-extreme-14",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Famous for its traditional \"13 grape varieties\", how many distinct varieties/colour mutations are officially listed in the Châteauneuf-du-Pape AOC decree (such as Ferraton Le Parvis) when Noir, Gris, and Blanc forms are counted separately?",
+    "options": [
+      "18, counting Grenache, Clairette, and Picpoul colour variants separately",
+      "16, adding Syrah and Mourvèdre pink mutations to the classic 13 grapes",
+      "13, as colour variants of one grape count as a single statutory entry",
+      "6, restricting the decree strictly to dark Southern Rhône red grapes"
+    ],
+    "correctIndex": 0,
+    "tip": "The modern Cahier des Charges lists 18 cultivars (counting Grenache Noir/Gris/Blanc, Clairette Blanche/Rose, and Picpoul Noir/Gris/Blanc separately alongside Syrah, Mourvèdre, Cinsault, Counoise, Muscardin, Vaccarèse, Terret Noir, Roussanne, Bourboulenc, and Picardan)."
+  },
+  {
+    "id": "wine-extreme-15",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "On The Mute Swan's white bottle list, how does Fattoria Mancini's Impero Blanc de Pinot Noir (Marche) differ from a classic Champagne Blanc de Noirs?",
+    "options": [
+      "It is a Charmat-method brut sparkling wine made from coastal Pinot Noir",
+      "It is a dry still white wine gently pressed from coastal Pinot Noir",
+      "It is a copper-hued still wine fermented with brief Pinot Noir skin contact",
+      "It is a sweet oxidative dessert wine aged for ten years in chestnut casks"
+    ],
+    "correctIndex": 1,
+    "tip": "Like Champagne Blanc de Noirs, Impero uses black-skinned Pinot Noir (grown on Pesaro’s coastal Focara cliffs in Marche for over two centuries), but it is vinified as a crisp, still white table wine."
+  },
+  {
+    "id": "wine-extreme-16",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Franciacorta DOCG (represented on our list by Ca' del Bosco Cuvée Prestige Ed. 44) permits three core international varieties plus one native Lombard grape. Which variety is NOT permitted in Franciacorta DOCG?",
+    "options": [
+      "Glera",
+      "Chardonnay",
+      "Pinot Nero",
+      "Erbamat"
+    ],
+    "correctIndex": 0,
+    "tip": "Glera is Prosecco’s grape; Franciacorta DOCG permits Chardonnay, Pinot Nero, and Pinot Bianco (up to 50%), plus up to 10% late-ripening high-acid Erbamat since the 2017 vintage."
+  },
+  {
+    "id": "wine-extreme-17",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Château Ksara's Le Prieuré Rouge draws on a classic Mediterranean/Southern Rhône-style red blend. Which red grape does NOT belong in this blend?",
+    "options": [
+      "Cinsault",
+      "Mourvèdre",
+      "Cabernet Sauvignon",
+      "Pinot Noir"
+    ],
+    "correctIndex": 3,
+    "tip": "Le Prieuré Rouge blends warm-climate red grapes (Cinsault, Syrah, Carignan, Cabernet Sauvignon, and Mourvèdre) in unoaked concrete vats—delicate cool-climate Pinot Noir is not part of the blend."
+  },
+  {
+    "id": "wine-extreme-18",
+    "type": "true-false",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "True or False: Historic Constantia sweet Muscat wines (the heritage behind Buitenverwachting 1769) were famously prized by Napoleon Bonaparte in exile and praised in Jane Austen’s novels.",
+    "correctAnswer": true,
+    "tip": "True! Constantia sweet wine was one of Europe’s most sought-after luxury wines in the 18th and 19th centuries—a fantastic story to share when pouring Buitenverwachting 1769."
+  },
+  {
+    "id": "wine-extreme-19",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Select ALL accurate grape-to-wine matches from The Mute Swan's white bottle list:",
+    "options": [
+      "Conde Valdemar Rioja Blanco blends Viura (Macabeo) with Malvasía and Tempranillo Blanco",
+      "Umani Ronchi Pecorino Vellodoro is 100% Pecorino, an ancient crisp white grape from Abruzzo",
+      "Prunus Dão Branco is 100% Sauvignon Blanc fermented in new American oak",
+      "Pala Soprasole is 100% Vermentino from Sardinia"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "Prunus Dão Branco is a native Portuguese blend led by Encruzado, Bical, Malvasia Fina, and Cerceal Branco—never Sauvignon Blanc in new American oak."
+  },
+  {
+    "id": "wine-extreme-20",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Select BOTH accurate statements regarding the grape identities of Umani Ronchi San Lorenzo Rosso Conero and Morellino di Scansano:",
+    "options": [
+      "Rosso Conero is a 100% Nebbiolo wine grown in Piedmont’s Langhe hills",
+      "Umani Ronchi San Lorenzo Rosso Conero is 100% Montepulciano grown on Marche’s coastal limestone slopes",
+      "\"Morellino\" is the local coastal Tuscan name in Maremma for Sangiovese",
+      "Morellino di Scansano must contain at least 50% Corvina and Rondinella"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "tip": "Rosso Conero showcases coastal Marche Montepulciano (DOC rules require min. 85% Montepulciano, San Lorenzo is 100%), while Morellino di Scansano showcases warm coastal Tuscan Sangiovese."
+  },
+  {
+    "id": "wine-extreme-21",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Match each multi-varietal Mute Swan bottle to its core grape blend:",
+    "pairs": [
+      {
+        "left": "Ridge Geyserville (Sonoma)",
+        "right": "Zinfandel, Carignane & Petite Sirah"
+      },
+      {
+        "left": "Brolo Campofiorin Oro (Veneto)",
+        "right": "Corvina, Rondinella & Oseleta"
+      },
+      {
+        "left": "Château Ksara Le Prieuré (Lebanon)",
+        "right": "Cinsault, Syrah, Cabernet & Carignan"
+      }
+    ],
+    "tip": "Knowing the signature blends behind these flagship reds lets you describe their exact spice, fruit, and tannin balance at the table."
+  },
+  {
+    "id": "wine-extreme-22",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Founded in Lebanon's high-altitude Bekaa Valley in 1857, which religious order established Château Ksara before uncovering subterranean caves of Roman origin in 1898?",
+    "options": [
+      "Cistercian monks trained in Burgundy’s Côte d’Or",
+      "Benedictine friars from Hautvillers in Champagne",
+      "Jesuit monks pioneering modern Bekaa viticulture",
+      "Franciscan missionaries relocating from Sonoma"
+    ],
+    "correctIndex": 2,
+    "tip": "Jesuit monks founded Château Ksara in 1857 and converted the 2 km of Roman-era underground caves (discovered in 1898) into cool ~13°C maturation cellars."
+  },
+  {
+    "id": "wine-extreme-23",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Which flamboyant Hungarian nobleman—often dubbed the \"Father of California Viticulture\"—founded Sonoma’s Buena Vista Winery in 1857?",
+    "options": [
+      "Gustave Niebaum",
+      "Georges de Latour",
+      "Philippe de Rothschild",
+      "Agoston Haraszthy"
+    ],
+    "correctIndex": 3,
+    "tip": "Count Agoston Haraszthy established Buena Vista in Sonoma in 1857, pioneering hillside dry-farming, stone gravity-flow caves, and European vine imports."
+  },
+  {
+    "id": "wine-extreme-24",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Charmes de Kirwan is the second wine of Château Kirwan in Margaux. What official classification did Château Kirwan earn in the 1855 Bordeaux Classification?",
+    "options": [
+      "Troisième Cru Classé (Third Growth)",
+      "Deuxième Cru Classé (Second Growth)",
+      "Cinquième Cru Classé (Fifth Growth)",
+      "Premier Grand Cru Classé (Saint-Émilion)"
+    ],
+    "correctIndex": 0,
+    "tip": "Named after 18th-century Irish merchant Mark Kirwan, Château Kirwan was ranked a 3ème Cru Classé (Third Growth) of Margaux in 1855."
+  },
+  {
+    "id": "wine-extreme-25",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Meaning \"Beyond Expectation\" in Dutch, Buitenverwachting shares common estate lineage with Klein Constantia in South Africa. What does \"1769\" on Buitenverwachting 1769 Muscat commemorate?",
+    "options": [
+      "The year Constantia wine was first exported to European royal courts",
+      "The year the estate was carved from Constantia and first planted",
+      "The year Simon van der Stel founded the original Constantia farm",
+      "The altitude in metres of Constantia’s highest granite vineyard slope"
+    ],
+    "correctIndex": 1,
+    "tip": "Following Simon van der Stel’s death in 1712, Constantia split into Groot Constantia, Klein Constantia, and Bergvliet; Buitenverwachting traces its own farm origin and first plantings to 1769."
+  },
+  {
+    "id": "wine-extreme-26",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Farmed biodynamically by the 12th-generation Muré family of Rouffach (custodians of the Clos Saint Landelin monopole), what does \"Calcaires Jaunes\" on Muré Riesling specifically refer to?",
+    "options": [
+      "Weathered yellow Vosges granite soils yielding perfumed whites",
+      "Late-harvest botrytised clusters aged in seasoned yellow acacia",
+      "Yellow Jurassic limestone soils lending chalky mineral tension",
+      "A traditional-method Crémant aged 44 months on autolytic lees"
+    ],
+    "correctIndex": 2,
+    "tip": "Around Rouffach in southern Alsace, golden-yellow Bajocian limestone (\"Calcaires Jaunes\") gives Muré’s dry Riesling razor-sharp mineral grip and citrus-lime poise."
+  },
+  {
+    "id": "wine-extreme-27",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Three of these Italian estates on The Mute Swan's list are owned by Tuscany's historic Marchesi Antinori family; which one is an independent family estate NOT owned by Antinori?",
+    "options": [
+      "Castello della Sala (Umbria — Bramìto Chardonnay)",
+      "Umani Ronchi (Marche — San Lorenzo Rosso Conero)",
+      "Prunotto (Piedmont — Prunotto Barbaresco)",
+      "Tormaresca (Puglia — Nèprica Primitivo & Calafuria)"
+    ],
+    "correctIndex": 1,
+    "tip": "Umani Ronchi is independently owned by the Bianchi-Bernetti family in Marche; Antinori owns Castello della Sala (1940), Prunotto (production takeover 1994), and Tormaresca (1998/1999)."
+  },
+  {
+    "id": "wine-extreme-28",
+    "type": "true-false",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "True or False: Dog Point Vineyard in Marlborough's Southern Valleys was established in 2002 by former Cloudy Bay viticulturist Ivan Sutherland and former Cloudy Bay winemaker James Healy.",
+    "correctAnswer": true,
+    "tip": "True! Sutherland and Healy helped build Cloudy Bay’s international reputation before founding organic Dog Point Vineyard in 2002 (releasing their first wines in 2004)."
+  },
+  {
+    "id": "wine-extreme-29",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Select ALL geographically accurate statements about the Burgundy estates and appellations on The Mute Swan's menu:",
+    "options": [
+      "Domaine Tollot-Beaut is based in Chorey-lès-Beaune and owns Savigny-lès-Beaune parcels including the Champ Chevrey monopole",
+      "Saint-Aubin is a red-only Grand Cru village located north of Gevrey-Chambertin in the Côte de Nuits",
+      "Saint-Aubin sits in the southern Côte de Beaune tucked behind Puligny-Montrachet and Chassagne-Montrachet",
+      "Domaine Hamelin’s Chablis 1er Cru Vau Ligneau lies on the left bank of the Serein River on Kimmeridgian limestone"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "tip": "Savigny-lès-Beaune sits in the northern Côte de Beaune just northwest of Beaune, whereas Saint-Aubin sits in the southern Côte de Beaune behind the Montrachets—famous for mineral-driven Chardonnay."
+  },
+  {
+    "id": "wine-extreme-30",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Match each European producer on the list to its exact terroir and estate identity:",
+    "pairs": [
+      {
+        "left": "Thymiopoulos Vineyards",
+        "right": "Biodynamic Xinomavro on Mount Vermio slopes in Naoussa, Macedonia"
+      },
+      {
+        "left": "Diego Morra",
+        "right": "Family Langhe Nebbiolo estate based in Verduno, Piedmont"
+      },
+      {
+        "left": "Ferraton Père & Fils",
+        "right": "Tain-l’Hermitage house crafting Châteauneuf-du-Pape Le Parvis"
+      }
+    ],
+    "tip": "Knowing exact sub-zones—Verduno in Barolo’s north, Mount Vermio above Naoussa, and Ferraton’s Rhône heritage—elevates tableside storytelling."
+  },
+  {
+    "id": "wine-extreme-31",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Match each Mute Swan producer to its region and signature wine:",
+    "pairs": [
+      {
+        "left": "Castello della Sala (Antinori)",
+        "right": "Umbria near Orvieto — Bramìto Chardonnay"
+      },
+      {
+        "left": "Tormaresca (Antinori)",
+        "right": "Puglia — Nèprica Primitivo & Calafuria Rosato"
+      },
+      {
+        "left": "Kooyong",
+        "right": "Mornington Peninsula, Victoria — Pinot Gris"
+      }
+    ],
+    "tip": "Antinori’s portfolio spans Tuscany, Umbria, Piedmont, and Puglia, while Kooyong showcases cool maritime Victoria in Australia."
+  },
+  {
+    "id": "wine-extreme-32",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "On The Mute Swan Spanish list, Conde Valdemar Rioja holds DOCa (Denominación de Origen Calificada) status while Fincas Valdemacuco Ribera del Duero holds DO. Which two Spanish regions are the ONLY ones holding DOCa/DOQ status?",
+    "options": [
+      "Rioja and Ribera del Duero",
+      "Rías Baixas and Rueda",
+      "Ribera del Duero and Priorat",
+      "Rioja and Priorat"
+    ],
+    "correctIndex": 3,
+    "tip": "Rioja (elevated in 1991) and Catalonia’s Priorat (DOQ, elevated in the 2000s) remain Spain’s only two DOCa/DOQ appellations; Ribera del Duero and Rías Baixas are DOs."
+  },
+  {
+    "id": "wine-extreme-33",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "How do the legal minimum lees-ageing periods compare for standard Non-Vintage Franciacorta DOCG, Non-Vintage Trentodoc, and Prosecco DOC?",
+    "options": [
+      "Franciacorta NV: 18 months; Trentodoc NV: 15 months; Prosecco DOC: no bottle-lees minimum",
+      "Franciacorta NV: 15 months; Trentodoc NV: 18 months; Prosecco DOC: no bottle-lees minimum",
+      "Franciacorta NV: 24 months; Trentodoc NV: 12 months; Prosecco DOC: 6 months in tank lees",
+      "Franciacorta NV: 9 months; Trentodoc NV: 12 months; Prosecco DOC: 24 months on bottle lees"
+    ],
+    "correctIndex": 0,
+    "tip": "Franciacorta DOCG enforces the strictest NV bottle-lees minimum in Italy (18 months, beating Champagne’s 15-month total/12-on-lees baseline and Trentodoc’s 15 months)."
+  },
+  {
+    "id": "wine-extreme-34",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Ordering from broadest regional tier to most site-specific vineyard rank, which sequence correctly reflects Burgundy’s 4-tier AOC hierarchy using Mute Swan wines?",
+    "options": [
+      "Regional (Bourgogne) → Village (Savigny-lès-Beaune) → Grand Cru → Premier Cru (Vau Ligneau)",
+      "Regional (Bourgogne) → Village (Savigny-lès-Beaune) → Premier Cru (Vau Ligneau) → Grand Cru",
+      "Regional (Bourgogne) → Premier Cru (Vau Ligneau) → Village (Savigny-lès-Beaune) → Grand Cru",
+      "Premier Cru (Vau Ligneau) → Village (Savigny-lès-Beaune) → Regional (Bourgogne) → Grand Cru"
+    ],
+    "correctIndex": 1,
+    "tip": "Burgundy ascends from Regional (Bourgogne) → Village (Savigny-lès-Beaune, Saint-Aubin) → Premier Cru named climat (Chablis 1er Cru Vau Ligneau) → Grand Cru (~1–2% of production)."
+  },
+  {
+    "id": "wine-extreme-35",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "What does the French term \"Monopole\" signify on an Alsace or Burgundy bottle (such as Muré’s Clos Saint Landelin)?",
+    "options": [
+      "A wine crafted from one single grape variety only",
+      "A blend produced jointly by a village cooperative",
+      "A single vineyard owned exclusively by one estate",
+      "A bottle aged exclusively in one single oak foudre"
+    ],
+    "correctIndex": 2,
+    "tip": "Because Burgundy and Alsace vineyards are famously fragmented among many owners, a \"Monopole\" (like Muré’s Clos Saint Landelin or Tollot-Beaut’s Champ Chevrey) is a rare single-owner jewel."
+  },
+  {
+    "id": "wine-extreme-36",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "What uniquely defines \"Franciacorta Satèn\" compared with standard Franciacorta Brut?",
+    "options": [
+      "It must contain at least 50% dark-skinned Pinot Nero",
+      "It is a sweet sparkling rosé aged 60 months on lees",
+      "It is fermented in stainless-steel tanks like Prosecco",
+      "It is Blanc de Blancs bottled at lower pressure for a silky mousse"
+    ],
+    "correctIndex": 3,
+    "tip": "Franciacorta Satèn (\"silk\") uses white grapes only (Chardonnay + up to 50% Pinot Bianco) and stays under 5 atmospheres of pressure for a creamy, satin-soft fizz."
+  },
+  {
+    "id": "wine-extreme-37",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Three of these Italian wines on The Mute Swan menu carry Italy’s highest DOCG classification; which one holds DOC status rather than DOCG?",
+    "options": [
+      "Prunotto Barbaresco",
+      "Villa Antinori Chianti Classico Riserva",
+      "Umani Ronchi San Lorenzo Rosso Conero",
+      "Ca' del Bosco Franciacorta Cuvée Prestige Ed. 44"
+    ],
+    "correctIndex": 2,
+    "tip": "Standard Rosso Conero is a DOC appellation (only age-worthy Conero Riserva was elevated to DOCG in 2004); Barbaresco, Chianti Classico, and Franciacorta are all DOCG."
+  },
+  {
+    "id": "wine-extreme-38",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Three of these Spanish/Galician label terms represent legally regulated appellation quality or ageing tiers; which one describes a winemaking lees-ageing technique rather than a statutory ageing tier?",
+    "options": [
+      "DOCa (Conde Valdemar Rioja)",
+      "Sobre Lías (Casal Caeiro Albariño)",
+      "Crianza (Rioja & Ribera del Duero)",
+      "Reserva (Conde Valdemar Rioja)"
+    ],
+    "correctIndex": 1,
+    "tip": "\"Sobre Lías\" translates as \"on the lees\"—telling guests that Casal Caeiro Albariño gains creamy texture from fine-lees contact rather than denoting a statutory Rioja/Ribera tier (Crianza: 24 mo; Reserva: 36 mo)."
+  },
+  {
+    "id": "wine-extreme-39",
+    "type": "true-false",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "True or False: Today’s five Premier Cru (First Growth) Bordeaux estates from the 1855 Classification are Lafite Rothschild, Latour, Margaux, Haut-Brion, and Mouton Rothschild.",
+    "correctAnswer": true,
+    "tip": "True! Originally four in 1855, Baron Philippe de Rothschild’s tireless campaign won Château Mouton Rothschild its historic promotion from Second to First Growth in 1973."
+  },
+  {
+    "id": "wine-extreme-40",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Select ALL accurate statutory lees-ageing rules under Franciacorta DOCG and Trentodoc regulations:",
+    "options": [
+      "Franciacorta Satèn and Rosé require a minimum of 24 months on the lees",
+      "Trentodoc Non-Vintage requires a longer lees minimum (30 months) than Franciacorta Millesimato (15 months)",
+      "Franciacorta Riserva requires a minimum of 60 months (5 years) on the lees",
+      "Trentodoc Riserva requires a minimum of 36 months on the lees (and Millesimato 24 months)"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "tip": "Franciacorta tiers: 18 mo NV, 24 mo Satèn/Rosé, 30 mo Millesimato, 60 mo Riserva. Trentodoc tiers: 15 mo NV, 24 mo Millesimato, 36 mo Riserva."
+  },
+  {
+    "id": "wine-extreme-41",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Match each European wine classification to its exact legal rule:",
+    "pairs": [
+      {
+        "left": "IGP Pays d'Oc (Badet Clément Viognier)",
+        "right": "Flexible Languedoc regional tier allowing single-varietal labelling"
+      },
+      {
+        "left": "DOCG Barbaresco (Prunotto)",
+        "right": "Minimum 26 months total ageing, including at least 9 months in wood"
+      },
+      {
+        "left": "DOCa Rioja Reserva (Conde Valdemar)",
+        "right": "Minimum 36 months total ageing, with 12 in oak and 6 in bottle"
+      }
+    ],
+    "tip": "Knowing exact ageing and appellation rules unlocks Barbaresco (26 mo vs Barolo’s 38 mo), Rioja Reserva (36 mo), and why Languedoc Viognier uses IGP Pays d’Oc."
+  },
+  {
+    "id": "wine-extreme-42",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "In Traditional Method (Metodo Classico) sparkling production such as Rotari Cuvée 28+ and Franciacorta, what occurs during prise de mousse and dégorgement?",
+    "options": [
+      "Prise de mousse is the in-bottle second fermentation; dégorgement expels the frozen yeast plug",
+      "Prise de mousse turns bottles on riddling racks; dégorgement doses the wine with sugar and yeast",
+      "Prise de mousse tops bottles with liqueur d’expédition; dégorgement cools wine to chill-haze",
+      "Prise de mousse presses whole grape clusters gently; dégorgement runs malolactic in steel vats"
+    ],
+    "correctIndex": 0,
+    "tip": "Traditional Method sequence: base wine + liqueur de tirage → prise de mousse (second fermentation trapping CO₂) → lees ageing → remuage (riddling) → dégorgement → dosage (liqueur d’expédition)."
+  },
+  {
+    "id": "wine-extreme-43",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Why did Ca' del Bosco engineer a patented zero-oxygen disgorgement and dosage system for bottles like Franciacorta Cuvée Prestige Ed. 44?",
+    "options": [
+      "To preserve higher bottle pressure so the mousse matches Champagne’s 6-bar standard",
+      "To prevent oxidative shock, protect freshness, and minimise added sulphites",
+      "To accelerate yeast autolysis in bottle, developing brioche aromas in half the time",
+      "To inject inert nitrogen gas instead of relying on yeast for secondary carbonation"
+    ],
+    "correctIndex": 1,
+    "tip": "Conventional disgorgement exposes sparkling wine to an oxygen spike; Ca’ del Bosco’s oxygen-free chamber keeps aromatics vibrant and lets the estate bottle with minimal SO₂."
+  },
+  {
+    "id": "wine-extreme-44",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "What natural river-valley microclimate makes Sauternes (such as La Fleur d'Or) uniquely capable of developing beneficial Botrytis cinerea (noble rot) rather than destructive grey rot?",
+    "options": [
+      "Persistent maritime Atlantic fog blankets Sémillon vines all day until late November",
+      "Warm afternoon winds off the Dordogne trigger spores before frosty nights halt decay",
+      "Cold Ciron mist meets the warmer Garonne at dawn, then sunny afternoons dry the berries",
+      "Subterranean Roman limestone caves radiate steady autumn heat beneath the vineyards"
+    ],
+    "correctIndex": 2,
+    "tip": "Morning fog from the cold Ciron meeting the warmer Garonne encourages Botrytis spores to pierce thin Sémillon skins, while dry afternoon sun evaporates water and prevents destructive grey rot."
+  },
+  {
+    "id": "wine-extreme-45",
+    "type": "multiple-choice",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Roughly how much water weight do Valpolicella grapes lose during ~120 days of appassimento drying on bamboo arele racks for Masi Costasera Amarone?",
+    "options": [
+      "10% to 15% of their fresh weight",
+      "20% to 25% of their fresh weight",
+      "60% to 70% of their fresh weight",
+      "35% to 40% of their fresh weight"
+    ],
+    "correctIndex": 3,
+    "tip": "Costasera’s Corvina, Rondinella, and Molinara bunches lose 35–40% of their weight in airy fruttaio drying lofts—concentrating sugars, tannins, and dried-cherry intensity before fermenting dry."
+  },
+  {
+    "id": "wine-extreme-46",
+    "type": "odd-one-out",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Three of these sparkling wine sweetness terms represent dry styles, while ONE represents a noticeably sweet sparkling wine. Spot the sweet style:",
+    "options": [
+      "Demi-Sec",
+      "Brut Nature (Pas Dosé)",
+      "Extra Brut",
+      "Brut"
+    ],
+    "correctIndex": 0,
+    "tip": "Sparkling sweetness runs from driest to sweetest: Brut Nature (<3 g/L) → Extra Brut → Brut (<12 g/L) → Extra Dry (12–17 g/L, slightly off-dry!) → Sec → Demi-Sec (32–50 g/L, noticeably sweet) → Doux."
+  },
+  {
+    "id": "wine-extreme-47",
+    "type": "true-false",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "True or False: Counterintuitively, a sparkling wine labelled \"Extra Dry\" (such as many Proseccos) is actually slightly SWEETER than a sparkling wine labelled \"Brut\".",
+    "correctAnswer": true,
+    "tip": "True! \"Brut\" caps residual sugar at 12 g/L, whereas \"Extra Dry\" sits at 12–17 g/L—a classic sommelier trap when guests ask for the driest fizz on the menu."
+  },
+  {
+    "id": "wine-extreme-48",
+    "type": "true-false",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "True or False: All seven of Chablis’s prestigious Grand Cru vineyards sit side-by-side on a single southwest-facing hillside overlooking the town of Chablis.",
+    "correctAnswer": true,
+    "tip": "True! Blanchot, Bougros, Les Clos, Grenouilles, Preuses, Valmur, and Vaudésir form one continuous sun-drenched Kimmeridgian limestone slope on the Right Bank of the Serein."
+  },
+  {
+    "id": "wine-extreme-49",
+    "type": "multi-select",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Select ALL accurate statements about remuage (riddling), lees ageing, and Sobre Lías texture across The Mute Swan wine list:",
+    "options": [
+      "Extended lees ageing breaks down dead yeast cells to build creamy mousse and brioche notes",
+      "Remuage (riddling) gradually tilts and rotates bottles neck-down to gather sediment before disgorgement",
+      "Liqueur de tirage is added after disgorgement purely to adjust the final sweetness of Brut or Demi-Sec bottles",
+      "Still whites labelled Sobre Lías (such as Casal Caeiro Albariño) also gain creamy roundness from fine-lees contact"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "Liqueur de tirage (wine, sugar, yeast) starts the second fermentation before lees ageing; it is liqueur d’expédition (dosage) that tops up and sets final sweetness after disgorgement."
+  },
+  {
+    "id": "wine-extreme-50",
+    "type": "match-pairs",
+    "category": "wines",
+    "level": "extreme",
+    "prompt": "Match each specialised cellar technique or vessel to its Mute Swan wine:",
+    "pairs": [
+      {
+        "left": "Bamboo arele racks inside a fruttaio loft",
+        "right": "Masi Costasera Amarone Classico (35–40% weight loss)"
+      },
+      {
+        "left": "Jesuit concrete vats & Roman limestone caves",
+        "right": "Château Ksara Le Prieuré Rouge"
+      },
+      {
+        "left": "Cold Ciron/Garonne mist & Botrytis cinerea",
+        "right": "La Fleur d'Or Sauternes"
+      }
+    ],
+    "tip": "Connecting physical cellar architecture—bamboo drying lofts, subterranean Roman tunnels, and misty river confluences—turns technical mastery into memorable hospitality."
+  }
+]

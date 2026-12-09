@@ -1,0 +1,97 @@
+:root {
+  /* Mute Swan Pub × Duolingo Bright Palette */
+  --bg-base: #f7f5ee;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-hover: #eff6f7;
+  --bg-subtle: #ece9df;
+
+  --border-subtle: #dce2df;
+  --border-strong: #b8c6c2;
+
+  --text-primary: #252a29;
+  --text-secondary: #535e5c;
+  --text-muted: #788481;
+
+  /* Signature Mute Swan Sign Teal */
+  --swan-teal: #467782;
+  --swan-teal-bright: #568e9b;
+  --swan-teal-dark: #2f545d;
+  --swan-teal-dim: #e4f0f2;
+
+  /* Interior Sage & Honey Oak */
+  --sage: #6f876b;
+  --gold: #e59a28;
+  --gold-bright: #f2aa30;
+  --gold-dark: #b97510;
+  --gold-dim: #fff4db;
+
+  /* Duolingo Playful Action & Feedback Colors */
+  --success: #58cc02;
+  --success-dark: #46a302;
+  --success-text: #3b8700;
+  --success-bg: #d7ffb8;
+
+  --danger: #ff4b4b;
+  --danger-dark: #d42c2c;
+  --danger-text: #c92626;
+  --danger-bg: #ffdfe0;
+
+  --warning: #ff9600;
+  --warning-dark: #cc7800;
+  --warning-bg: #fff1d6;
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --shadow-card: 0 4px 0 #dce2df;
+  --shadow-modal: 0 18px 48px rgba(37, 42, 41, 0.22);
+
+  --font-display: 'Nunito', 'Segoe UI Rounded', 'Segoe UI', system-ui,
+    -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+  --font-sans: 'Nunito', 'Segoe UI Rounded', 'Segoe UI', system-ui,
+    -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(70, 119, 130, 0.1), transparent 44%),
+    radial-gradient(circle at 90% 10%, rgba(111, 135, 107, 0.1), transparent 40%),
+    radial-gradient(circle at 80% 100%, rgba(229, 154, 40, 0.08), transparent 45%);
+  background-attachment: fixed;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}

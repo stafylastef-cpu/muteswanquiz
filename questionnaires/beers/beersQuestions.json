@@ -1,0 +1,3212 @@
+[
+  {
+    "id": "beer-easy-01",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What style of beer is Guinness Draught?",
+    "options": [
+      "Irish dry stout",
+      "English dark mild",
+      "Sweet milk stout",
+      "German dark lager"
+    ],
+    "correctIndex": 0,
+    "tip": "Guinness Draught is a classic Irish dry stout brewed in Dublin—roasted barley gives it its dark colour, coffee-like dryness, and creamy head."
+  },
+  {
+    "id": "beer-easy-02",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "A guest orders an Estrella 0% on draught. What style and origin is it?",
+    "options": [
+      "A Czech 0.0% pilsner",
+      "A Spanish 0.0% lager",
+      "A Belgian 0.0% wheat beer",
+      "An Italian 0.0% pale ale"
+    ],
+    "correctIndex": 1,
+    "tip": "Estrella 0% is our crisp Spanish 0.0% alcohol-free draught lager—ideal for designated drivers who want a proper draught pint."
+  },
+  {
+    "id": "beer-easy-03",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Mahou is one of our always-on draught lagers. Which country does it originate from?",
+    "options": [
+      "Italy",
+      "Portugal",
+      "Spain",
+      "Mexico"
+    ],
+    "correctIndex": 2,
+    "tip": "Mahou is a classic Spanish lager originally brewed in Madrid—smooth, malty, and easy-drinking."
+  },
+  {
+    "id": "beer-easy-04",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Which country is our always-on draught lager Löwenbräu from?",
+    "options": [
+      "Austria",
+      "Switzerland",
+      "Czech Republic",
+      "Germany"
+    ],
+    "correctIndex": 3,
+    "tip": "Löwenbräu is a traditional German Helles-style lager brewed in Munich, Bavaria."
+  },
+  {
+    "id": "beer-easy-05",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Which always-on draught lager on our bar is brewed in Italy?",
+    "options": [
+      "Peroni",
+      "Mahou",
+      "Asahi",
+      "Budvar"
+    ],
+    "correctIndex": 0,
+    "tip": "Peroni is an iconic crisp Italian lager that pairs effortlessly with lighter dishes and aperitivo service."
+  },
+  {
+    "id": "beer-easy-06",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Asahi is a crisp, dry draught lager originally created in which country?",
+    "options": [
+      "South Korea",
+      "Japan",
+      "Thailand",
+      "China"
+    ],
+    "correctIndex": 1,
+    "tip": "Asahi Super Dry is a Japanese lager famous for its clean, crisp, ultra-dry finish."
+  },
+  {
+    "id": "beer-easy-07",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Where does our always-on draught lager Budvar come from?",
+    "options": [
+      "Poland",
+      "Germany",
+      "Czech Republic",
+      "Austria"
+    ],
+    "correctIndex": 2,
+    "tip": "Budějovický Budvar is brewed in České Budějovice in the Czech Republic—richer and slightly more floral than lighter Mediterranean lagers."
+  },
+  {
+    "id": "beer-easy-08",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What style of beer is Camden Eazy, brewed by London’s Camden Town Brewery?",
+    "options": [
+      "A 4.6% crisp Hells lager",
+      "A 4.0% traditional English bitter",
+      "A 4.8% dry Irish stout",
+      "A 5.0% hazy IPA"
+    ],
+    "correctIndex": 3,
+    "tip": "Camden Eazy is an easy-drinking 5.0% ABV hazy IPA from London with juicy tropical and stone-fruit notes."
+  },
+  {
+    "id": "beer-easy-09",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What style of beer is our always-on draught pour Erdinger?",
+    "options": [
+      "German Weissbier (wheat beer)",
+      "Belgian Abbey Dubbel",
+      "Czech Pilsner",
+      "English golden ale"
+    ],
+    "correctIndex": 0,
+    "tip": "Erdinger is a classic Bavarian Weissbier (wheat beer) with soft banana-and-clove notes and a thick, creamy foam head."
+  },
+  {
+    "id": "beer-easy-10",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "The Mute Swan’s always-on House Bitter on draught is brewed by St Austell in which English county?",
+    "options": [
+      "Devon",
+      "Cornwall",
+      "Surrey",
+      "Suffolk"
+    ],
+    "correctIndex": 1,
+    "tip": "St Austell Brewery is based in Cornwall and brews our traditional House Bitter."
+  },
+  {
+    "id": "beer-easy-11",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Aspall is our always-on draught cider. Which English county is Aspall Cyder from?",
+    "options": [
+      "Herefordshire",
+      "Somerset",
+      "Suffolk",
+      "Kent"
+    ],
+    "correctIndex": 2,
+    "tip": "Aspall Cyder has been pressed in Suffolk since 1728 and offers a crisp, dry-to-medium English cider profile."
+  },
+  {
+    "id": "beer-easy-12",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Which bottled beer on our always-on menu is a light, refreshing lager from Mexico?",
+    "options": [
+      "Peroni",
+      "Budvar",
+      "Mahou",
+      "Pacífico Clara"
+    ],
+    "correctIndex": 3,
+    "tip": "Pacífico Clara is a crisp Mexican pilsner-style lager stocked in bottles at The Mute Swan."
+  },
+  {
+    "id": "beer-easy-13",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Which always-on bottled lager on our menu is stocked in a certified gluten-free version?",
+    "options": [
+      "Peroni",
+      "Pacífico Clara",
+      "Mahou",
+      "Asahi"
+    ],
+    "correctIndex": 0,
+    "tip": "Peroni Gluten Free is our dedicated bottled gluten-free Italian lager (<20 ppm)—great for coeliac guests who still want a proper lager."
+  },
+  {
+    "id": "beer-easy-14",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Which 0.0% alcohol-free dark stout do we stock in bottles on our always-on menu?",
+    "options": [
+      "Adnams Ghost Ship 0.5%",
+      "Guinness 0.0%",
+      "Estrella 0%",
+      "Erdinger Alkoholfrei"
+    ],
+    "correctIndex": 1,
+    "tip": "Guinness 0.0% gives guests the familiar roasted, velvety stout character in a strictly 0.0% non-alcoholic serve."
+  },
+  {
+    "id": "beer-easy-15",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Adnams Ghost Ship 0.5% is an always-on low-alcohol pale ale from which part of England?",
+    "options": [
+      "Cornwall in the South West",
+      "Yorkshire in the North",
+      "Southwold in Suffolk",
+      "Burton upon Trent in Staffordshire"
+    ],
+    "correctIndex": 2,
+    "tip": "Adnams brews Ghost Ship 0.5% in the coastal town of Southwold, Suffolk, offering citrusy pale ale flavours at 0.5% ABV."
+  },
+  {
+    "id": "beer-easy-16",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Rekorderlig is our bottled Swedish fruit cider. Which three flavours are stocked at The Mute Swan?",
+    "options": [
+      "Wild Berries, Pear, and Spiced Apple",
+      "Blood Orange, Elderflower, and Dry Apple",
+      "Blackcurrant, Cloudy Lemon, and Peach",
+      "Strawberry-Lime, Mango-Raspberry, and Passionfruit"
+    ],
+    "correctIndex": 3,
+    "tip": "We stock three Swedish Rekorderlig fruit cider flavours in bottles: Strawberry-Lime, Mango-Raspberry, and Passionfruit."
+  },
+  {
+    "id": "beer-easy-17",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What best describes a \"lager\" for a customer new to beer?",
+    "options": [
+      "A crisp, clean, refreshing beer fermented slowly at cold temperatures",
+      "A bitter, fruity beer fermented quickly at warm temperatures",
+      "A thick, dark beer brewed with roasted barley and oats",
+      "A sour beer aged in wooden barrels with wild yeast"
+    ],
+    "correctIndex": 0,
+    "tip": "When a guest says they \"don’t normally like beer,\" pour them a crisp lager first—cold fermentation keeps the finish clean and low in bitterness, making it the easiest entry point on the bar."
+  },
+  {
+    "id": "beer-easy-18",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "How does an \"ale\" generally differ from a lager in how it is fermented?",
+    "options": [
+      "Ales are fermented cold with bottom-fermenting yeast for a crisp, neutral finish",
+      "Ales are fermented warmer with top-fermenting yeast, often giving richer, fruitier flavours",
+      "Ales are fermented with wild wine yeast in oak barrels for several months",
+      "Ales are always unfermented malt drinks with added carbonation"
+    ],
+    "correctIndex": 1,
+    "tip": "Warm, top-fermenting ale yeasts produce fuller, often fruitier flavours than cool-fermented lagers."
+  },
+  {
+    "id": "beer-easy-19",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What gives a stout (like Guinness) its very dark colour and roasted coffee or dark chocolate notes?",
+    "options": [
+      "Freshly brewed espresso added after fermentation",
+      "Dark caramel colouring added before kegging",
+      "Dark roasted barley and dark malts",
+      "Ageing in charred red wine casks"
+    ],
+    "correctIndex": 2,
+    "tip": "Stouts get their deep colour and dry roasted flavour naturally from heavily roasted barley and dark malts—not added coffee."
+  },
+  {
+    "id": "beer-easy-20",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Which traditional British dark beer style is closely related to stout, typically offering malty chocolate, toffee, and biscuit flavours?",
+    "options": [
+      "Pilsner",
+      "Weissbier",
+      "Gose",
+      "Porter"
+    ],
+    "correctIndex": 3,
+    "tip": "Porter is the historic London dark ale style that paved the way for stout, usually rich with chocolate and caramel malt notes."
+  },
+  {
+    "id": "beer-easy-21",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What does \"IPA\" stand for, and what flavour profile is it best known for?",
+    "options": [
+      "India Pale Ale — hop-forward with citrus, pine, or tropical aromas and noticeable bitterness",
+      "International Pale Ale — light-bodied and brewed without hops",
+      "Irish Porter Ale — dark, creamy, and heavily roasted",
+      "Imperial Pilsner Ale — crisp, dry, and cold-lagered"
+    ],
+    "correctIndex": 0,
+    "tip": "India Pale Ales showcase aromatic hops—from citrusy and piney to juicy and hazy—balanced against pale malt."
+  },
+  {
+    "id": "beer-easy-22",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "How would you describe a classic \"pale ale\" to a guest who finds IPAs too intense?",
+    "options": [
+      "A dark, roasted beer with heavy coffee bitterness",
+      "A golden-to-amber ale balancing gentle malt sweetness with moderate hop character",
+      "A tart, acidic beer brewed with souring bacteria",
+      "A sweet, high-ABV Belgian dark ale"
+    ],
+    "correctIndex": 1,
+    "tip": "Pale ales are usually lighter in body, ABV, and hop bitterness than full IPAs, making them a great step up from lager."
+  },
+  {
+    "id": "beer-easy-23",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "In a traditional British pub, what kind of beer is a \"bitter\" (such as our St Austell House Bitter)?",
+    "options": [
+      "A sharply sour beer brewed with lemon peel",
+      "A strong 8%+ ABV dark ale aged in oak",
+      "A balanced English amber/copper ale with gentle maltiness and a crisp hop finish",
+      "A crisp, pale German lager with extra carbonation"
+    ],
+    "correctIndex": 2,
+    "tip": "Despite the name, English bitter is not harshly bitter—it is a smooth, malty, sessionable amber ale."
+  },
+  {
+    "id": "beer-easy-24",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What is cider primarily fermented from?",
+    "options": [
+      "Malted barley and roasted wheat",
+      "Sugar cane molasses",
+      "Pressed white grapes",
+      "Pressed apple juice (and sometimes other fruit juices)"
+    ],
+    "correctIndex": 3,
+    "tip": "Cider is made by fermenting apple juice rather than cereal grains—which is also why pure ciders are naturally gluten-free."
+  },
+  {
+    "id": "beer-easy-25",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What makes a German Weissbier (wheat beer) like Erdinger distinct from a standard lager?",
+    "options": [
+      "A high proportion of malted wheat, creating a hazy look, thick foam head, and soft banana-and-clove notes",
+      "It is brewed with rice and maize for an ultra-dry, clear finish",
+      "It is served completely flat with no carbonation",
+      "It is brewed with dark roasted barley for a smoky coffee taste"
+    ],
+    "correctIndex": 0,
+    "tip": "Wheat malt and traditional Bavarian yeast give Weissbier its natural cloudiness, creamy foam, and fruity-spicy aroma."
+  },
+  {
+    "id": "beer-easy-26",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Which description best matches a \"Pilsner\" beer?",
+    "options": [
+      "A thick, sweet dark stout brewed with lactose",
+      "A crisp, golden lager originating in the Czech Republic with floral hop aroma and a clean bitter finish",
+      "A cloudy, unfiltered wheat beer with banana and clove notes",
+      "A malty, copper-coloured English cask bitter"
+    ],
+    "correctIndex": 1,
+    "tip": "Pilsner is a classic golden lager style (first brewed in Plzeň) known for crisp refreshment and delicate hop character."
+  },
+  {
+    "id": "beer-easy-27",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What should a guest expect if they order a \"sour beer\" from a guest tap or fridge?",
+    "options": [
+      "A beer that has gone off in the cellar and needs swapping",
+      "A heavily roasted dark ale with strong coffee bitterness",
+      "A deliberately tart, tangy, and refreshing flavour profile, often paired with fruit",
+      "A traditional English bitter served with a dash of lime cordial"
+    ],
+    "correctIndex": 2,
+    "tip": "Sour beers are intentionally brewed to be tart and zesty—great to recommend to fans of dry cider or tart cocktails."
+  },
+  {
+    "id": "beer-easy-28",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What does the term \"session beer\" mean on a pub menu?",
+    "options": [
+      "A high-strength beer over 8% ABV meant to be sipped slowly",
+      "A seasonal beer only brewed for a single month each year",
+      "A small taster pour served before ordering a full pint",
+      "A lower-ABV beer (usually under 4.5%) brewed to be enjoyed over a longer session"
+    ],
+    "correctIndex": 3,
+    "tip": "When a guest mentions they have work tomorrow or are pacing themselves for a long afternoon, steer them toward anything under 4.5% ABV so they get full flavour without high alcohol."
+  },
+  {
+    "id": "beer-easy-29",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "A designated driver asks for a strictly 0.0% alcohol-free beer on draught. Which tap should you pour?",
+    "options": [
+      "Estrella 0%",
+      "Adnams Ghost Ship",
+      "Guinness 0.0%",
+      "Peroni Gluten Free"
+    ],
+    "correctIndex": 0,
+    "tip": "Estrella 0% is our 0.0% alcohol-free draught lager—Guinness 0.0% is stocked in bottles/cans, and Ghost Ship is 0.5% ABV."
+  },
+  {
+    "id": "beer-easy-30",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Which low-alcohol bottled beer on our always-on menu is 0.5% ABV rather than strictly 0.0%?",
+    "options": [
+      "Guinness Zero",
+      "Adnams Ghost Ship",
+      "Estrella Free Damm",
+      "Peroni Gluten Free"
+    ],
+    "correctIndex": 1,
+    "tip": "Adnams Ghost Ship 0.5% is classed as low-alcohol (0.5% ABV); always flag this if a guest requires strictly 0.0%."
+  },
+  {
+    "id": "beer-easy-31",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "A guest enjoys dark stouts but is avoiding alcohol tonight. Which alcohol-free drink should you recommend?",
+    "options": [
+      "Estrella 0%",
+      "Adnams Ghost Ship 0.5%",
+      "Guinness 0.0%",
+      "Peroni 0.0%"
+    ],
+    "correctIndex": 2,
+    "tip": "Guinness 0.0% delivers the roasted, velvety character of Guinness without the alcohol."
+  },
+  {
+    "id": "beer-easy-32",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Why is it good bar practice to clarify the difference between 0.0% (Estrella 0%, Guinness 0.0%) and 0.5% (Adnams Ghost Ship 0.5%)?",
+    "options": [
+      "Because 0.5% beers must be served in half-pint glasses only",
+      "Because 0.0% beers are legally classed as soft drinks and cannot be sold to under-18s",
+      "Because 0.5% beers contain double the calories of 0.0% beers",
+      "Because some guests avoid all alcohol for religious, medical, or personal reasons and need strictly 0.0%"
+    ],
+    "correctIndex": 3,
+    "tip": "In the UK, \"alcohol-free\" covers up to 0.05% ABV while \"low-alcohol\" covers up to 1.2% ABV—always let guests choose knowingly."
+  },
+  {
+    "id": "beer-easy-33",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "How is Peroni Gluten Free made safe to be labelled gluten-free under UK and EU rules?",
+    "options": [
+      "An enzyme breaks down the gluten in the barley below 20 parts per million (<20 ppm)",
+      "It is fermented from pressed apples instead of grain",
+      "It is brewed solely from rice and corn with no barley",
+      "It is filtered through charcoal to remove all proteins"
+    ],
+    "correctIndex": 0,
+    "tip": "Peroni Gluten Free is brewed with barley and treated with an enzyme so tested batches remain under the <20 ppm UK/EU gluten-free limit."
+  },
+  {
+    "id": "beer-easy-34",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Why are Aspall draught cider and Rekorderlig bottled ciders naturally gluten-free?",
+    "options": [
+      "They are treated with a gluten-removing enzyme before bottling",
+      "They are made from apples and fruit rather than gluten-containing grains like barley or wheat",
+      "They are distilled after fermentation to remove gluten proteins",
+      "They are brewed using hops instead of yeast"
+    ],
+    "correctIndex": 1,
+    "tip": "Ciders are fermented from fruit rather than cereal grains, making Aspall and Rekorderlig naturally gluten-free (note: ciders still contain sulphites)."
+  },
+  {
+    "id": "beer-easy-35",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Which two common brewing grains must always be flagged under UK allergen rules because they contain gluten?",
+    "options": [
+      "Rice and maize (corn)",
+      "Sorghum and millet",
+      "Barley and wheat",
+      "Buckwheat and quinoa"
+    ],
+    "correctIndex": 2,
+    "tip": "Cereals containing gluten (such as barley, wheat, rye, and oats) are one of the 14 UK regulated allergens."
+  },
+  {
+    "id": "beer-easy-36",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "A coeliac guest asks if they can drink our draught Erdinger Weissbier. What should you tell them?",
+    "options": [
+      "Yes — German wheat beers are brewed with gluten-free wheat",
+      "Yes — the yeast settles out all of the gluten in the cellar",
+      "Only if they drink a half pint to stay under the daily limit",
+      "No — Erdinger Weissbier is brewed with wheat and barley, both of which contain gluten"
+    ],
+    "correctIndex": 3,
+    "tip": "Wheat beers contain significant gluten from both wheat and barley; direct coeliac guests to Peroni Gluten Free, Aspall, or Rekorderlig instead."
+  },
+  {
+    "id": "beer-easy-37",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Why are some traditional beers and cask ales NOT suitable for vegans?",
+    "options": [
+      "Some breweries use animal-derived finings (such as fish isinglass) or ingredients like lactose and honey",
+      "All brewing yeast is classified as an animal product",
+      "Barley malt cannot be processed without gelatine",
+      "Cask ales are always conditioned with milk sugar"
+    ],
+    "correctIndex": 0,
+    "tip": "Isinglass (from fish swim bladders), gelatine, lactose (milk sugar), and honey are the main reasons a beer may not be vegan."
+  },
+  {
+    "id": "beer-easy-38",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "A vegan guest asks for reliable vegan-friendly choices from our always-on menu. Which group is accurate?",
+    "options": [
+      "All cask ales, milk stouts, and honey bitters are vegan-friendly",
+      "Aspall draught cider, Rekorderlig bottled ciders, and Guinness (Draught & 0.0%) are all vegan-friendly",
+      "Only bottled lagers are vegan; Guinness Draught still uses fish finings",
+      "Aspall draught cider is vegan, but Rekorderlig bottled ciders contain gelatine"
+    ],
+    "correctIndex": 1,
+    "tip": "Always distinguish between draught and bottled ciders for vegan guests—while Guinness Draught and Aspall draught are vegan-friendly, sticking to bottled Rekorderlig avoids any cross-line finings concerns on guest taps."
+  },
+  {
+    "id": "beer-easy-39",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "How many millilitres are in a standard UK imperial pint of draught beer or cider?",
+    "options": [
+      "473 ml",
+      "500 ml",
+      "568 ml",
+      "600 ml"
+    ],
+    "correctIndex": 2,
+    "tip": "A UK imperial pint is 568 ml (20 fluid ounces)—larger than a 500 ml European bottle or a 473 ml US pint."
+  },
+  {
+    "id": "beer-easy-40",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "When a guest asks for a half pint in a UK pub, what exact measure are you serving?",
+    "options": [
+      "200 ml",
+      "250 ml",
+      "330 ml",
+      "284 ml"
+    ],
+    "correctIndex": 3,
+    "tip": "A UK half pint is 284 ml (10 fluid ounces). Always use a stamped or lined half-pint glass for legal measure accuracy."
+  },
+  {
+    "id": "beer-easy-41",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "When pouring most draught lagers and ales, at what angle should you hold the glass at the start of the pour?",
+    "options": [
+      "Around 45 degrees, gradually straightening the glass as it fills",
+      "Completely upright from the start so the beer hits the bottom directly",
+      "Flat at 90 degrees until the glass is half full",
+      "At 15 degrees so the nozzle stays submerged in the beer"
+    ],
+    "correctIndex": 0,
+    "tip": "Starting at a 45° angle lets beer run gently down the inside wall, then tilting upright creates a neat, controlled head."
+  },
+  {
+    "id": "beer-easy-42",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Why must you check every beer glass for grease, lipstick, or detergent residue before pouring?",
+    "options": [
+      "It causes the beer to lose its alcohol content",
+      "Grease and residue kill the foam head and cause bubbles to stick to the inside of the glass",
+      "It makes the beer taste overly hoppy and bitter",
+      "It prevents the glass from holding a full 568 ml pint"
+    ],
+    "correctIndex": 1,
+    "tip": "Look for \"nucleation\" bubbles clinging to the glass wall—a sign the glass isn’t beer-clean and needs swapping before serving."
+  },
+  {
+    "id": "beer-easy-43",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Why should you never let the draught tap nozzle dip into the beer inside the glass while pouring?",
+    "options": [
+      "It forces too much CO₂ into the glass and causes over-foaming",
+      "It warms the beer up above cellar temperature",
+      "It is unhygienic and can contaminate the nozzle and spoil the foam head",
+      "It reverses the pressure in the cellar line"
+    ],
+    "correctIndex": 2,
+    "tip": "Keep the tap spout just clear of the rising beer and foam for clean hygiene and crisp presentation."
+  },
+  {
+    "id": "beer-easy-44",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What is the correct method for pouring a classic pint of draught Guinness?",
+    "options": [
+      "Pour straight to the brim in one continuous pour at 90 degrees",
+      "Fill halfway upright, wait 10 seconds, then top up at 45 degrees",
+      "Pour slowly into a chilled lager flute without pausing",
+      "Use a two-part pour: fill to about three-quarters at 45°, let it settle, then top up slowly"
+    ],
+    "correctIndex": 3,
+    "tip": "Allowing the two-part Guinness pour to settle (around two minutes) creates the signature creamy, domed white head."
+  },
+  {
+    "id": "beer-easy-45",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Why should we serve always-on beers like Guinness, Peroni, Asahi, and Erdinger in their matching branded glasses whenever available?",
+    "options": [
+      "The glass shape is designed to support each beer’s carbonation, head retention, and aroma",
+      "UK licensing law forbids pouring branded beer into plain pint glasses",
+      "Branded glasses are insulated to keep beer cold for twice as long",
+      "Each branded glass holds a different legal measure than 568 ml"
+    ],
+    "correctIndex": 0,
+    "tip": "Correct glassware shows off the beer as the brewer intended and ensures accurate pint/half-pint presentation at the table."
+  },
+  {
+    "id": "beer-easy-46",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Before pouring Erdinger Weissbier into its tall wheat beer glass, why is a quick cold-water rinse helpful?",
+    "options": [
+      "To soften the banana-and-clove aroma of the wheat yeast",
+      "To chill the glass and help tame excessive wheat-beer foaming",
+      "To make the beer pour crystal clear instead of hazy",
+      "To remove any natural carbonation before serving"
+    ],
+    "correctIndex": 1,
+    "tip": "A quick rinse with cold clean water cools a tall Weizen glass and prevents wild foaming during the pour."
+  },
+  {
+    "id": "beer-easy-47",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "When pouring a bottle of wheat beer (Weissbier) that has natural yeast sediment at the bottom, what should you do with the last finger-width of beer?",
+    "options": [
+      "Leave it in the bottle so the pint stays clear",
+      "Shake the closed bottle vigorously before popping the cap",
+      "Gently swirl the bottle to lift the yeast sediment, then pour it smoothly onto the foam head",
+      "Strain it through a fine cocktail strainer before pouring"
+    ],
+    "correctIndex": 2,
+    "tip": "Swirling the final measure lifts the flavourful natural yeast into the glass for that signature cloudy Weissbier finish."
+  },
+  {
+    "id": "beer-easy-48",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What is the main service difference between pouring draught beer and serving bottled beer at the bar?",
+    "options": [
+      "Bottled beer should always be served without a glass",
+      "Draught beer is only ever served in full pints, never half pints",
+      "Bottled beer is always stronger in ABV than draught beer",
+      "Draught is poured to measured pints or half pints from taps, while bottled beers come in fixed bottle sizes served chilled with a clean glass"
+    ],
+    "correctIndex": 3,
+    "tip": "Always offer a clean, chilled glass with bottled beers (unless the guest prefers the bottle) and check whether they want lime or ice only if requested."
+  },
+  {
+    "id": "beer-easy-49",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Before recommending one of The Mute Swan’s rotating guest beers, what should you quickly check on the bar?",
+    "options": [
+      "Only whether the keg was tapped today or yesterday",
+      "The current pump clip or tap badge for the brewery, beer style, ABV, and tasting notes",
+      "Only the colour of the branded glassware in the fridge",
+      "Whether the brewery is listed on the wine menu"
+    ],
+    "correctIndex": 1,
+    "tip": "Guest lines change regularly—checking the pump clip or tap badge ensures you give accurate style, ABV, and allergen info."
+  },
+  {
+    "id": "beer-easy-50",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "What does \"rotating guest beers\" mean on The Mute Swan’s bar?",
+    "options": [
+      "Beers only served during private functions and events",
+      "Bottled beers stocked exclusively in the back cellar",
+      "Changing taps that showcase different independent breweries (like Twickenham, Sambrook’s, Hogs Back, DEYA, or Siren) alongside our always-on range",
+      "Always-on lagers that are moved to different taps each week"
+    ],
+    "correctIndex": 2,
+    "tip": "Our rotating guest lines keep the bar fresh with local Surrey/London brewers and standout UK craft and cask producers."
+  },
+  {
+    "id": "beer-medium-01",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Which Twickenham Fine Ales brew is their famous flagship golden ale?",
+    "options": [
+      "Twickenham Pale",
+      "Naked Ladies",
+      "Red Sky",
+      "Winter Star"
+    ],
+    "correctIndex": 1,
+    "tip": "Naked Ladies (4.4% ABV) is an easy sell for fans of bright, citrusy golden ales—and sharing that it’s named after the water-nymph statues in Twickenham’s York House gardens always gets a smile at the bar."
+  },
+  {
+    "id": "beer-medium-02",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Which South West London area is home to Sambrook’s Brewery, and what is its 3.8% flagship best bitter?",
+    "options": [
+      "Battersea — Wandle",
+      "Wandsworth — Junction",
+      "Wandsworth — Wandle",
+      "Battersea — Pumphouse"
+    ],
+    "correctIndex": 2,
+    "tip": "Pitch Wandle (3.8% ABV) to lager drinkers curious about cask ale—named after the river running through Wandsworth, it’s golden, zesty, and light enough to be an easy crossover pint."
+  },
+  {
+    "id": "beer-medium-03",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Which South West London town is The Park Brewery based in, known for hop-forward pales inspired by nearby Richmond Park?",
+    "options": [
+      "Kingston upon Thames, SW London",
+      "Richmond upon Thames, SW London",
+      "Wimbledon Village, SW London",
+      "Twickenham, SW London"
+    ],
+    "correctIndex": 0,
+    "tip": "The Park Brewery is based in Kingston upon Thames (SW London) and draws beer names and inspiration from neighbouring Richmond Park."
+  },
+  {
+    "id": "beer-medium-04",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Which South West London brewery produces Quartermaine IPA, Copper Leaf red ale, and The Common?",
+    "options": [
+      "Sambrook’s Brewery",
+      "The Park Brewery",
+      "Twickenham Fine Ales",
+      "Wimbledon Brewery"
+    ],
+    "correctIndex": 3,
+    "tip": "Use Wimbledon’s core range to guide indecisive guests: point hop fans to Quartermaine IPA, malty bitter drinkers to Copper Leaf, and anyone wanting a lighter, crisp pint to The Common."
+  },
+  {
+    "id": "beer-medium-05",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Where is Hogs Back Brewery located?",
+    "options": [
+      "Guildford, Surrey",
+      "Tongham, Surrey",
+      "Farnham, Surrey",
+      "Dorking, Surrey"
+    ],
+    "correctIndex": 1,
+    "tip": "Mention that Tongham sits right in Surrey’s historic Farnham hop-growing belt—Hogs Back even harvests its own Fuggles hops on-site next to the brewery, making it a great local-heritage pitch for cask ale fans."
+  },
+  {
+    "id": "beer-medium-05b",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "What does Hogs Back Brewery’s flagship bitter \"TEA\" stand for?",
+    "options": [
+      "Tongham Export Ale",
+      "Toasted English Amber",
+      "Traditional English Ale",
+      "Traditional Extra Ale"
+    ],
+    "correctIndex": 2,
+    "tip": "Recommend TEA (4.2% ABV) when a guest asks for a classic, reliable British pint—it hits the sweet spot between malty richness and gentle hop bitterness without feeling heavy."
+  },
+  {
+    "id": "beer-medium-06",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Which award-winning bitter is the flagship beer of Surrey Hills Brewery, based at Denbies Wine Estate in Dorking?",
+    "options": [
+      "DB One Bitter",
+      "Wandle Bitter",
+      "Shere Drop",
+      "TEA"
+    ],
+    "correctIndex": 2,
+    "tip": "Pitch Shere Drop (4.2% ABV) as a former CAMRA Champion Beer of Britain—it’s a pale, refreshing best bitter with a crisp citrus hop finish, and mentioning it’s brewed right inside Denbies Wine Estate in Dorking is an instant conversation starter at the bar."
+  },
+  {
+    "id": "beer-medium-07",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Which Surrey village, just outside Dorking, is home to Dorking Brewery?",
+    "options": [
+      "Shere, Surrey",
+      "Tongham, Surrey",
+      "Bramley, Surrey",
+      "Capel, Surrey"
+    ],
+    "correctIndex": 3,
+    "tip": "Dorking Brewery is based at Aldhurst Farm in Capel, just south of Dorking—a handy detail so you don’t confuse them with Surrey Hills Brewery, which is brewed inside Dorking at Denbies Wine Estate."
+  },
+  {
+    "id": "beer-medium-07b",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "What style of beer is Dorking Brewery’s core beer Pilcrow?",
+    "options": [
+      "Traditional best bitter",
+      "Modern pale ale",
+      "Dark English porter",
+      "Dry Czech pilsner"
+    ],
+    "correctIndex": 1,
+    "tip": "Recommend Pilcrow (4.2% ABV) to guests who usually drink lager or light golden ales and want a fresh step up—its crisp, modern hop profile brings bright citrus notes without heavy bitterness."
+  },
+  {
+    "id": "beer-medium-08",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Where is DEYA Brewing Company based?",
+    "options": [
+      "Cheltenham, Gloucestershire",
+      "Bristol",
+      "Stroud, Gloucestershire",
+      "Bath, Somerset"
+    ],
+    "correctIndex": 0,
+    "tip": "DEYA is one of the UK’s most respected independent craft breweries—mentioning they brew in Cheltenham is a great talking point for guests who enjoy modern British craft beer."
+  },
+  {
+    "id": "beer-medium-08b",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "What style of beer is DEYA’s flagship brew, Steady Rolling Man?",
+    "options": [
+      "West Coast IPA",
+      "Traditional English bitter",
+      "Hazy pale ale",
+      "Crisp German pilsner"
+    ],
+    "correctIndex": 2,
+    "tip": "Pitch Steady Rolling Man (5.2% ABV) to guests who want big, juicy tropical hop flavours without harsh bitterness—its soft, hazy body makes it smooth and easy-drinking."
+  },
+  {
+    "id": "beer-medium-09",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Where is Verdant Brewing Co based, and which beer serves as its flagship 4.5% extra pale ale?",
+    "options": [
+      "St Austell, Cornwall — Tribute",
+      "Falmouth, Cornwall — Headband",
+      "Penryn, Cornwall — Lightbulb",
+      "Newquay, Cornwall — Atlantic"
+    ],
+    "correctIndex": 2,
+    "tip": "Verdant is based in Penryn near Falmouth, Cornwall; Lightbulb is its approachable 4.5% extra pale ale alongside bigger hazy IPAs."
+  },
+  {
+    "id": "beer-medium-10",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "What style of beer is Broken Dream, the award-winning flagship from Berkshire’s Siren Craft Brew?",
+    "options": [
+      "Barrel-aged imperial porter",
+      "Coffee breakfast milk stout",
+      "Traditional ruby best bitter",
+      "West Coast double IPA"
+    ],
+    "correctIndex": 1,
+    "tip": "Siren Craft Brew (Finchampstead, Berkshire) won CAMRA Supreme Champion Beer of Britain with Broken Dream, a 6.5% breakfast stout with lactose and coffee."
+  },
+  {
+    "id": "beer-medium-11",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Arbor Ales (maker of Yakima Valley IPA) is a staple of which UK city’s independent craft and cask brewing scene?",
+    "options": [
+      "Cardiff",
+      "Exeter",
+      "Bath",
+      "Bristol"
+    ],
+    "correctIndex": 3,
+    "tip": "Both Arbor Ales and Bristol Beer Factory are staples of Bristol’s independent craft and cask brewing scene."
+  },
+  {
+    "id": "beer-medium-12",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Which citrus pale ale is the modern flagship of Southwold’s Adnams Brewery—also stocked at The Mute Swan in a 0.5% bottle?",
+    "options": [
+      "Ghost Ship",
+      "Broadside",
+      "Southwold Bitter",
+      "Mosaic Pale Ale"
+    ],
+    "correctIndex": 0,
+    "tip": "Adnams brews in coastal Southwold, Suffolk; Ghost Ship is its citrusy pale ale, and the 0.5% bottle is an always-on low-alcohol favourite."
+  },
+  {
+    "id": "beer-medium-13",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Both Timothy Taylor’s (Keighley, maker of Landlord) and Ilkley Brewery (Ilkley, maker of Mary Jane) are based in which Yorkshire county?",
+    "options": [
+      "North Yorkshire",
+      "South Yorkshire",
+      "West Yorkshire",
+      "East Riding of Yorkshire"
+    ],
+    "correctIndex": 2,
+    "tip": "Keighley and Ilkley sit close together in West Yorkshire, giving us both classic Landlord pale ale and Ilkley’s citrusy Mary Jane session pale."
+  },
+  {
+    "id": "beer-medium-14",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Which Welsh city is Tiny Rebel based in, famed for its colourful tropical IPA Clwb Tropica?",
+    "options": [
+      "Cardiff",
+      "Newport",
+      "Swansea",
+      "Wrexham"
+    ],
+    "correctIndex": 1,
+    "tip": "Tiny Rebel hails from Newport, South Wales, and is best known for bold, approachable beers like Clwb Tropica and Cwtch."
+  },
+  {
+    "id": "beer-medium-15",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Thornbridge (Jaipur IPA) is based in Bakewell, Derbyshire; where is Oakham Ales (famous for Citra) based?",
+    "options": [
+      "Oakham, Rutland",
+      "Nottingham, Nottinghamshire",
+      "Norwich, Norfolk",
+      "Peterborough, Cambridgeshire"
+    ],
+    "correctIndex": 3,
+    "tip": "Thornbridge calls Bakewell (Derbyshire) home, while Oakham Ales brews in Peterborough, Cambridgeshire, and pioneered single-hop Citra in the UK."
+  },
+  {
+    "id": "beer-medium-16",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Both Burning Sky (Firle, famed for saisons) and Gun Brewery (Chiddingly, maker of Scaramanga) are based in which county?",
+    "options": [
+      "East Sussex",
+      "West Sussex",
+      "Hampshire",
+      "Kent"
+    ],
+    "correctIndex": 0,
+    "tip": "Both Burning Sky (Firle) and Gun Brewery (Chiddingly) brew in rural East Sussex."
+  },
+  {
+    "id": "beer-medium-17",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "In modern brewing, what is the classic grain distinction between a stout and a porter?",
+    "options": [
+      "Porters use roasted unmalted barley; stouts use pale crystal malts",
+      "Stouts use high wheat ratios; porters rely on oat husks",
+      "Stouts use roasted unmalted barley; porters use dark malted barley",
+      "Porters are bottom-fermented lagers; stouts are top-fermented ales"
+    ],
+    "correctIndex": 2,
+    "tip": "While both are dark ales, roasted unmalted barley gives stouts their signature espresso-like dryness, whereas chocolate/brown malts give porters softer toffee and cocoa."
+  },
+  {
+    "id": "beer-medium-18",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A guest asks how German Weissbier (like Erdinger) differs in flavour from Belgian Witbier. What is the key difference?",
+    "options": [
+      "Weissbier gives banana and clove; Witbier adds orange peel and coriander",
+      "Weissbier adds orange peel and coriander; Witbier gives banana and clove",
+      "Weissbier relies on crisp noble hops; Witbier uses sour wild fermentation",
+      "Weissbier is crystal clear and filtered; Witbier is dark and roasted"
+    ],
+    "correctIndex": 0,
+    "tip": "Bavarian Weissbier showcases yeast-driven banana and clove flavours; Belgian Witbier uses spiced orange peel and coriander for a zesty citrus profile."
+  },
+  {
+    "id": "beer-medium-19",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "How does a Czech Pilsner (such as Budvar) compare to a Munich Helles lager (such as Löwenbräu)?",
+    "options": [
+      "Helles is noticeably more hop-bitter, while Pilsner is malt-led",
+      "Pilsner has firmer noble-hop bite; Helles is softer and malt-led",
+      "Pilsner is brewed with wheat malt; Helles uses rice for dryness",
+      "Pilsner is amber and caramel-sweet; Helles is dark and roasted"
+    ],
+    "correctIndex": 1,
+    "tip": "Both are pale lagers, but Pilsners dial up crisp noble-hop bitterness and aroma, whereas Munich Helles showcases smooth, lightly sweet pale malt."
+  },
+  {
+    "id": "beer-medium-20",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "How does a Milk Stout (like Siren’s Broken Dream) taste compared to an Irish Dry Stout (like Guinness)?",
+    "options": [
+      "Milk Stout is drier and more roasted with a bitter finish",
+      "Milk Stout uses nitrogen gas for smoothness without sweetness",
+      "Milk Stout is brewed with wheat for a lighter, tart finish",
+      "Milk Stout contains lactose, making it sweeter and fuller-bodied"
+    ],
+    "correctIndex": 3,
+    "tip": "Brewer’s yeast cannot ferment lactose (milk sugar), so Milk Stouts retain residual sweetness and creamy body compared to dry, roasty Guinness."
+  },
+  {
+    "id": "beer-medium-21",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A guest wants a juicy, low-bitterness IPA like Camden Eazy rather than a West Coast IPA. How do the two styles contrast?",
+    "options": [
+      "Hazy IPAs are soft and fruity; West Coast IPAs are clear, dry, and bitter",
+      "Hazy IPAs are clear, dry, and piney; West Coast IPAs are soft and cloudy",
+      "Hazy IPAs are always darker and maltier; West Coast IPAs are wheat beers",
+      "Hazy IPAs are higher in ABV; West Coast IPAs are always session-strength"
+    ],
+    "correctIndex": 0,
+    "tip": "Hazy/New England IPAs like Camden Eazy keep bitterness gentle and spotlight juicy fruit aromas, whereas West Coast IPAs finish crisp, resinous, and bitter."
+  },
+  {
+    "id": "beer-medium-22",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "What gives sour beers (such as Berliner Weisse, Gose, or modern fruited sours) their signature refreshing tartness?",
+    "options": [
+      "Late dry-hopping with acidic citrus-forward hop oils",
+      "High-temperature ale yeast stressed during fermentation",
+      "Lactic acid produced by bacteria or wild yeast cultures",
+      "Citric acid powder stirred in right before kegging"
+    ],
+    "correctIndex": 2,
+    "tip": "Friendly brewing bacteria or wild cultures convert sugars into lactic acid, creating clean, mouth-watering tartness akin to citrus or yoghurt."
+  },
+  {
+    "id": "beer-medium-23",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "How does a traditional British Bitter (like our St Austell House Bitter) differ from a Golden Ale (like Twickenham’s Naked Ladies)?",
+    "options": [
+      "Bitter is paler and more citrus-led; Golden Ale is darker amber",
+      "Bitter is amber with toasted malt; Golden Ale is paler and brisker",
+      "Bitter is always kegged cold; Golden Ale is only served on cask",
+      "Bitter is fermented cold like lager; Golden Ale is fermented warm"
+    ],
+    "correctIndex": 1,
+    "tip": "British Bitters highlight amber malts (biscuit, light caramel) balanced by traditional hops, while Golden Ales use pale malt for a lighter, brisker hop character."
+  },
+  {
+    "id": "beer-medium-24",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Why does Japanese rice lager Asahi Super Dry taste noticeably crisper and drier than maltier European lagers like Mahou or Löwenbräu?",
+    "options": [
+      "It is brewed with extra bittering hops and dark Munich malt",
+      "It is fermented with wild champagne yeast for zero malt body",
+      "It is aged in oak barrels to strip out residual sweetness",
+      "Rice and maize adjuncts ferment cleanly with minimal sweetness"
+    ],
+    "correctIndex": 3,
+    "tip": "Adjuncts like rice and maize lighten the body and ferment very cleanly, giving Asahi its hallmark sharp, dry \"karakuchi\" finish."
+  },
+  {
+    "id": "beer-medium-25",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "What gives Czech lager Budvar (Budějovický Budvar) its richer malt depth and herbal hop character compared to lighter Mediterranean lagers like Peroni?",
+    "options": [
+      "All-barley Moravian malt and Czech Saaz noble hops",
+      "Maize and rice adjuncts with American Cascade hops",
+      "Dark roasted chocolate malt and English Fuggle hops",
+      "Malted wheat and Belgian coriander spice"
+    ],
+    "correctIndex": 0,
+    "tip": "Budvar relies on Moravian malt and aromatic Saaz hops rather than maize/rice adjuncts, giving a rounder golden malt palate and delicate herbal spice."
+  },
+  {
+    "id": "beer-medium-26",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "When describing draught Erdinger Weissbier to a guest, which two classic flavour notes come naturally from its yeast rather than added fruit or spice?",
+    "options": [
+      "Orange peel and coriander",
+      "Banana and clove",
+      "Grapefruit and pine",
+      "Espresso and dark chocolate"
+    ],
+    "correctIndex": 1,
+    "tip": "Traditional Bavarian wheat beer yeast produces esters (banana) and phenols (clove) without any actual fruit or spices in the recipe."
+  },
+  {
+    "id": "beer-medium-27",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "When a guest brewery like Burning Sky pours a farmhouse Saison, what tasting profile should you describe?",
+    "options": [
+      "Cloudy, sweet, and creamy with banana and clove notes",
+      "Rich, malty, and amber with caramel and toffee notes",
+      "Jet-black, syrupy, and thick with dark coffee notes",
+      "Dry, briskly carbonated, and peppery with fruity yeast esters"
+    ],
+    "correctIndex": 3,
+    "tip": "Saisons are Belgian-rooted farmhouse ales famed for high attenuation (very dry finish), lively carbonation, and peppery, citrusy yeast complexity."
+  },
+  {
+    "id": "beer-medium-28",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "How does a \"session\" pale ale (typically 3.5%–4.2% ABV) compare to a standard IPA (around 5.5%–7.0% ABV)?",
+    "options": [
+      "Session pales use dark roasted malts, while IPAs use only pale malt",
+      "Session pales are always cask ales, while IPAs are only kegged",
+      "Session pales keep ABV lower while preserving bright hop aroma",
+      "Session pales are unfiltered and hazy, while IPAs are always clear"
+    ],
+    "correctIndex": 2,
+    "tip": "A session beer keeps ABV modest so guests can enjoy more than one comfortably without sacrificing hop character."
+  },
+  {
+    "id": "beer-medium-29",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Both Guinness Draught and a dark lager look nearly black in the glass. How does Guinness feel different on the palate?",
+    "options": [
+      "Mixed nitrogen gas makes it creamy; dark lagers are briskly fizzy",
+      "Higher carbonation gives extra bite; dark lagers feel smooth and flat",
+      "Added lactose softens the body; dark lagers rely on tart wheat malt",
+      "Guinness is served warm on handpump; dark lagers are served ice-cold"
+    ],
+    "correctIndex": 0,
+    "tip": "Mixed-gas (nitrogen + CO2) dispense creates tiny, stable bubbles for Guinness’s signature creamy foam and smooth, gentle mouthfeel."
+  },
+  {
+    "id": "beer-medium-30",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A cider drinker is choosing between draught Aspall and bottled Rekorderlig. How do their flavour profiles compare?",
+    "options": [
+      "Aspall is sweet fruit cider; Rekorderlig is dry Suffolk apple cider",
+      "Both are dry, cloudy farmhouse ciders pressed from bitter apples",
+      "Aspall is sparkling pear perry; Rekorderlig is dry vintage apple cider",
+      "Aspall is crisp Suffolk apple cider; Rekorderlig is sweet fruit cider"
+    ],
+    "correctIndex": 3,
+    "tip": "Match the guest’s sweet tooth: Aspall delivers crisp, classic apple refreshment; Rekorderlig offers sweet fruit profiles (Strawberry-Lime, Mango-Raspberry, Passionfruit)."
+  },
+  {
+    "id": "beer-medium-31",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "When a beer such as Camden Eazy or Erdinger is described as \"unfiltered\", what remains suspended in the glass?",
+    "options": [
+      "Unfermented maltose sugars and caramel colouring",
+      "Microscopic yeast, proteins, and hop polyphenols",
+      "Fine isinglass finings that keep the beer hazy",
+      "Tiny shavings of toasted oak cask wood"
+    ],
+    "correctIndex": 1,
+    "tip": "Skipping fine filtration leaves natural yeast, proteins, and hop compounds in suspension, preserving soft mouthfeel and fresh aroma."
+  },
+  {
+    "id": "beer-medium-32",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Why do hazy beers like Erdinger Weissbier and New England IPAs stay cloudy instead of clearing quickly in the glass?",
+    "options": [
+      "Low cellar temperatures freeze the hops into fine cloudy crystals",
+      "High nitrogen gas pressure holds large yeast clumps at the top",
+      "Extra lactose milk sugar creates a permanent white cloud",
+      "Wheat or oat proteins bind with hop polyphenols and yeast"
+    ],
+    "correctIndex": 3,
+    "tip": "Wheat and oat proteins stay suspended alongside yeast and dry-hop polyphenols, creating a permanent, silky haze."
+  },
+  {
+    "id": "beer-medium-33",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Why are mainstream draught lagers like Peroni, Mahou, and Asahi consistently bright and crystal clear?",
+    "options": [
+      "Cold lagering settles solids, then fine filtration clears haze",
+      "Isinglass fish finings are added to every keg right at the bar",
+      "Warm ale fermentation dissolves proteins before cold packaging",
+      "High carbonation breaks down all yeast particles in the line"
+    ],
+    "correctIndex": 0,
+    "tip": "Extended cold lagering followed by sheet, centrifuge, or sterile filtration strips out yeast and proteins for brilliant clarity and shelf stability."
+  },
+  {
+    "id": "beer-medium-34",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "What is isinglass, and why does it prevent many traditional cask ales from being vegan?",
+    "options": [
+      "A dairy casein powder used to build a thick creamy head",
+      "A bone-char filter used to strip dark colour from pales",
+      "A fish swim-bladder fining used to settle suspended yeast",
+      "A gelatine glaze applied to the inside of wooden casks"
+    ],
+    "correctIndex": 2,
+    "tip": "Isinglass collagen comes from fish swim bladders; it clumps positively and negatively charged yeast together so cask beer drops bright, making it non-vegan."
+  },
+  {
+    "id": "beer-medium-35",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Even when a beer uses zero fish finings, which set of ingredients can still make it non-vegan?",
+    "options": [
+      "Brewing yeast, wheat, and oats",
+      "Lactose, honey, or gelatine",
+      "Irish moss, barley, and gypsum",
+      "Water, Saaz hops, and CO2 gas"
+    ],
+    "correctIndex": 1,
+    "tip": "Always check beyond isinglass: milk stouts often contain lactose, honey beers contain honey, and some ciders/beers historically used gelatine."
+  },
+  {
+    "id": "beer-medium-36",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A vegan guest spots a guest milk stout brewed with lactose. Why must you advise them against ordering it?",
+    "options": [
+      "Lactose is milk sugar, so it is neither vegan nor dairy-free",
+      "Lactose is a fish-derived fining added to sweeten cask stout",
+      "Lactose contains barley gluten, making all milk stouts unsafe",
+      "Lactose is derived from beeswax and honey"
+    ],
+    "correctIndex": 0,
+    "tip": "Lactose is an allergen (milk) as well as a non-vegan animal product — always flag it clearly to both vegan and dairy-intolerant guests."
+  },
+  {
+    "id": "beer-medium-37",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A vegan guest asks if Guinness Draught or Guinness 0.0% is suitable to order. What is the accurate answer?",
+    "options": [
+      "No — Guinness still fines its draught stout with isinglass",
+      "Only Guinness 0.0% is vegan; draught Guinness is still fined",
+      "Yes — Guinness removed isinglass in 2017–18, so both are vegan",
+      "Only draught Guinness is vegan; Guinness 0.0% uses gelatine"
+    ],
+    "correctIndex": 2,
+    "tip": "Guinness invested in modern filtration and eliminated isinglass finings in 2017–2018, making both draught Guinness and Guinness 0.0% vegan-friendly."
+  },
+  {
+    "id": "beer-medium-38",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Why are all three Rekorderlig flavours stocked at The Mute Swan (Strawberry-Lime, Mango-Raspberry, Passionfruit) suitable for vegan guests?",
+    "options": [
+      "They switched from isinglass to honey finings in recent years",
+      "Swedish fruit ciders have never used any animal-based finings",
+      "They are unfiltered ciders that skip clarification completely",
+      "Rekorderlig removed gelatine in 2019, so all three are vegan"
+    ],
+    "correctIndex": 3,
+    "tip": "Rekorderlig reformulated its clarification process in 2019 to eliminate gelatine, so all stocked fruit flavours are both vegan and naturally gluten-free."
+  },
+  {
+    "id": "beer-medium-39",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A guest assumes \"unfiltered\" automatically guarantees a beer is vegan. Why should a confident server still check?",
+    "options": [
+      "Unfiltered beers still use double isinglass in the cellar keg",
+      "Unfiltered beers can still contain lactose, honey, or gelatine",
+      "Unfiltered beers contain live yeast, which is an animal product",
+      "Unfiltered beers are always aged in beeswax-lined casks"
+    ],
+    "correctIndex": 1,
+    "tip": "\"Unfiltered\" or \"unfined\" tells you how the beer was clarified, not what went into the kettle — hazy milk IPAs and honey ales are often unfiltered yet non-vegan."
+  },
+  {
+    "id": "beer-medium-40",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A guest needs an always-on drink at The Mute Swan that is BOTH vegan and gluten-free. Which combination of menu items meets both needs?",
+    "options": [
+      "Adnams Ghost Ship 0.5%, Aspall cider, and Peroni Gluten Free",
+      "Estrella 0%, Rekorderlig bottles, and Peroni Gluten Free",
+      "Aspall cider, Rekorderlig bottles, and Peroni Gluten Free",
+      "House Bitter, Erdinger Weissbier, and Guinness Draught"
+    ],
+    "correctIndex": 2,
+    "tip": "Aspall and Rekorderlig are naturally gluten-free and vegan ciders, while Peroni Gluten Free is brewed to remove gluten and is also vegan-friendly (unlike Ghost Ship 0.5%, which contains barley and rye)."
+  },
+  {
+    "id": "beer-medium-41",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "What are the four foundational ingredients used to brew traditional beer?",
+    "options": [
+      "Water, malted grain, hops, and yeast",
+      "Water, malted barley, hops, and cane sugar",
+      "Water, raw barley, wheat, and ethanol",
+      "Water, malted grain, coriander, and yeast"
+    ],
+    "correctIndex": 0,
+    "tip": "Every classic beer starts with water, malted grain (for sugars and colour), hops (for bitterness and aroma), and yeast (for fermentation)."
+  },
+  {
+    "id": "beer-medium-42",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "How does yeast fermentation differ between ales and lagers?",
+    "options": [
+      "Ale yeast ferments cold at the bottom; lager yeast ferments warm",
+      "Both use the same yeast, but lagers add carbonation during mashing",
+      "Ale yeast ferments under pressure; lager yeast ferments in open vats",
+      "Ale yeast ferments warm on top; lager yeast works cooler below"
+    ],
+    "correctIndex": 3,
+    "tip": "Top-fermenting ale yeast (Saccharomyces cerevisiae) thrives warmer (~15–22°C) creating fruity complexity; bottom-fermenting lager yeast (S. pastorianus) works cooler for clean crispness."
+  },
+  {
+    "id": "beer-medium-43",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Why is barley \"malted\" before it reaches the mash tun?",
+    "options": [
+      "To sterilise raw grain and remove all bitter hop tannins",
+      "To unlock enzymes that convert grain starch into fermentable sugar",
+      "To break down barley gluten so the finished beer is gluten-free",
+      "To naturally carbonate dry grain before it reaches the boil"
+    ],
+    "correctIndex": 1,
+    "tip": "Steeping, sprouting, and kilning barley unlocks enzymes needed to turn starch into sugar — and the kilning temperature shapes flavours from pale biscuit to dark roast."
+  },
+  {
+    "id": "beer-medium-44",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "During primary fermentation, what does brewing yeast convert fermentable sugars into?",
+    "options": [
+      "Ethanol, dissolved nitrogen, and hop bitterness",
+      "Lactic acid, malt proteins, and natural starches",
+      "Alcohol, carbon dioxide, and flavour compounds",
+      "Unfermentable lactose, tannins, and malt colour"
+    ],
+    "correctIndex": 2,
+    "tip": "Yeast consumes wort sugars and outputs roughly equal parts ethanol and CO2 alongside aromatic esters and other flavour compounds."
+  },
+  {
+    "id": "beer-medium-45",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A guest who usually drinks craft IPAs wants an always-on draught beer with juicy stone-fruit character and gentle bitterness. Which should you recommend?",
+    "options": [
+      "Camden Eazy",
+      "Erdinger Weissbier",
+      "House Bitter",
+      "Guinness Draught"
+    ],
+    "correctIndex": 0,
+    "tip": "Camden Eazy is The Mute Swan’s always-on 5.0% unfiltered hazy IPA, ideal for craft fans seeking approachable citrus and stone-fruit aroma."
+  },
+  {
+    "id": "beer-medium-46",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A designated driver loves hoppy pale ales and wants citrus hop aroma rather than a standard 0.0% lager. Which always-on bottle is the best match?",
+    "options": [
+      "Guinness 0.0% Stout",
+      "Peroni Gluten Free",
+      "Estrella 0%",
+      "Adnams Ghost Ship 0.5%"
+    ],
+    "correctIndex": 3,
+    "tip": "Adnams Ghost Ship 0.5% keeps full citrusy pale-ale hop aroma at low alcohol (note: remind guests avoiding 100% alcohol-free or gluten that it is 0.5% ABV and contains barley/rye)."
+  },
+  {
+    "id": "beer-medium-47",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "If a guest insists on strictly 0.0% ABV (rather than 0.5%), which two always-on Mute Swan options cover lager and stout drinkers respectively?",
+    "options": [
+      "Adnams Ghost Ship 0.5% and Guinness 0.0%",
+      "Estrella 0% (draught) and Guinness 0.0%",
+      "Peroni Gluten Free and Guinness 0.0%",
+      "Estrella 0% (draught) and Adnams Ghost Ship 0.5%"
+    ],
+    "correctIndex": 1,
+    "tip": "For strict 0.0% seekers, offer Estrella 0% on draught (Spanish 0.0% alcohol-free lager) or Guinness 0.0% in bottle for dark stout lovers."
+  },
+  {
+    "id": "beer-medium-48",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A guest orders a rich steak and ale pie and asks for an always-on traditional British draught ale to match its gravy and pastry. Which is the strongest pairing?",
+    "options": [
+      "Camden Eazy Hazy IPA",
+      "Guinness Draught Stout",
+      "St Austell House Bitter",
+      "Erdinger Weissbier"
+    ],
+    "correctIndex": 2,
+    "tip": "House Bitter from St Austell brings toasted caramel malt that echoes browned beef pastry while gentle bitterness cleanses the palate."
+  },
+  {
+    "id": "beer-medium-49",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Which always-on Mute Swan draught beer pairs effortlessly with crispy katsu, sushi, or spicy starters thanks to its ultra-clean, dry finish?",
+    "options": [
+      "Asahi Super Dry",
+      "Löwenbräu Helles",
+      "Budvar Czech Lager",
+      "Guinness Draught"
+    ],
+    "correctIndex": 0,
+    "tip": "Asahi Super Dry’s brisk carbonation and dry rice-lager finish cut cleanly through crispy fried batters and refresh the palate between spicy bites."
+  },
+  {
+    "id": "beer-medium-50",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "A guest having beer-battered fish and chips asks for a crisp, bright draught lager to cut through the rich batter without overpowering delicate white fish. Which is the best always-on match?",
+    "options": [
+      "Aspall Draught Cyder",
+      "Peroni Nastro Azzurro",
+      "Erdinger Weissbier",
+      "Camden Eazy"
+    ],
+    "correctIndex": 1,
+    "tip": "Crisp carbonation and light bitterness in Peroni (or Budvar / dry-to-medium Aspall cider) slice cleanly through rich batter and tartare sauce."
+  },
+  {
+    "id": "beer-hard-01",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What happens during the \"mashing\" stage of brewing?",
+    "options": [
+      "Hops are boiled in water to extract bitterness",
+      "Crushed malted grain is steeped in hot water to release fermentable sugars",
+      "Yeast is pitched into cold beer to create carbonation",
+      "Finished beer is filtered through fine mesh to make it bright"
+    ],
+    "correctIndex": 1,
+    "tip": "Mashing turns grain starches into sweet liquid (\"wort\") that yeast can later ferment into alcohol."
+  },
+  {
+    "id": "beer-hard-02",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "When brewers add hops early in the boil versus late (or after the boil), how does the flavour differ?",
+    "options": [
+      "Early hops add juicy aroma; late hops add strong bitterness",
+      "Early hops add dark colour; late hops add malt sweetness",
+      "Early hops build bitterness; late or dry hops boost fresh aroma",
+      "Both early and late hops create the exact same level of bitterness"
+    ],
+    "correctIndex": 2,
+    "tip": "Long boiling extracts hop bitterness, while adding hops late or during conditioning (\"dry hopping\") packs in citrus and tropical aromas without harsh bitterness."
+  },
+  {
+    "id": "beer-hard-03",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Why is a beer like Budvar cold-stored (\"lagered\") for weeks after fermentation?",
+    "options": [
+      "To let yeast settle out and smooth any rough flavours for a crisp finish",
+      "To raise the alcohol strength by another two percent",
+      "To add sweet banana and clove flavours from the yeast",
+      "To turn the golden lager into a darker amber colour"
+    ],
+    "correctIndex": 0,
+    "tip": "Cold lagering near freezing drops yeast out of suspension and rounds off the palate—Budvar famously lagers its beer for up to 90 days."
+  },
+  {
+    "id": "beer-hard-04",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "How do brewers make modern 0.0% and 0.5% beers like Guinness 0.0% and Ghost Ship 0.5% taste like full-strength beer?",
+    "options": [
+      "They mix carbonated water with roasted malt syrup and hop oil",
+      "They brew the beer to full strength first, then gently remove the alcohol cold",
+      "They boil regular beer in an open pan until all the alcohol burns off",
+      "They dilute regular beer with equal parts sparkling mineral water"
+    ],
+    "correctIndex": 1,
+    "tip": "Brewing to full strength and removing alcohol at cold temperatures preserves real roasted malt and fresh hop aromas without cooked off-flavours."
+  },
+  {
+    "id": "beer-hard-05",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "How does a modern hazy pale ale (like Camden Eazy or DEYA Steady Rolling Man) get its soft, cloudy body?",
+    "options": [
+      "From dark roasted barley and extended cold lagering",
+      "From adding milk sugar to every single batch",
+      "From oats or wheat in the grain bill plus heavy late dry hopping",
+      "From pouring the beer straight from a warm cask without settling"
+    ],
+    "correctIndex": 2,
+    "tip": "Oats and wheat build a pillowy mouthfeel and natural haze, while heavy dry hopping delivers juicy tropical fruit without sharp bitterness."
+  },
+  {
+    "id": "beer-hard-06",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Why is oxygen helpful right before yeast is added, yet harmful once the beer has finished fermenting?",
+    "options": [
+      "Yeast needs oxygen to start growing; later oxygen makes finished beer taste stale",
+      "Oxygen creates hop bitterness at first; later oxygen removes all carbonation",
+      "Yeast needs oxygen to stay cold; later oxygen makes the beer too sweet",
+      "Oxygen turns malt dark at first; later oxygen turns lager into wheat beer"
+    ],
+    "correctIndex": 0,
+    "tip": "Once beer is fermented, oxygen is the enemy of freshness—it dulls bright hop aromas and causes papery, stale flavours."
+  },
+  {
+    "id": "beer-hard-07",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "How does true cask-conditioned ale differ from keg beer in the cellar?",
+    "options": [
+      "Cask ale is pasteurised to last months; keg beer must be poured in three days",
+      "Cask ale is served ice-cold under high CO₂; keg beer is served warm on handpump",
+      "Cask ale is naturally conditioned and served around 11–13°C; keg beer is sealed and colder",
+      "Cask ale contains no yeast; keg beer always contains live yeast sediment"
+    ],
+    "correctIndex": 2,
+    "tip": "Cask ale is a living beer that breathes through a spile at cellar temperature (11–13°C), giving soft natural fizz and a 3–5 day fresh window once tapped."
+  },
+  {
+    "id": "beer-hard-08",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Why is Guinness Draught dispensed with a nitrogen and CO₂ gas blend instead of pure CO₂?",
+    "options": [
+      "Nitrogen makes the beer taste sharper and more acidic",
+      "Nitrogen creates tiny, stable bubbles for a smooth, creamy head",
+      "Nitrogen raises the serving temperature to cellar warmth",
+      "Nitrogen keeps the stout bright and crystal clear"
+    ],
+    "correctIndex": 1,
+    "tip": "Low-solubility nitrogen gives Guinness its cascading settle and velvety mouthfeel without the prickly fizz of pure CO₂."
+  },
+  {
+    "id": "beer-hard-09",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What is \"chill haze\" in a cold pint of beer?",
+    "options": [
+      "A sign that the beer has gone sour and must be tipped away",
+      "A permanent yeast cloud that only happens in dark stouts",
+      "A harmless temporary cloudiness when very cold that clears as the beer warms",
+      "Frozen ice crystals formed when lager lines drop below 4°C"
+    ],
+    "correctIndex": 2,
+    "tip": "Mild chill haze is just natural proteins and hop compounds linking up when cold—if the beer smells and tastes fresh, it is completely fine."
+  },
+  {
+    "id": "beer-hard-10",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "If a rotating craft brewery sends us an unfined, vegan-friendly cask ale, what should bar staff expect?",
+    "options": [
+      "A light natural haze is normal—judge it by fresh aroma and clean taste",
+      "It must be served completely flat without any head",
+      "It needs an extra week of cellar stillaging to drop crystal clear",
+      "It will taste noticeably sour compared with fined cask ales"
+    ],
+    "correctIndex": 0,
+    "tip": "Unfined vegan cask ales skip fish isinglass, so a gentle natural haze is normal—never reject one for mild cloudiness alone if it tastes fresh."
+  },
+  {
+    "id": "beer-hard-11",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What is the main difference between Bavarian Hefeweizen, Kristallweizen, and Dunkelweizen?",
+    "options": [
+      "Hefe is dark; Kristall is spiced with orange; Dunkel is alcohol-free",
+      "Hefe is unfiltered pale; Kristall is filtered clear; Dunkel is dark wheat",
+      "Hefe is cold-lagered; Kristall is oak-aged; Dunkel is a dry stout",
+      "All three are identical in the bottle and only differ by glass shape"
+    ],
+    "correctIndex": 1,
+    "tip": "Erdinger’s classic Weissbier is a Hefeweizen (\"Hefe\" = yeast); filtering the yeast out makes a crisp Kristallweizen, while dark malts create Dunkelweizen."
+  },
+  {
+    "id": "beer-hard-12",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Within Belgian abbey ales, how do Dubbel, Tripel, and Quadrupel typically contrast in colour and strength?",
+    "options": [
+      "Dubbel is pale gold; Tripel is copper-brown; Quadrupel is light session-strength",
+      "Dubbel is jet black; Tripel is ruby red; Quadrupel is pale straw",
+      "Dubbel is copper-brown; Tripel is strong pale gold; Quadrupel is dark and rich",
+      "All three are pale lagers differing only in hop bitterness"
+    ],
+    "correctIndex": 2,
+    "tip": "Don’t judge a Belgian Tripel by its pale gold colour—it is usually 7.5%–9.5% ABV, dry, and deceptively strong."
+  },
+  {
+    "id": "beer-hard-13",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "In 18th-century London brewing history, how did the word \"stout\" originally relate to \"porter\"?",
+    "options": [
+      "\"Stout\" meant Irish-brewed dark ale; \"porter\" meant English-brewed",
+      "\"Stout\" meant brewed with oats; \"porter\" meant brewed with wheat",
+      "\"Stout\" meant unfiltered; \"porter\" meant filtered bright",
+      "\"Stout\" meant strong, so stronger porters were called \"stout porters\""
+    ],
+    "correctIndex": 3,
+    "tip": "Originally, \"stout\" just meant strong—over time \"stout porter\" shortened to \"stout\" and evolved into its own dark beer family."
+  },
+  {
+    "id": "beer-hard-14",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Why was India Pale Ale (IPA) historically brewed with extra hops and higher alcohol in the 18th and 19th centuries?",
+    "options": [
+      "To help the pale ale stay fresh during the long sea voyage from Britain to India",
+      "Because hops were originally grown only in northern India",
+      "To mask the taste of dark roasted barley used in London",
+      "Because British sailors preferred sweet, syrupy dark ales"
+    ],
+    "correctIndex": 0,
+    "tip": "Hops act as a natural preservative, and higher alcohol helped October pale ales survive months at sea on East India Company ships."
+  },
+  {
+    "id": "beer-hard-15",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What was Germany’s famous 1516 Reinheitsgebot (Beer Purity Law)?",
+    "options": [
+      "A rule requiring all German beers to be served in 500 ml clay steins",
+      "A law limiting beer ingredients to water, barley, and hops (yeast was added later)",
+      "A tax on imported English ales sold in Bavarian taverns",
+      "A ban on brewing dark beers during the summer months"
+    ],
+    "correctIndex": 1,
+    "tip": "Bavarian brewers like Löwenbräu and Erdinger still celebrate the Reinheitsgebot tradition—yeast was officially recognised once scientists discovered it."
+  },
+  {
+    "id": "beer-hard-16",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "In which city was the world’s first golden Pilsner lager brewed in 1842?",
+    "options": [
+      "Munich, Germany",
+      "Vienna, Austria",
+      "Plzeň, Czech Republic",
+      "Dublin, Ireland"
+    ],
+    "correctIndex": 2,
+    "tip": "Before 1842, most beers were dark or cloudy—Plzeň’s bright golden Pilsner changed global beer forever and inspired Czech lagers like Budvar."
+  },
+  {
+    "id": "beer-hard-17",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "How does a Baltic Porter differ in fermentation from a traditional English Porter?",
+    "options": [
+      "Baltic Porter uses wild sour yeast; English Porter uses wheat yeast",
+      "Baltic Porter is fermented cold with lager yeast; English Porter uses warm ale yeast",
+      "Baltic Porter is brewed with rye and salt; English Porter uses oats",
+      "Baltic Porter is always served on handpump; English Porter is always canned"
+    ],
+    "correctIndex": 1,
+    "tip": "Inspired by British porters exported around the Baltic Sea, Baltic Porters are strong (6.5%–9.5% ABV) and cold-lagered for clean dark-fruit smoothness."
+  },
+  {
+    "id": "beer-hard-18",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Sambrook’s Brewery moved its headquarters to Wandsworth’s Ram Quarter, famous in London beer history as:",
+    "options": [
+      "The original site of Fuller’s Griffin Brewery",
+      "The 1759 birthplace of Guinness Export Stout",
+      "The historic site of Young & Co.’s former Ram Brewery",
+      "The Victorian home of Camden Town Brewery"
+    ],
+    "correctIndex": 2,
+    "tip": "Founded in Battersea in 2008, Sambrook’s brought commercial brewing back to Wandsworth’s historic Ram Brewery site, where beer had been brewed for centuries."
+  },
+  {
+    "id": "beer-hard-19",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which landmark 2005 beer from Derbyshire’s Thornbridge Brewery is widely credited with kick-starting modern UK craft IPA?",
+    "options": [
+      "Landlord",
+      "Jaipur",
+      "Ghost Ship",
+      "Citra"
+    ],
+    "correctIndex": 1,
+    "tip": "Thornbridge Jaipur (5.9% ABV) showcased bold American hops in a British IPA and became a modern UK craft classic."
+  },
+  {
+    "id": "beer-hard-20",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What milestone did Peterborough-based Oakham Ales achieve in 2009 that reshaped UK pale ales?",
+    "options": [
+      "Brewed the UK’s first 0.0% alcohol-free stout",
+      "Became the first British brewery to brew a German Weissbier",
+      "Revived the historic Farnham White Bine hop in Surrey",
+      "Brewed the UK’s first single-hop Citra beer (Oakham Citra)"
+    ],
+    "correctIndex": 3,
+    "tip": "Oakham Citra (4.2% ABV) helped make Citra one of the most popular tropical-citrus hops on British pub bars."
+  },
+  {
+    "id": "beer-hard-21",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Peroni’s flagship \"Nastro Azzurro\" (\"Blue Ribbon\") was launched in 1963 to celebrate which historic achievement?",
+    "options": [
+      "The Italian ocean liner SS Rex winning the 1933 transatlantic Blue Riband record",
+      "Italy winning the 1934 FIFA World Cup in Rome",
+      "Birra Peroni winning a royal gold medal in Venice",
+      "The opening of Rome’s first modern railway line"
+    ],
+    "correctIndex": 0,
+    "tip": "Great bar trivia: Nastro Azzurro honours the SS Rex, the Italian liner that won the 1933 Blue Riband for the fastest Atlantic crossing."
+  },
+  {
+    "id": "beer-hard-22",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Launched in 1987, Asahi Super Dry revolutionised Japanese brewing with which crisp, dry taste profile?",
+    "options": [
+      "Amakuchi (soft sweet)",
+      "Umami (savoury depth)",
+      "Karakuchi (crisp dry)",
+      "Weizen (yeasty wheat)"
+    ],
+    "correctIndex": 2,
+    "tip": "Asahi coined the \"karakuchi\" (dry) lager style in 1987—its clean, fast finish is why it pairs so well with fried and spicy food."
+  },
+  {
+    "id": "beer-hard-23",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Adnams Ghost Ship takes its name and eerie artwork from smuggling legends linked to which Suffolk coastal village?",
+    "options": [
+      "Walberswick",
+      "Padstow",
+      "Whitstable",
+      "Brighton"
+    ],
+    "correctIndex": 0,
+    "tip": "Ghost Ship is inspired by tales of phantom smugglers’ ships off Walberswick, right across the river from Adnams’ home in Southwold."
+  },
+  {
+    "id": "beer-hard-24",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "St Austell Brewery supplies The Mute Swan’s House Bitter. In which century was the Cornish brewery founded?",
+    "options": [
+      "17th century (1651)",
+      "18th century (1751)",
+      "19th century (1851)",
+      "20th century (1951)"
+    ],
+    "correctIndex": 2,
+    "tip": "Walter Hicks founded St Austell Brewery in Cornwall in 1851, and it remains an independent family-owned brewer."
+  },
+  {
+    "id": "beer-hard-25",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Pilcrow (4.2% ABV)?",
+    "options": [
+      "Traditional English bitter",
+      "Modern pale ale",
+      "Dark English porter",
+      "Crisp German pilsner"
+    ],
+    "correctIndex": 1,
+    "tip": "Pilcrow is Dorking Brewery’s crisp, citrusy modern pale ale—a great recommendation for guests stepping up from lager."
+  },
+  {
+    "id": "beer-hard-26",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Steady Rolling Man (5.2% ABV)?",
+    "options": [
+      "West Coast IPA",
+      "Dry Irish stout",
+      "Hazy pale ale",
+      "Amber best bitter"
+    ],
+    "correctIndex": 2,
+    "tip": "DEYA’s flagship Steady Rolling Man is a soft, juicy hazy pale ale packed with tropical hop flavour and low bitterness."
+  },
+  {
+    "id": "beer-hard-27",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Broken Dream (6.5% ABV)?",
+    "options": [
+      "Coffee breakfast milk stout",
+      "Hazy New England IPA",
+      "Belgian farmhouse saison",
+      "Golden session bitter"
+    ],
+    "correctIndex": 0,
+    "tip": "Siren’s Broken Dream is an award-winning breakfast stout brewed with coffee and lactose—remember to flag dairy for vegan or lactose-free guests."
+  },
+  {
+    "id": "beer-hard-28",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Naked Ladies (4.4% ABV)?",
+    "options": [
+      "Dark mild ale",
+      "Red amber ale",
+      "Wheat beer",
+      "Golden ale"
+    ],
+    "correctIndex": 3,
+    "tip": "Twickenham Fine Ales’ flagship Naked Ladies is a bright, citrusy golden ale—very approachable for lager drinkers."
+  },
+  {
+    "id": "beer-hard-29",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Jaipur (5.9% ABV)?",
+    "options": [
+      "Craft IPA",
+      "Czech pilsner",
+      "English brown ale",
+      "Sweet fruit cider"
+    ],
+    "correctIndex": 0,
+    "tip": "Thornbridge Jaipur is a bold, citrusy 5.9% craft IPA—one of the beers that launched the modern UK craft beer wave."
+  },
+  {
+    "id": "beer-hard-30",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Landlord (4.3% ABV)?",
+    "options": [
+      "Hazy tropical IPA",
+      "Classic English pale ale / bitter",
+      "Smoked dark porter",
+      "Bavarian wheat beer"
+    ],
+    "correctIndex": 1,
+    "tip": "Timothy Taylor’s Landlord is one of Britain’s most celebrated classic pale ales—balanced, malty, and endlessly drinkable."
+  },
+  {
+    "id": "beer-hard-31",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Clwb Tropica (5.5% ABV)?",
+    "options": [
+      "Dry Suffolk apple cider",
+      "Traditional English bitter",
+      "Tropical fruit IPA",
+      "Roasted coffee stout"
+    ],
+    "correctIndex": 2,
+    "tip": "Tiny Rebel’s Clwb Tropica is a punchy, juicy tropical IPA bursting with mango, pineapple, and passionfruit notes."
+  },
+  {
+    "id": "beer-hard-32",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Lightbulb (4.5% ABV)?",
+    "options": [
+      "Dark Baltic porter",
+      "German Helles lager",
+      "Fruited sour beer",
+      "Extra pale ale"
+    ],
+    "correctIndex": 3,
+    "tip": "Verdant’s Lightbulb is a crisp, juicy 4.5% extra pale ale—brighter and lighter than their heavier hazy IPAs."
+  },
+  {
+    "id": "beer-hard-33",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Ghost Ship (4.5% / 0.5% ABV)?",
+    "options": [
+      "Citrus pale ale",
+      "Irish dry stout",
+      "Munich Helles lager",
+      "Belgian Tripel"
+    ],
+    "correctIndex": 0,
+    "tip": "Adnams Ghost Ship is a zesty, elderflower-and-citrus pale ale—we stock the 0.5% bottle always-on and occasionally pour the 4.5% cask/keg."
+  },
+  {
+    "id": "beer-hard-34",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Wandle (3.8% ABV)?",
+    "options": [
+      "Hazy double IPA",
+      "Best bitter",
+      "Belgian wheat beer",
+      "Dark milk stout"
+    ],
+    "correctIndex": 1,
+    "tip": "Sambrook’s Wandle is a 3.8% sessionable best bitter—golden, zesty, and named after Wandsworth’s River Wandle."
+  },
+  {
+    "id": "beer-hard-35",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Quartermaine?",
+    "options": [
+      "English mild",
+      "Czech pilsner",
+      "IPA",
+      "Dry cider"
+    ],
+    "correctIndex": 2,
+    "tip": "Wimbledon Brewery’s Quartermaine is their hop-forward IPA—recommend it to guests wanting bold hop character from a local SW London brewer."
+  },
+  {
+    "id": "beer-hard-36",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Mary Jane (3.5% ABV)?",
+    "options": [
+      "Imperial stout",
+      "Amber red ale",
+      "German Weissbier",
+      "Session pale ale"
+    ],
+    "correctIndex": 3,
+    "tip": "Ilkley Brewery’s Mary Jane is a light, citrusy 3.5% session pale ale—ideal for guests pacing themselves over a long afternoon."
+  },
+  {
+    "id": "beer-hard-37",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "What style of beer is Shere Drop (4.2% ABV)?",
+    "options": [
+      "Best bitter",
+      "Hazy IPA",
+      "Dark porter",
+      "Rice lager"
+    ],
+    "correctIndex": 0,
+    "tip": "Surrey Hills Brewery’s Shere Drop is a pale, refreshing 4.2% best bitter with a crisp citrus hop finish."
+  },
+  {
+    "id": "beer-hard-38",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Shere Drop?",
+    "options": [
+      "Dorking Brewery",
+      "Surrey Hills Brewery",
+      "Hogs Back Brewery",
+      "Twickenham Fine Ales"
+    ],
+    "correctIndex": 1,
+    "tip": "Surrey Hills Brewery brews Shere Drop right on the grounds of Denbies Wine Estate in Dorking, Surrey."
+  },
+  {
+    "id": "beer-hard-39",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes TEA (Traditional English Ale)?",
+    "options": [
+      "Surrey Hills Brewery",
+      "St Austell Brewery",
+      "Hogs Back Brewery",
+      "Sambrook’s Brewery"
+    ],
+    "correctIndex": 2,
+    "tip": "Hogs Back Brewery in Tongham, Surrey brews TEA—one of Surrey’s most famous classic cask bitters."
+  },
+  {
+    "id": "beer-hard-40",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Steady Rolling Man?",
+    "options": [
+      "Verdant Brewing Co",
+      "Siren Craft Brew",
+      "Tiny Rebel",
+      "DEYA Brewing Company"
+    ],
+    "correctIndex": 3,
+    "tip": "DEYA Brewing Company in Cheltenham, Gloucestershire brews Steady Rolling Man—instantly recognisable by its crocodile artwork."
+  },
+  {
+    "id": "beer-hard-41",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Broken Dream?",
+    "options": [
+      "Siren Craft Brew",
+      "DEYA Brewing Company",
+      "Burning Sky",
+      "Gun Brewery"
+    ],
+    "correctIndex": 0,
+    "tip": "Siren Craft Brew (Finchampstead, Berkshire) makes Broken Dream, which won CAMRA Supreme Champion Beer of Britain."
+  },
+  {
+    "id": "beer-hard-42",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Naked Ladies?",
+    "options": [
+      "Wimbledon Brewery",
+      "Twickenham Fine Ales",
+      "The Park Brewery",
+      "Sambrook’s Brewery"
+    ],
+    "correctIndex": 1,
+    "tip": "Twickenham Fine Ales brews Naked Ladies—named after the statues in Twickenham’s York House gardens."
+  },
+  {
+    "id": "beer-hard-43",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Wandle?",
+    "options": [
+      "The Park Brewery",
+      "Wimbledon Brewery",
+      "Sambrook’s Brewery",
+      "Dorking Brewery"
+    ],
+    "correctIndex": 2,
+    "tip": "Sambrook’s Brewery in Wandsworth brews Wandle—named after the local River Wandle."
+  },
+  {
+    "id": "beer-hard-44",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Pilcrow and DB One?",
+    "options": [
+      "Surrey Hills Brewery",
+      "Hogs Back Brewery",
+      "Wimbledon Brewery",
+      "Dorking Brewery"
+    ],
+    "correctIndex": 3,
+    "tip": "Dorking Brewery (based at Aldhurst Farm in Capel, just outside Dorking) brews both Pilcrow Pale and DB One Bitter."
+  },
+  {
+    "id": "beer-hard-45",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes The Common and Copper Leaf?",
+    "options": [
+      "Wimbledon Brewery",
+      "Sambrook’s Brewery",
+      "Twickenham Fine Ales",
+      "The Park Brewery"
+    ],
+    "correctIndex": 0,
+    "tip": "Wimbledon Brewery in South West London produces The Common, Copper Leaf, and Quartermaine IPA."
+  },
+  {
+    "id": "beer-hard-46",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Killcat and Spankers IPA?",
+    "options": [
+      "Twickenham Fine Ales",
+      "The Park Brewery",
+      "Wimbledon Brewery",
+      "Sambrook’s Brewery"
+    ],
+    "correctIndex": 1,
+    "tip": "The Park Brewery in Kingston upon Thames names its beers after landmarks and history around nearby Richmond Park."
+  },
+  {
+    "id": "beer-hard-47",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Landlord?",
+    "options": [
+      "Ilkley Brewery",
+      "Thornbridge Brewery",
+      "Timothy Taylor’s",
+      "Oakham Ales"
+    ],
+    "correctIndex": 2,
+    "tip": "Timothy Taylor’s in Keighley, West Yorkshire has brewed Landlord since 1952."
+  },
+  {
+    "id": "beer-hard-48",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Jaipur?",
+    "options": [
+      "Oakham Ales",
+      "Timothy Taylor’s",
+      "Adnams",
+      "Thornbridge Brewery"
+    ],
+    "correctIndex": 3,
+    "tip": "Thornbridge Brewery in Bakewell, Derbyshire brews Jaipur—a benchmark British craft IPA."
+  },
+  {
+    "id": "beer-hard-49",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Clwb Tropica?",
+    "options": [
+      "Tiny Rebel",
+      "Verdant Brewing Co",
+      "DEYA Brewing Company",
+      "Arbor Ales"
+    ],
+    "correctIndex": 0,
+    "tip": "Tiny Rebel in Newport, South Wales brews Clwb Tropica—a colourful, juicy crowd-pleaser."
+  },
+  {
+    "id": "beer-hard-50",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which brewery makes Lightbulb?",
+    "options": [
+      "Siren Craft Brew",
+      "Verdant Brewing Co",
+      "DEYA Brewing Company",
+      "Bristol Beer Factory"
+    ],
+    "correctIndex": 1,
+    "tip": "Verdant Brewing Co in Penryn, Cornwall brews Lightbulb (4.5% extra pale ale) alongside their bigger hazy IPAs."
+  },
+  {
+    "id": "beer-extreme-01",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "In 1759, Arthur Guinness signed the famous 9,000-year lease at St. James's Gate in Dublin. What was the annual rent?",
+    "options": [
+      "£15 per year",
+      "£45 per year",
+      "£150 per year",
+      "£450 per year"
+    ],
+    "correctIndex": 1,
+    "tip": "Arthur Guinness leased the four-acre St. James's Gate site for £45 a year—Guinness later bought the freehold outright, making the 9,000-year lease a famous archival keepsake."
+  },
+  {
+    "id": "beer-extreme-02",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What lies at the heart of the century-long trademark dispute between Czech Budvar and American Budweiser?",
+    "options": [
+      "Ownership of the original 1842 Pilsner Urquell yeast strain",
+      "Rights to use Czech Saaz hops in exported bottled lagers",
+      "Geographic name (\"from Budweis\") versus a registered brand trademark",
+      "Exclusive rights to sell beechwood-aged lager in European pubs"
+    ],
+    "correctIndex": 2,
+    "tip": "\"Budweiser\" historically meant beer from the Bohemian city of Budweis (České Budějovice)—which is why Budvar sells as Czechvar in North America while US Budweiser sells as \"Bud\" in much of Europe."
+  },
+  {
+    "id": "beer-extreme-03",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Why was yeast completely missing from Germany’s original 1516 Reinheitsgebot (Beer Purity Law)?",
+    "options": [
+      "Bavarian guilds taxed yeast separately as a baking ingredient",
+      "Wild oak-barrel fermentation did not require brewer’s yeast",
+      "Lager yeast was kept a secret by royal Munich monasteries",
+      "Yeast’s biological role in fermentation was not discovered until the 1850s"
+    ],
+    "correctIndex": 3,
+    "tip": "The 1516 decree listed only water, barley, and hops—brewers reused foam from previous batches, but Louis Pasteur didn’t identify yeast as a living organism until 1857."
+  },
+  {
+    "id": "beer-extreme-04",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which historic milestone links Clement Chevallier to the year 1728 on The Mute Swan’s draught cider tap?",
+    "options": [
+      "He planted the orchards and began pressing cyder at Aspall Hall, Suffolk",
+      "He founded Somerset’s first commercial apple-press in Taunton",
+      "He introduced Swedish fruit cider recipes to East Anglia",
+      "He patented the first wooden cider press in Herefordshire"
+    ],
+    "correctIndex": 0,
+    "tip": "Clement Chevallier planted the orchards at Aspall Hall in Suffolk in 1728—honoured today on Aspall’s \"1728\" heritage bottlings."
+  },
+  {
+    "id": "beer-extreme-05",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Who founded St Austell Brewery in Cornwall in 1851, and which classic beer still carries his initials?",
+    "options": [
+      "George Hicks — HSB (Hicks Special Bitter)",
+      "Walter Hicks — HSD (Hicks Special Draught)",
+      "William Tregenna — WTD (Westcountry Traditional Draught)",
+      "John Fuller — JFB (Jubilee Flagship Bitter)"
+    ],
+    "correctIndex": 1,
+    "tip": "Cornish maltster and wine merchant Walter Hicks mortgaged his farm for £1,500 in 1851 to start St Austell Brewery, which still brews our House Bitter."
+  },
+  {
+    "id": "beer-extreme-06",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What does the name \"Pacífico\" on our Mexican bottled lager refer to, and in which coastal city was it founded in 1900?",
+    "options": [
+      "The Pacific Ocean — Acapulco",
+      "The Pacific Ocean — Veracruz",
+      "The Pacific Ocean — Mazatlán",
+      "The Pacific Ocean — Cancún"
+    ],
+    "correctIndex": 2,
+    "tip": "Three German brewers founded Cervecería del Pacífico in the Pacific port of Mazatlán, Sinaloa—its label still shows the local lighthouse (El Faro) inside a life preserver."
+  },
+  {
+    "id": "beer-extreme-07",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Why does the bottle of Peroni Nastro Azzurro carry a blue ribbon motif?",
+    "options": [
+      "It honours the blue waters of the Bay of Naples",
+      "It marks a 1963 Milan brewing gold medal",
+      "It represents the Italian national football team’s blue shirts",
+      "It commemorates the Italian liner SS Rex winning the 1933 Blue Riband"
+    ],
+    "correctIndex": 3,
+    "tip": "\"Nastro Azzurro\" translates literally to \"Blue Ribbon\"—celebrating the Italian ocean liner SS Rex setting the 1933 transatlantic speed record."
+  },
+  {
+    "id": "beer-extreme-08",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What does the German word \"Löwenbräu\" translate to in English?",
+    "options": [
+      "Lion’s Brew",
+      "Golden Brew",
+      "Royal Brew",
+      "Bavarian Brew"
+    ],
+    "correctIndex": 0,
+    "tip": "Löwenbräu (\"Lion’s Brew\") is one of the six historic Munich breweries officially permitted to pour at Oktoberfest."
+  },
+  {
+    "id": "beer-extreme-09",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What is the origin of the name \"Naked Ladies\" for Twickenham Fine Ales’ flagship golden ale?",
+    "options": [
+      "A Victorian pub sign on Twickenham riverside",
+      "The marble water-nymph statues in Twickenham’s York House gardens",
+      "A historic Thames rowing crew from Eel Pie Island",
+      "A 19th-century hop variety grown in Middlesex"
+    ],
+    "correctIndex": 1,
+    "tip": "Locals nicknamed the sculpted marble Oceanides (water-nymph) fountain in York House gardens \"The Naked Ladies\"—a great local story to share when pouring a pint."
+  },
+  {
+    "id": "beer-extreme-10",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which campaign group was founded in 1971 by four British pub-goers to protect traditional cask-conditioned real ale?",
+    "options": [
+      "SIBA (Society of Independent Brewers)",
+      "BBPA (British Beer & Pub Association)",
+      "CAMRA (Campaign for Real Ale)",
+      "Cask Marque"
+    ],
+    "correctIndex": 2,
+    "tip": "CAMRA was founded in 1971 to fight the rise of bland, pasteurised keg beers and now runs the Great British Beer Festival and Champion Beer of Britain awards."
+  },
+  {
+    "id": "beer-extreme-11",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What does the word \"Trappist\" legally guarantee on a Belgian beer bottle?",
+    "options": [
+      "The beer is at least 8% ABV and bottle-conditioned",
+      "The beer is brewed with Belgian candi sugar and coriander",
+      "The beer is aged in oak barrels for at least twelve months",
+      "The beer is brewed inside a Trappist monastery under monks’ supervision"
+    ],
+    "correctIndex": 3,
+    "tip": "Authentic Trappist beers (like Chimay, Orval, or Westmalle) must be brewed within monastery walls, with profits going to the monastery and charity—unlike \"Abbey\" beers."
+  },
+  {
+    "id": "beer-extreme-12",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Before \"stout\" became a dark roasted beer style, what did the word \"stout\" originally mean on 18th-century British tavern boards?",
+    "options": [
+      "Strong or high-ABV beer of any colour (such as \"stout pale ale\")",
+      "Any dark beer brewed exclusively in Dublin",
+      "Unfiltered cask beer served straight from the barrel",
+      "Sweet milk-sugar beer prescribed for hospital patients"
+    ],
+    "correctIndex": 0,
+    "tip": "\"Stout\" simply meant \"strong\"—stronger porters were called \"stout porters\", which eventually shortened to \"stout\"."
+  },
+  {
+    "id": "beer-extreme-13",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "A guest returns a pint of lager saying it tastes strangely of butterscotch or buttered popcorn. What is the most likely pub-side cause?",
+    "options": [
+      "The glass was rinsed with cold water before pouring",
+      "Unclean beer lines harbouring bacteria that produce diacetyl",
+      "The keg was chilled too cold at 2°C instead of 4°C",
+      "Too much nitrogen gas was blended into the lager line"
+    ],
+    "correctIndex": 1,
+    "tip": "A slick, buttery or butterscotch off-flavour (diacetyl) in draught beer is the classic warning sign of overdue or poorly cleaned beer lines."
+  },
+  {
+    "id": "beer-extreme-14",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "A cask ale has been tapped for six days and starts smelling sharply of vinegar. What has happened?",
+    "options": [
+      "The cellar cooled down by two degrees overnight",
+      "The cask finings settled too quickly at the bottom",
+      "Air let bacteria turn alcohol into acetic acid",
+      "The handpump sparkler was screwed on too tightly"
+    ],
+    "correctIndex": 2,
+    "tip": "Once a cask is vented to cellar air, oxygen and wild Acetobacter gradually turn alcohol into vinegar—most casks are best served within 3 to 5 days of tapping."
+  },
+  {
+    "id": "beer-extreme-15",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Why do green or clear glass beer bottles sometimes smell \"skunky\" after sitting in direct sunlight behind a bright bar?",
+    "options": [
+      "Sunlight boils the alcohol inside the sealed glass neck",
+      "Warmth causes the metal crown cap to rust into the beer",
+      "UV rays kill the carbonation and turn malt into vinegar",
+      "Light reacts with hop compounds to create skunky sulphur aromas"
+    ],
+    "correctIndex": 3,
+    "tip": "This is called \"lightstruck\" beer—brown bottles and cans block UV light far better, so always keep clear/green bottles (like Peroni or Pacífico) out of direct sun."
+  },
+  {
+    "id": "beer-extreme-16",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "A bottled IPA tastes flat, dull, and faintly of wet cardboard. What fault is this?",
+    "options": [
+      "Oxidation (staling from age, heat, or oxygen exposure)",
+      "Chill haze from storing the fridge too cold",
+      "Over-carbonation during bottling at the brewery",
+      "Too many dry hops left in the bottle sediment"
+    ],
+    "correctIndex": 0,
+    "tip": "Papery, wet-cardboard notes mean the beer is oxidised and stale—rotate fridge stock strictly (FIFO) and keep hop-forward craft beers cold and fresh."
+  },
+  {
+    "id": "beer-extreme-17",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "A draught lager tap suddenly starts pouring almost pure foam (\"fobbing\"). Which cellar issue is the most common culprit?",
+    "options": [
+      "The beer glass is too cold and wet",
+      "Warm cellar/line temperature or incorrect gas pressure",
+      "The brewery used too much wheat malt in the keg",
+      "The tap nozzle was cleaned too recently"
+    ],
+    "correctIndex": 1,
+    "tip": "Warm beer cannot hold CO₂ in solution, so it breaks out as wild foam—check the cellar cooler, Python cooling loop, and gas regulator before blaming the keg."
+  },
+  {
+    "id": "beer-extreme-18",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What is the ideal cellar storage temperature range for traditional British cask-conditioned ale?",
+    "options": [
+      "2°C to 4°C",
+      "6°C to 8°C",
+      "11°C to 13°C",
+      "16°C to 18°C"
+    ],
+    "correctIndex": 2,
+    "tip": "Cask ale shines at 11–13°C—too cold kills its malt and hop aromas (and causes chill haze), while too warm speeds up spoilage and wild fobbing."
+  },
+  {
+    "id": "beer-extreme-19",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What does \"stillaging\" a fresh cask of ale in the cellar mean?",
+    "options": [
+      "Shaking the cask vigorously to mix the yeast before tapping",
+      "Chilling the cask to 0°C for 12 hours before venting",
+      "Connecting the cask to a high-pressure CO₂ cylinder",
+      "Resting the cask undisturbed on a rack so yeast and finings settle"
+    ],
+    "correctIndex": 3,
+    "tip": "A fresh cask typically needs 24–48 hours of stillaging so sediment drops to the bottom and the beer pours bright and clean."
+  },
+  {
+    "id": "beer-extreme-20",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "In cask ale cellar management, what is the difference between a \"soft spile\" and a \"hard spile\"?",
+    "options": [
+      "Soft spiles vent gas; hard spiles seal the cask",
+      "Soft spiles are plastic taps; hard spiles are brass taps",
+      "Soft spiles are used for lagers; hard spiles are used for ciders",
+      "Soft spiles seal the cask shut; hard spiles let air rush in"
+    ],
+    "correctIndex": 0,
+    "tip": "Use a porous soft spile to let excess fermentation gas escape when conditioning, then switch to a hard spile to retain gentle carbonation and protect the beer overnight."
+  },
+  {
+    "id": "beer-extreme-21",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "How does screwing a \"sparkler\" onto the end of a cask ale handpump nozzle change the pint?",
+    "options": [
+      "It filters out all yeast so the pint becomes vegan",
+      "It forces beer through tiny holes for a tighter, creamier head and softer hop bite",
+      "It chills the cask ale down to lager temperature",
+      "It adds extra CO₂ gas from the cellar cylinder"
+    ],
+    "correctIndex": 1,
+    "tip": "Sparklers are beloved in northern England for thick, creamy heads; southern pubs often pour without one for a looser head and punchier hop aroma."
+  },
+  {
+    "id": "beer-extreme-22",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "How often should draught beer lines in a busy UK pub typically be cleaned to prevent yeast and bacteria build-up?",
+    "options": [
+      "Once every 24 hours",
+      "Once every month",
+      "Every 7 days (weekly)",
+      "Only when a keg runs empty"
+    ],
+    "correctIndex": 2,
+    "tip": "Weekly line cleaning with proper line-cleaner and a thorough fresh-water flush keeps pours tasting brewery-fresh and prevents buttery off-flavours."
+  },
+  {
+    "id": "beer-extreme-23",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What does \"lacing\" on the inside of a pint glass tell a bartender?",
+    "options": [
+      "The glass was washed with too much rinse aid",
+      "The beer has gone flat and lost its carbonation",
+      "The draught line needs an immediate chemical clean",
+      "The glass is properly \"beer-clean\" and the beer has good head retention"
+    ],
+    "correctIndex": 3,
+    "tip": "Neat rings of foam clinging down the glass as the guest drinks (\"Belgian lace\") are the gold standard of a spotless, grease-free glass."
+  },
+  {
+    "id": "beer-extreme-24",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Why should you never wash beer glasses in the same dishwasher cycle as greasy food plates or milk-stained coffee cups?",
+    "options": [
+      "Food fats and milk oils coat the glass and destroy beer foam",
+      "Dishwasher steam melts the legal pint stamp off the glass",
+      "Plate detergent turns pale lager hazy and sour",
+      "Hot water cracks thick pint glasses on contact"
+    ],
+    "correctIndex": 0,
+    "tip": "Always use a dedicated glasswasher with beer-safe detergent—even invisible traces of cooking fat or milk will kill a pint’s head instantly."
+  },
+  {
+    "id": "beer-extreme-25",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What is a \"cask breather\" (aspirator) used for in a pub cellar?",
+    "options": [
+      "It chills a cask ale down to 3°C like a keg lager",
+      "It replaces drawn beer with atmospheric CO₂",
+      "It pumps high-pressure nitrogen into bitter to mimic Guinness",
+      "It filters out isinglass finings before the beer reaches the tap"
+    ],
+    "correctIndex": 1,
+    "tip": "A cask breather keeps oxygen out without force-carbonating the beer—typically doubling a tapped cask’s fresh life from 3–4 days to around 6–8 days."
+  },
+  {
+    "id": "beer-extreme-26",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "If a guest complains their draught lager tastes \"flat\" right after pouring, what is the first quick check at the bar?",
+    "options": [
+      "Add a dash of soda water to restore the fizz",
+      "Shake the glass to wake up the dissolved gas",
+      "Check the glass for grease/residue and check the cellar gas pressure",
+      "Pour the next pint straight down the centre from a height"
+    ],
+    "correctIndex": 2,
+    "tip": "A dirty glass kills foam immediately, while a low or empty CO₂ cylinder leaves the whole line flat—always check both before re-pouring."
+  },
+  {
+    "id": "beer-extreme-27",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "A guest with a sulphite allergy asks for Aspall Draught Cyder because it is gluten-free. What must you flag?",
+    "options": [
+      "Cider is completely free of all 14 UK regulated allergens",
+      "Only bottled fruit ciders contain sulphites; draught apple cider never does",
+      "Sulphites are only present in beers brewed with wheat malt",
+      "Ciders commonly contain sulphites (a UK allergen)"
+    ],
+    "correctIndex": 3,
+    "tip": "Gluten-free does not mean allergen-free—sulphites are naturally produced in cider fermentation and often added as a preservative, so always check allergen sheets."
+  },
+  {
+    "id": "beer-extreme-28",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What is the UK and EU legal maximum gluten level for a beer like Peroni Gluten Free to be labelled \"gluten-free\"?",
+    "options": [
+      "Under 20 parts per million (<20 ppm)",
+      "Under 50 parts per million (<50 ppm)",
+      "Under 100 parts per million (<100 ppm)",
+      "Exactly 0.0 parts per million (zero grain)"
+    ],
+    "correctIndex": 0,
+    "tip": "Under 20 ppm is the UK/EU legal threshold for \"gluten-free\" (safe for most coeliacs). Peroni Gluten Free is enzyme-treated barley (<20 ppm), while ciders are naturally gluten-free."
+  },
+  {
+    "id": "beer-extreme-29",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "A beer is certified vegetarian because it avoids fish isinglass and animal gelatine. Why might it STILL not be vegan?",
+    "options": [
+      "Brewer’s yeast is classified as a dairy product",
+      "It may still contain lactose (milk sugar) or honey",
+      "All vegetarian beers are filtered through bone char",
+      "Barley malt is not suitable for strict vegans"
+    ],
+    "correctIndex": 1,
+    "tip": "Always double-check vegetarian vs. vegan—milk stouts (like Siren Broken Dream) contain lactose, and some golden ales use honey."
+  },
+  {
+    "id": "beer-extreme-30",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Under UK labelling rules, what is the maximum ABV a drink can have and still be called \"alcohol-free\" versus \"low-alcohol\"?",
+    "options": [
+      "Alcohol-free: up to 0.5% ABV; Low-alcohol: up to 2.5% ABV",
+      "Alcohol-free: strictly 0.0%; Low-alcohol: up to 0.5% ABV",
+      "Alcohol-free: up to 0.05% ABV; Low-alcohol: up to 1.2% ABV",
+      "Alcohol-free: up to 0.2% ABV; Low-alcohol: up to 3.0% ABV"
+    ],
+    "correctIndex": 2,
+    "tip": "That is why Estrella 0% and Guinness 0.0% are classed as alcohol-free, while Adnams Ghost Ship 0.5% is classed as low-alcohol—always clarify for guests avoiding all alcohol."
+  },
+  {
+    "id": "beer-extreme-31",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "A guest with a dairy allergy wants to try Siren’s Broken Dream (6.5% breakfast stout). What should you advise?",
+    "options": [
+      "It is completely dairy-free because all dark stouts are vegan",
+      "It is safe in a half pint because fermentation removes all milk proteins",
+      "Only the bottled version contains dairy; the draught keg is dairy-free",
+      "Advise against it — it contains lactose (milk)"
+    ],
+    "correctIndex": 3,
+    "tip": "Milk stouts and \"milkshake\" IPAs contain unfermentable lactose (milk sugar)—an allergen that must always be flagged for dairy-allergic and vegan guests."
+  },
+  {
+    "id": "beer-extreme-32",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What are Irish moss and carrageenan used for in brewing, and are they vegan?",
+    "options": [
+      "Red seaweed kettle finings used to clear proteins; 100% vegan",
+      "Fish-derived finings used in cask ales; not vegan",
+      "Dairy-based foam stabilisers; vegetarian only",
+      "Peat-smoked malts used in Irish stouts; 100% vegan"
+    ],
+    "correctIndex": 0,
+    "tip": "Irish moss and carrageenan come from red seaweed, so beers clarified solely with them remain completely vegan-friendly."
+  },
+  {
+    "id": "beer-extreme-33",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "A coeliac guest asks if Adnams Ghost Ship 0.5% is gluten-free because the alcohol was removed. What is the right answer?",
+    "options": [
+      "Yes — removing alcohol also removes all barley gluten",
+      "No — it is brewed with malted barley and rye, so it still contains gluten",
+      "Yes — all beers under 0.5% ABV are legally gluten-free",
+      "Only if poured from a bottle rather than a can"
+    ],
+    "correctIndex": 1,
+    "tip": "Dealcoholisation removes ethanol, not gluten—direct coeliac guests to Peroni Gluten Free, Aspall Cyder, or Rekorderlig bottles instead."
+  },
+  {
+    "id": "beer-extreme-34",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Why is \"unfiltered\" on a guest craft beer tap badge NOT a guarantee that the beer is vegan?",
+    "options": [
+      "Unfiltered beers still require double isinglass in the cellar",
+      "Live yeast in unfiltered beer is an animal by-product",
+      "The recipe can still include non-vegan ingredients like lactose or honey",
+      "Unfiltered kegs are lined with animal gelatine"
+    ],
+    "correctIndex": 2,
+    "tip": "\"Unfiltered\" only tells you how the beer was clarified—always check the allergen/ingredient spec for lactose, honey, or gelatine."
+  },
+  {
+    "id": "beer-extreme-35",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which cereal grain used in hazy IPAs and stouts for silky body is ALSO one of the UK’s 14 regulated gluten-containing cereals?",
+    "options": [
+      "Rice",
+      "Maize (corn)",
+      "Sorghum",
+      "Oats"
+    ],
+    "correctIndex": 3,
+    "tip": "Under UK allergen law, cereals containing gluten include wheat, rye, barley, and oats (unless certified gluten-free oats)—always flag oats for coeliac guests."
+  },
+  {
+    "id": "beer-extreme-36",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "A guest asks for a pint of \"top\" (e.g., lager top or bitter top) in a UK pub. What are you pouring?",
+    "options": [
+      "A pint of beer finished with a small dash of lemonade on top",
+      "A pint poured half beer and half lemonade (shandy)",
+      "A pint poured with an extra-thick two-inch foam head",
+      "A pint topped with a splash of lime cordial"
+    ],
+    "correctIndex": 0,
+    "tip": "A \"top\" is just a quick splash of lemonade to soften bitterness and add a hint of sweetness, whereas a \"shandy\" is a 50/50 split of beer and lemonade."
+  },
+  {
+    "id": "beer-extreme-37",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which famous Czech noble hop variety gives Budějovický Budvar its signature spicy, herbal aroma?",
+    "options": [
+      "Citra",
+      "Saaz (Žatec)",
+      "Fuggles",
+      "Cascade"
+    ],
+    "correctIndex": 1,
+    "tip": "Budvar uses whole-cone Czech Saaz hops grown in the Žatec region—one of the four classic European \"noble\" hops."
+  },
+  {
+    "id": "beer-extreme-38",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Hogs Back Brewery grows hops right next to its Tongham brewhouse. Which revived historic Surrey hop variety do they grow alongside Fuggles?",
+    "options": [
+      "East Kent Goldings",
+      "Nelson Sauvin",
+      "Farnham White Bine",
+      "Hallertau Mittelfrüh"
+    ],
+    "correctIndex": 2,
+    "tip": "Hogs Back revived the historic Farnham White Bine hop in their 8.5-acre hop garden—a brilliant local-heritage detail for cask ale fans."
+  },
+  {
+    "id": "beer-extreme-39",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which American hop variety—famed for grapefruit, mango, and lychee notes—did Oakham Ales pioneer as a UK single-hop beer in 2009?",
+    "options": [
+      "Fuggles",
+      "Saaz",
+      "Challenger",
+      "Citra"
+    ],
+    "correctIndex": 3,
+    "tip": "Oakham Citra (4.2% ABV) helped make Citra one of the signature hops of modern British craft and cask pale ales."
+  },
+  {
+    "id": "beer-extreme-40",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What is the approximate ABV of our always-on draught hazy IPA, Camden Eazy?",
+    "options": [
+      "5.0% ABV",
+      "3.8% ABV",
+      "6.5% ABV",
+      "4.0% ABV"
+    ],
+    "correctIndex": 0,
+    "tip": "At 5.0% ABV, Camden Eazy sits right in the sweet spot—more body and tropical punch than a 4% session pale, without the heaviness of a 6.5% IPA."
+  },
+  {
+    "id": "beer-extreme-41",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "What is the ABV of DEYA’s flagship hazy pale ale, Steady Rolling Man?",
+    "options": [
+      "4.2% ABV",
+      "5.2% ABV",
+      "6.2% ABV",
+      "3.8% ABV"
+    ],
+    "correctIndex": 1,
+    "tip": "Steady Rolling Man is 5.2% ABV—soft, juicy, and deceptively smooth for a mid-strength pale ale."
+  },
+  {
+    "id": "beer-extreme-42",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which of these rotating guest beers is the STRONGEST in ABV?",
+    "options": [
+      "Sambrook’s Wandle (3.8%)",
+      "Surrey Hills Shere Drop (4.2%)",
+      "Siren Broken Dream (6.5%)",
+      "Twickenham Naked Ladies (4.4%)"
+    ],
+    "correctIndex": 2,
+    "tip": "Siren’s Broken Dream comes in at a rich, warming 6.5% ABV—worth flagging to guests who assume all stouts are ~4.2% like Guinness."
+  },
+  {
+    "id": "beer-extreme-43",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which rotating guest brewery is based in Penryn, Cornwall, and known for hazy IPAs and its 4.5% extra pale ale Lightbulb?",
+    "options": [
+      "St Austell Brewery",
+      "DEYA Brewing Company",
+      "Arbor Ales",
+      "Verdant Brewing Co"
+    ],
+    "correctIndex": 3,
+    "tip": "Verdant Brewing Co (Penryn, near Falmouth) is one of the UK’s most sought-after hazy IPA brewers."
+  },
+  {
+    "id": "beer-extreme-44",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which rotating East Sussex brewery in Firle is celebrated for oak-aged farmhouse saisons like Saison à la Provision?",
+    "options": [
+      "Burning Sky",
+      "Gun Brewery",
+      "Hogs Back Brewery",
+      "Surrey Hills Brewery"
+    ],
+    "correctIndex": 0,
+    "tip": "Burning Sky (Firle, East Sussex) is famed across the UK for Belgian-inspired farmhouse saisons and oak-aged mixed-fermentation ales."
+  },
+  {
+    "id": "beer-extreme-45",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which brewery makes Scaramanga and brews using spring water on a farm in Chiddingly, East Sussex?",
+    "options": [
+      "Burning Sky",
+      "Gun Brewery",
+      "Dorking Brewery",
+      "Wimbledon Brewery"
+    ],
+    "correctIndex": 1,
+    "tip": "Gun Brewery in Chiddingly, East Sussex brews modern, approachable craft beers—many of them vegan and gluten-free."
+  },
+  {
+    "id": "beer-extreme-46",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which brewery makes Yakima Valley IPA and is a staple of Bristol’s independent craft beer scene?",
+    "options": [
+      "Tiny Rebel",
+      "DEYA Brewing Company",
+      "Arbor Ales",
+      "Verdant Brewing Co"
+    ],
+    "correctIndex": 2,
+    "tip": "Bristol’s Arbor Ales is famous for punchy, hop-forward pale ales and IPAs—often poured in distinctive 568 ml pint cans as well as cask and keg."
+  },
+  {
+    "id": "beer-extreme-47",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which brewery makes Cwtch (a Welsh red ale) alongside Clwb Tropica?",
+    "options": [
+      "Thornbridge Brewery",
+      "Siren Craft Brew",
+      "Oakham Ales",
+      "Tiny Rebel"
+    ],
+    "correctIndex": 3,
+    "tip": "Newport’s Tiny Rebel won CAMRA Champion Beer of Britain in 2015 with Cwtch (4.6% Welsh red ale)—\"cwtch\" is Welsh for a warm cuddle."
+  },
+  {
+    "id": "beer-extreme-48",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which brewery makes Independence pale ale and Milk Stout in Bristol?",
+    "options": [
+      "Bristol Beer Factory",
+      "Arbor Ales",
+      "Verdant Brewing Co",
+      "St Austell Brewery"
+    ],
+    "correctIndex": 0,
+    "tip": "Bristol Beer Factory brews both classic cask staples like Independence and modern craft favourites from its Southville brewhouse."
+  },
+  {
+    "id": "beer-extreme-49",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which beer style is the classic, Sommelier-approved pub pairing for fresh oysters or rich chocolate brownie?",
+    "options": [
+      "Crisp rice lager",
+      "Dry Irish stout or milk stout",
+      "Light Swedish fruit cider",
+      "German Kristallweizen"
+    ],
+    "correctIndex": 1,
+    "tip": "Dry stout’s roasted, briny-friendly dryness is a legendary match for oysters, while a sweeter milk stout (like Broken Dream) echoes dark chocolate desserts."
+  },
+  {
+    "id": "beer-extreme-50",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "A guest orders a spicy Thai curry or fiery buffalo wings. Why should you steer them toward a crisp lager or wheat beer rather than a very bitter high-ABV IPA?",
+    "options": [
+      "Lagers contain milk sugar that neutralises chilli heat",
+      "High-ABV IPAs always taste sour alongside spicy dishes",
+      "High bitterness and alcohol amplify chilli heat",
+      "Wheat beers have zero carbonation so they never clash with spice"
+    ],
+    "correctIndex": 2,
+    "tip": "Hop bitterness and high alcohol intensify chilli burn—point spice lovers to crisp lagers (Asahi, Peroni), Bavarian Weissbier (Erdinger), or off-dry cider (Aspall)."
+  },
+  {
+    "id": "beer-easy-tf-01",
+    "type": "true-false",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "True or False: Aspall Draught Cyder is naturally gluten-free and suitable for vegan guests.",
+    "correctAnswer": true,
+    "tip": "True! Aspall is pressed from Suffolk apples (no barley or wheat) and is vegan-friendly."
+  },
+  {
+    "id": "beer-easy-tf-02",
+    "type": "true-false",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "True or False: Because Estrella 0% and Guinness 0.0% have no alcohol, they are also gluten-free.",
+    "correctAnswer": false,
+    "tip": "False! Both are brewed with malted barley, so they still contain gluten—offer Peroni Gluten Free, Aspall, or Rekorderlig instead."
+  },
+  {
+    "id": "beer-easy-ooo-01",
+    "type": "odd-one-out",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Which of these four always-on drinks at The Mute Swan is NOT a lager?",
+    "options": [
+      "Mahou",
+      "Peroni Nastro Azzurro",
+      "Asahi Super Dry",
+      "Erdinger Weissbier"
+    ],
+    "correctIndex": 3,
+    "tip": "Erdinger is a Bavarian wheat beer (Weissbier); Mahou, Peroni, and Asahi are crisp pale lagers."
+  },
+  {
+    "id": "beer-easy-ms-01",
+    "type": "multi-select",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Select ALL drinks below on The Mute Swan bar that are GLUTEN-FREE:",
+    "options": [
+      "Peroni Gluten Free (bottle)",
+      "Aspall Draught Cyder",
+      "Rekorderlig Fruit Ciders (all 3 flavours)",
+      "Budvar Czech Lager"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Peroni Gluten Free (<20 ppm), Aspall Cyder, and Rekorderlig ciders are gluten-free; Budvar is brewed with Moravian barley malt."
+  },
+  {
+    "id": "beer-easy-ms-02",
+    "type": "multi-select",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Select ALL three Rekorderlig bottle flavours stocked always-on at The Mute Swan:",
+    "options": [
+      "Strawberry-Lime",
+      "Mango-Raspberry",
+      "Passionfruit",
+      "Spiced Plum"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Always-on Rekorderlig bottles are Strawberry-Lime, Mango-Raspberry, and Passionfruit—all naturally gluten-free and vegan."
+  },
+  {
+    "id": "beer-easy-mp-01",
+    "type": "match-pairs",
+    "category": "beers",
+    "level": "easy",
+    "prompt": "Match each always-on Mute Swan lager to its home country:",
+    "pairs": [
+      {
+        "left": "Budvar",
+        "right": "Czech Republic"
+      },
+      {
+        "left": "Asahi Super Dry",
+        "right": "Japan"
+      },
+      {
+        "left": "Mahou",
+        "right": "Spain"
+      }
+    ],
+    "tip": "Quick origin recall helps guests pick between Czech richness, Japanese crisp dryness, and Spanish refreshment."
+  },
+  {
+    "id": "beer-medium-tf-01",
+    "type": "true-false",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "True or False: Draught Guinness still uses fish isinglass finings, so it is NOT vegan.",
+    "correctAnswer": false,
+    "tip": "False! Guinness removed isinglass finings in 2017–2018—draught Guinness and Guinness 0.0% are both vegan."
+  },
+  {
+    "id": "beer-medium-tf-02",
+    "type": "true-false",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "True or False: Camden Eazy is meant to pour slightly hazy because it is an unfiltered, dry-hopped IPA.",
+    "correctAnswer": true,
+    "tip": "True! Its soft haze comes from being unfiltered and dry-hopped—never mistake it for a faulty beer line."
+  },
+  {
+    "id": "beer-medium-ooo-01",
+    "type": "odd-one-out",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Which of these four Mute Swan guest breweries is NOT based in South West London or Surrey?",
+    "options": [
+      "Twickenham Fine Ales",
+      "Hogs Back Brewery",
+      "The Park Brewery",
+      "Timothy Taylor’s"
+    ],
+    "correctIndex": 3,
+    "tip": "Timothy Taylor’s is in Keighley, West Yorkshire; Twickenham, The Park Brewery (Kingston), and Hogs Back (Surrey) are local."
+  },
+  {
+    "id": "beer-medium-ms-01",
+    "type": "multi-select",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Select ALL low- or no-alcohol beers stocked always-on at The Mute Swan:",
+    "options": [
+      "Estrella 0% (draught)",
+      "Guinness 0.0% (bottle/can)",
+      "Adnams Ghost Ship 0.5%",
+      "Pacífico Clara"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Estrella 0%, Guinness 0.0%, and Adnams Ghost Ship 0.5% cover lager, stout, and pale ale lovers looking to cut back."
+  },
+  {
+    "id": "beer-medium-ms-02",
+    "type": "multi-select",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Select ALL two classic flavours produced naturally by Bavarian Weissbier yeast in Erdinger:",
+    "options": [
+      "Banana",
+      "Clove",
+      "Smoky peat",
+      "Salty brine"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "tip": "Erdinger’s top-fermenting Weissbier yeast creates classic banana (isoamyl acetate) and clove (4-vinyl guaiacol) aromatics."
+  },
+  {
+    "id": "beer-medium-mp-01",
+    "type": "match-pairs",
+    "category": "beers",
+    "level": "medium",
+    "prompt": "Match each rotating Mute Swan guest brewery to its flagship beer:",
+    "pairs": [
+      {
+        "left": "Hogs Back (Surrey)",
+        "right": "TEA (Traditional English Ale)"
+      },
+      {
+        "left": "Timothy Taylor’s",
+        "right": "Landlord"
+      },
+      {
+        "left": "Thornbridge",
+        "right": "Jaipur IPA"
+      }
+    ],
+    "tip": "Three iconic British ales that regularly delight guests when they appear on the Mute Swan pumps."
+  },
+  {
+    "id": "beer-hard-tf-01",
+    "type": "true-false",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "True or False: Siren’s Broken Dream Breakfast Stout is suitable for vegan guests because it is a modern craft keg/cask beer.",
+    "correctAnswer": false,
+    "tip": "False! Broken Dream is brewed with lactose (milk sugar) for velvety sweetness, so it is NOT vegan and contains milk allergen."
+  },
+  {
+    "id": "beer-hard-tf-02",
+    "type": "true-false",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "True or False: Traditional cask-conditioned British bitters are commonly clarified with isinglass finings derived from fish swim bladders.",
+    "correctAnswer": true,
+    "tip": "True! Unless explicitly labelled unfined or vegan-fined, always check the cask clip/spec sheet before serving traditional cask ale to vegans."
+  },
+  {
+    "id": "beer-hard-ooo-01",
+    "type": "odd-one-out",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Which of these four Mute Swan guest breweries is NOT located in the South West / West Country (Bristol, Cornwall, or Gloucestershire)?",
+    "options": [
+      "Verdant Brewing Co.",
+      "DEYA Brewing Company",
+      "Bristol Beer Factory",
+      "Burning Sky Brewery"
+    ],
+    "correctIndex": 3,
+    "tip": "Burning Sky is in Firle, East Sussex (South East); Verdant (Cornwall), DEYA (Cheltenham), and Bristol Beer Factory are in the South West."
+  },
+  {
+    "id": "beer-hard-ms-01",
+    "type": "multi-select",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Select ALL breweries below that are famous pioneers of hazy, hop-forward Pale Ales / NEIPAs on The Mute Swan guest rotation:",
+    "options": [
+      "DEYA (Steady Rolling Man)",
+      "Verdant (Lightbulb)",
+      "Löwenbräu (Munich Helles)",
+      "St Austell (House Bitter)"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "tip": "DEYA and Verdant are two of the UK’s benchmark hazy hop-forward breweries; Löwenbräu is bright German Helles and St Austell Bitter is traditional cask."
+  },
+  {
+    "id": "beer-hard-ms-02",
+    "type": "multi-select",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Select ALL two reasons why Peroni Gluten Free is safe for coeliac guests despite being brewed from barley:",
+    "options": [
+      "A specialist enzyme breaks down gluten proteins below the legal 20 ppm threshold",
+      "Every batch is certified by the Italian Coeliac Association (AIC)",
+      "It is distilled in a copper pot still like vodka",
+      "It contains zero grains and is fermented from apples"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "tip": "Enzymatic gluten reduction keeps authentic Peroni Nastro Azzurro taste while safely reducing gluten below 20 parts per million."
+  },
+  {
+    "id": "beer-hard-mp-01",
+    "type": "match-pairs",
+    "category": "beers",
+    "level": "hard",
+    "prompt": "Match each guest brewery to its exact home town / county:",
+    "pairs": [
+      {
+        "left": "Sambrook’s",
+        "right": "Wandsworth, SW London"
+      },
+      {
+        "left": "Tiny Rebel",
+        "right": "Newport, South Wales"
+      },
+      {
+        "left": "Adnams",
+        "right": "Southwold, Suffolk"
+      }
+    ],
+    "tip": "Guests love hearing local stories—especially Sambrook’s brewing at the historic 1533 Ram Quarter site just down the river!"
+  },
+  {
+    "id": "beer-extreme-tf-01",
+    "type": "true-false",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "True or False: Adnams Ghost Ship 0.5% is made by boiling off the alcohol at high heat, which is why it tastes slightly cooked.",
+    "correctAnswer": false,
+    "tip": "False! Adnams uses a cold reverse-osmosis plant in Southwold that gently separates alcohol from full-strength Ghost Ship without heat-damaging Citra hop aromatics."
+  },
+  {
+    "id": "beer-extreme-tf-02",
+    "type": "true-false",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "True or False: Rekorderlig Fruit Ciders used to be non-vegan due to gelatine fining, but have been 100% vegan since 2019.",
+    "correctAnswer": true,
+    "tip": "True! Rekorderlig removed animal gelatine from its filtering process in 2019, making all three Mute Swan flavours vegan and gluten-free."
+  },
+  {
+    "id": "beer-extreme-ooo-01",
+    "type": "odd-one-out",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Which of these four breweries is NOT based in East Sussex or Surrey?",
+    "options": [
+      "Burning Sky (Firle)",
+      "Gun Brewery (Chiddingly)",
+      "Surrey Hills (Dorking)",
+      "Oakham Ales (Peterborough)"
+    ],
+    "correctIndex": 3,
+    "tip": "Oakham Ales is in Peterborough, Cambridgeshire (famous for launching the UK’s first 100% single-hop Citra beer in 2009)."
+  },
+  {
+    "id": "beer-extreme-ms-01",
+    "type": "multi-select",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Select ALL facts below that are TRUE about Czech Budějovický Budvar (served on draught at The Mute Swan):",
+    "options": [
+      "Drawn from 300-metre-deep Ice Age artesian wells in České Budějovice",
+      "Brewed exclusively with whole-cone Czech Saaz hops and Moravian malt",
+      "Conditioned cold for roughly 90 days before release",
+      "Owned and brewed by American giant Anheuser-Busch in St. Louis"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Budvar is the independent Czech national brewery—completely separate from American Budweiser despite their century-long trademark dispute!"
+  },
+  {
+    "id": "beer-extreme-ms-02",
+    "type": "multi-select",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Select ALL two traditional East Sussex / Surrey guest breweries known for estate-grown hops or coolship / oak-foudre mixed fermentation:",
+    "options": [
+      "Hogs Back (8.5-acre Farnham White Bine hop garden in Surrey)",
+      "Burning Sky (coolship & oak-foudre mixed fermentation in East Sussex)",
+      "Asahi Breweries (Osaka rice lager)",
+      "Pacífico Clara (Mazatlán, Mexico)"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "tip": "Hogs Back revived heritage Farnham White Bine hops right in Surrey, while Burning Sky leads the UK in coolship/foudre saisons."
+  },
+  {
+    "id": "beer-extreme-mp-01",
+    "type": "match-pairs",
+    "category": "beers",
+    "level": "extreme",
+    "prompt": "Match each beer off-flavour compound to its unmistakable bar aroma:",
+    "pairs": [
+      {
+        "left": "Diacetyl",
+        "right": "Butterscotch / movie popcorn"
+      },
+      {
+        "left": "Acetaldehyde",
+        "right": "Cut green apple / emulsion paint"
+      },
+      {
+        "left": "3-MBT (Lightstrike)",
+        "right": "Skunky / burnt rubber from UV light"
+      }
+    ],
+    "tip": "Spotting diacetyl (dirty lines), acetaldehyde (immature beer), or lightstrike (sun-struck green/clear bottles) protects every pint poured."
+  }
+]

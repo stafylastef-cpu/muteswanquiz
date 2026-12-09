@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241C16"/>
+      <stop offset="100%" stop-color="#120F0D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2C86B"/>
+      <stop offset="100%" stop-color="#C88B28"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#bg)"/>
+  <rect x="26" y="26" width="460" height="460" rx="90" fill="none" stroke="url(#gold)" stroke-width="10" opacity="0.55"/>
+  <!-- Stylized Pint & Swan Crest -->
+  <path d="M172 138 L340 138 L318 358 C316 376 301 390 283 390 L229 390 C211 390 196 376 194 358 Z" fill="none" stroke="url(#gold)" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M188 196 C214 182 238 210 264 196 C290 182 310 206 326 196 L310 348 C309 360 298 370 285 370 L227 370 C214 370 203 360 202 348 Z" fill="url(#gold)" opacity="0.9"/>
+  <circle cx="222" cy="112" r="24" fill="#F6F1E7" opacity="0.92"/>
+  <circle cx="262" cy="100" r="30" fill="#F6F1E7" opacity="0.95"/>
+  <circle cx="300" cy="114" r="22" fill="#F6F1E7" opacity="0.92"/>
+  <text x="256" y="454" text-anchor="middle" fill="#EFC063" font-family="Georgia, serif" font-size="38" font-weight="700" letter-spacing="4">MUTE SWAN</text>
+</svg>

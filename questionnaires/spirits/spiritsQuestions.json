@@ -1,0 +1,4716 @@
+[
+  {
+    "id": "spirit-easy-01",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What is distillation in spirit production?",
+    "options": [
+      "Fermenting sugar and botanicals into a sweet liqueur",
+      "Separating alcohol from a fermented liquid using heat and condensation",
+      "Ageing wine in oak barrels until it concentrates to 40% ABV",
+      "Filtering beer through charcoal to remove colour and hops"
+    ],
+    "correctIndex": 1,
+    "tip": "Alcohol boils at a lower temperature than water (about 78.4 °C vs 100 °C), so heating a fermented wash lets distillers capture and concentrate the alcohol vapour."
+  },
+  {
+    "id": "spirit-easy-02",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "How is classic unflavoured vodka best described on the bar?",
+    "options": [
+      "A dark, rich spirit aged for at least three years in charred oak",
+      "A juniper-led botanical spirit distilled from malted barley",
+      "A smoky spirit made exclusively from blue agave in Mexico",
+      "A clear, neutral spirit valued for its clean, smooth character"
+    ],
+    "correctIndex": 3,
+    "tip": "Vodka is defined by neutrality and smoothness, allowing subtle texture or grain notes without heavy barrel or botanical flavours."
+  },
+  {
+    "id": "spirit-easy-03",
+    "category": "spirits",
+    "level": "easy",
+    "type": "multi-select",
+    "prompt": "Select ALL common agricultural base ingredients traditionally fermented and distilled to make vodka.",
+    "options": [
+      "Wheat",
+      "Juniper berries",
+      "Potatoes",
+      "Rye"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "tip": "Most vodkas are distilled from cereal grains (such as wheat, rye, or corn) or potatoes, whereas juniper berries are a botanical used to flavour gin."
+  },
+  {
+    "id": "spirit-easy-04",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Why is a continuous column still commonly used when making vodka?",
+    "options": [
+      "It adds natural smoky peat aromas to the spirit",
+      "It extracts rich caramel and oak tannins during heating",
+      "It distils to a very high purity, stripping away heavy aromas for a clean spirit",
+      "It keeps the alcohol strength below 40% ABV during distillation"
+    ],
+    "correctIndex": 2,
+    "tip": "Column stills can run continuously and rectify alcohol to very high strength (around 95–96% ABV), producing the clean neutrality expected of vodka."
+  },
+  {
+    "id": "spirit-easy-05",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which European country is the home of the classic wheat vodka Absolut?",
+    "options": [
+      "Sweden",
+      "Poland",
+      "France",
+      "The Netherlands"
+    ],
+    "correctIndex": 0,
+    "tip": "Absolut is distilled in Åhus in southern Sweden using local winter wheat, while Poland and Russia remain iconic homes of traditional Eastern European vodka."
+  },
+  {
+    "id": "spirit-easy-06",
+    "category": "spirits",
+    "level": "easy",
+    "type": "true-false",
+    "prompt": "In a UK pub that serves 25 ml single measures for vodka, gin, rum, and whisky, a standard double measure is 50 ml.",
+    "correctAnswer": true,
+    "tip": "Under UK Weights and Measures rules, bars choose either 25 ml (50 ml double) or 35 ml (70 ml double) and must apply that single size consistently."
+  },
+  {
+    "id": "spirit-easy-07",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which botanical must provide the predominant flavour in every true gin?",
+    "options": [
+      "Coriander seed",
+      "Angelica root",
+      "Juniper berries",
+      "Bitter orange peel"
+    ],
+    "correctIndex": 2,
+    "tip": "By law in the UK and EU, gin must have a predominant juniper flavour—without juniper upfront, it cannot be sold as gin."
+  },
+  {
+    "id": "spirit-easy-08",
+    "category": "spirits",
+    "level": "easy",
+    "type": "match-pairs",
+    "prompt": "Match each classic gin botanical to the flavour role it brings to the spirit.",
+    "pairs": [
+      {
+        "left": "Juniper berries",
+        "right": "Predominant piney, crisp signature flavour"
+      },
+      {
+        "left": "Coriander seed",
+        "right": "Warm citrus-spice aroma"
+      },
+      {
+        "left": "Angelica root",
+        "right": "Earthy base note that binds aromatics together"
+      }
+    ],
+    "tip": "Juniper leads every true gin, while coriander adds warm citrus-spice and earthy angelica root helps lock the lighter botanical aromas together."
+  },
+  {
+    "id": "spirit-easy-09",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "From which country did gin originally evolve in the 17th century, inspired by a juniper spirit called genever?",
+    "options": [
+      "Scotland",
+      "Spain",
+      "France",
+      "The Netherlands"
+    ],
+    "correctIndex": 3,
+    "tip": "English soldiers encountered Dutch genever (jenever) during the Thirty Years’ War and brought the juniper-flavoured spirit tradition back to Britain."
+  },
+  {
+    "id": "spirit-easy-10",
+    "category": "spirits",
+    "level": "easy",
+    "type": "true-false",
+    "prompt": "A bottle of gin can legally be labelled \"London Dry\" only if it was distilled inside Greater London.",
+    "correctAnswer": false,
+    "tip": "London Dry Gin can be made anywhere in the world; the name defines a strict production method—crisp, unsweetened, and naturally flavoured during distillation—rather than a place."
+  },
+  {
+    "id": "spirit-easy-11",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What is the basic difference between a Distilled Gin (such as Dry Gin) and a Compound Gin?",
+    "options": [
+      "Distilled Gin is aged in oak, whereas Compound Gin is bottled unaged",
+      "Distilled Gin uses wheat spirit, whereas Compound Gin uses only molasses",
+      "Distilled Gin is re-distilled with botanicals, whereas Compound Gin mixes flavourings into neutral spirit without re-distillation",
+      "Compound Gin is always over 57% ABV, whereas Distilled Gin is capped at 40% ABV"
+    ],
+    "correctIndex": 2,
+    "tip": "Compound gin (cold-compounded) blends essences or extracts directly into neutral spirit, while distilled gin re-distils the spirit with the botanicals."
+  },
+  {
+    "id": "spirit-easy-12",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What base alcohol do gin distillers start with before adding juniper and other botanicals?",
+    "options": [
+      "A neutral spirit of agricultural origin (typically grain spirit)",
+      "Unaged grape brandy from Cognac",
+      "Unpeated Scottish malt whisky",
+      "Light white rum from the Caribbean"
+    ],
+    "correctIndex": 0,
+    "tip": "Gin begins as a clean, high-strength neutral agricultural spirit—usually made from wheat, barley, or rye—which acts as a blank canvas for the botanicals."
+  },
+  {
+    "id": "spirit-easy-13",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which historic English gin is distilled at Black Friars Distillery in Devon and known for a softer, earthier citrus profile than sharp London Dry?",
+    "options": [
+      "Beefeater Gin",
+      "Edinburgh Gin",
+      "Hendrick’s Gin",
+      "Plymouth Gin"
+    ],
+    "correctIndex": 3,
+    "tip": "Plymouth Gin is distilled at the Black Friars Distillery in Plymouth, Devon, and tends to have a slightly richer, earthier citrus profile than crisp London Dry styles."
+  },
+  {
+    "id": "spirit-easy-14",
+    "category": "spirits",
+    "level": "easy",
+    "type": "odd-one-out",
+    "prompt": "Which of these four is NOT a dry, unsweetened, full-strength gin style (37.5% ABV or above)?",
+    "options": [
+      "London Dry Gin",
+      "Sloe Gin",
+      "Plymouth Gin",
+      "Navy Strength Gin"
+    ],
+    "correctIndex": 1,
+    "tip": "Sloe gin is a sweet, ruby-red, lower-strength gin liqueur (typically around 25–30% ABV) made by steeping wild blackthorn sloe berries with sugar in gin."
+  },
+  {
+    "id": "spirit-easy-15",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which traditional gin style is lightly sweetened and historically bridged the gap between malty Dutch genever and crisp London Dry?",
+    "options": [
+      "Old Tom Gin",
+      "London Dry Gin",
+      "Compound Gin",
+      "Plymouth Gin"
+    ],
+    "correctIndex": 0,
+    "tip": "Old Tom Gin has a gentler, subtly sweeter profile than London Dry and was wildly popular in 18th- and 19th-century England."
+  },
+  {
+    "id": "spirit-easy-16",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What makes a \"Navy Strength\" gin stand out on the back bar?",
+    "options": [
+      "It is aged at sea in ex-rum barrels for five years",
+      "It is distilled exclusively with coastal sea botanicals and kelp",
+      "It is bottled at high strength (around 57% ABV), historically strong enough to ignite wet gunpowder",
+      "It is lightly sweetened with spiced honey for long sea voyages"
+    ],
+    "correctIndex": 2,
+    "tip": "Royal Navy ships famously required gin strong enough (about 57% ABV) that accidental spills in the hold would not ruin the gunpowder."
+  },
+  {
+    "id": "spirit-easy-17",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "In gin production, what are the two main traditional ways distillers extract flavour from botanicals during re-distillation?",
+    "options": [
+      "Fermenting them with malted barley in the wash or ageing them in cedar casks",
+      "Blending cold herbal tea into finished vodka or filtering through juniper wood",
+      "Roasting the botanicals over peat smoke or pressing them like olives",
+      "Steeping them directly in the liquid pot still or passing alcohol vapour through a botanical basket"
+    ],
+    "correctIndex": 3,
+    "tip": "Steeping (maceration) typically gives bold, robust extraction, whereas vapour infusion yields lighter, more delicate floral and citrus notes."
+  },
+  {
+    "id": "spirit-easy-18",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "For a whisky to legally be called \"Scotch\", where must it be distilled and matured, and for how long?",
+    "options": [
+      "In Scotland, matured in oak casks for at least 1 year",
+      "In Scotland, matured in oak casks for at least 3 years",
+      "In Scotland or Ireland, matured in oak casks for at least 3 years",
+      "In Scotland, matured in oak casks for at least 5 years"
+    ],
+    "correctIndex": 1,
+    "tip": "Scotch Whisky regulations require distillation and at least three years of oak cask maturation inside Scotland."
+  },
+  {
+    "id": "spirit-easy-19",
+    "category": "spirits",
+    "level": "easy",
+    "type": "true-false",
+    "prompt": "\"Single Malt\" on a Scotch whisky label means the whisky was drawn from one single oak barrel.",
+    "correctAnswer": false,
+    "tip": "\"Single\" means one single distillery in Scotland, and \"Malt\" means 100% malted barley—most Single Malts combine many casks from that distillery (a one-barrel bottling is called \"Single Cask\")."
+  },
+  {
+    "id": "spirit-easy-20",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "How does a Blended Scotch whisky (such as Johnnie Walker or Famous Grouse) differ from a Single Malt?",
+    "options": [
+      "It is made from 100% malted barley at a single distillery",
+      "It blends Scottish malt whisky with American bourbon",
+      "It blends malt whiskies and grain whiskies from multiple distilleries for a balanced house style",
+      "It is bottled straight from one single unblended oak cask"
+    ],
+    "correctIndex": 2,
+    "tip": "Blended Scotch accounts for the majority of Scotch sold worldwide, pairing characterful malt whiskies with lighter column-distilled grain whiskies."
+  },
+  {
+    "id": "spirit-easy-21",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which Scotch whisky region is home to the greatest number of distilleries and is famous for smooth, fruity, honeyed malts like Glenfiddich and The Macallan?",
+    "options": [
+      "Islay",
+      "Lowlands",
+      "Campbeltown",
+      "Speyside"
+    ],
+    "correctIndex": 3,
+    "tip": "Speyside sits around the River Spey in northeast Scotland and is celebrated for approachable, orchard-fruit, honey, and sherry-cask styles."
+  },
+  {
+    "id": "spirit-easy-22",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "A guest asks for a bold, smoky, peaty Scotch with sea-spray character. Which Scottish island region is most famous for heavily peated malts?",
+    "options": [
+      "Lowlands",
+      "Islay",
+      "Speyside",
+      "Campbeltown"
+    ],
+    "correctIndex": 1,
+    "tip": "Islay (pronounced \"EYE-luh\") is the Hebridean island renowned for smoky, peaty whiskies such as Laphroaig, Ardbeg, and Lagavulin."
+  },
+  {
+    "id": "spirit-easy-23",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which is Scotland’s largest geographical whisky region, known for huge variety from light and floral to rich, heather-honeyed, or coastal styles?",
+    "options": [
+      "Highlands",
+      "Islay",
+      "Lowlands",
+      "Campbeltown"
+    ],
+    "correctIndex": 0,
+    "tip": "Stretching across northern Scotland and most islands outside Islay, the Highlands include icons such as Glenmorangie, Oban, and Dalmore."
+  },
+  {
+    "id": "spirit-easy-24",
+    "category": "spirits",
+    "level": "easy",
+    "type": "match-pairs",
+    "prompt": "Match each official Scotch whisky region to its classic character.",
+    "pairs": [
+      {
+        "left": "Lowlands",
+        "right": "Lighter, softer, floral and grassy malts"
+      },
+      {
+        "left": "Campbeltown",
+        "right": "Small coastal peninsula, slightly salty and robust"
+      },
+      {
+        "left": "Islay",
+        "right": "Heavily peated, smoky, coastal island malts"
+      }
+    ],
+    "tip": "Lowland malts (Auchentoshan, Glenkinchie) are gentle and floral, Campbeltown (Springbank, Glen Scotia) brings maritime depth, and Islay leads for bold peat smoke."
+  },
+  {
+    "id": "spirit-easy-25",
+    "category": "spirits",
+    "level": "easy",
+    "type": "odd-one-out",
+    "prompt": "Which of these four is NOT one of Scotland’s five official Scotch whisky regions?",
+    "options": [
+      "Highlands",
+      "Speyside",
+      "Campbeltown",
+      "Dublin"
+    ],
+    "correctIndex": 3,
+    "tip": "Scotland’s five official Scotch whisky regions are Speyside, Highlands, Lowlands, Islay, and Campbeltown—Dublin is the historic heart of Irish whiskey."
+  },
+  {
+    "id": "spirit-easy-26",
+    "category": "spirits",
+    "level": "easy",
+    "type": "multi-select",
+    "prompt": "Select ALL flavour notes that ex-bourbon American oak casks typically contribute to maturing Scotch whisky.",
+    "options": [
+      "Medicinal peat smoke",
+      "Vanilla",
+      "Honey",
+      "Toasted coconut"
+    ],
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "tip": "Because American bourbon barrels can only be used once for bourbon, Scotch distilleries prize them for imparting sweet vanilla, honey, caramel, and toasted coconut warmth."
+  },
+  {
+    "id": "spirit-easy-27",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What impact do ex-sherry oak casks typically have on Scotch whisky?",
+    "options": [
+      "They make the whisky pale, crisp, and floral",
+      "They add heavy medicinal peat smoke and sea salt",
+      "They give peppery rye spice and fresh green apple notes",
+      "They lend deeper amber colour alongside dried fruit, nut, and warming spice notes"
+    ],
+    "correctIndex": 3,
+    "tip": "Seasoned Spanish or European oak sherry casks give Scotch classic Christmas-cake richness: raisins, figs, dark chocolate, and warm spice."
+  },
+  {
+    "id": "spirit-easy-28",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What does an age statement such as \"12 Years Old\" on a Scotch whisky label guarantee?",
+    "options": [
+      "The average age of all casks in the blend is 12 years",
+      "The oldest whisky in the bottle was aged for 12 years",
+      "The youngest whisky in the bottle was matured in oak for at least 12 years",
+      "The distillery itself has been operating for 12 years"
+    ],
+    "correctIndex": 2,
+    "tip": "An age statement always reflects the youngest drop in the bottle—many 12-year whiskies also include older casks in the mix."
+  },
+  {
+    "id": "spirit-easy-28b",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What does \"NAS\" stand for when describing a whisky bottle on a bar menu?",
+    "options": [
+      "No Age Statement",
+      "Naturally Aged Spirit",
+      "New American Standard",
+      "Non-Alcoholic Spirit"
+    ],
+    "correctIndex": 0,
+    "tip": "NAS whiskies are blended for a consistent flavour profile rather than a set age number—every NAS Scotch is still legally matured for at least 3 years in oak."
+  },
+  {
+    "id": "spirit-easy-29",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which grain must make up at least 51% of the recipe to produce American Bourbon whiskey?",
+    "options": [
+      "Corn (maize)",
+      "Malted barley",
+      "Rye",
+      "Wheat"
+    ],
+    "correctIndex": 0,
+    "tip": "A minimum of 51% corn gives Bourbon its signature sweetness, golden fullness, and approachable vanilla-caramel character."
+  },
+  {
+    "id": "spirit-easy-30",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What kind of cask must Bourbon legally be aged in?",
+    "options": [
+      "Used Scottish ex-sherry barrels",
+      "Stainless steel tanks with oak staves",
+      "New, charred oak barrels",
+      "Used French Cognac casks"
+    ],
+    "correctIndex": 2,
+    "tip": "Unlike Scotch, which reuses casks, Bourbon must mature in brand-new charred oak containers—giving bold vanilla, caramel, and toasted wood notes quickly."
+  },
+  {
+    "id": "spirit-easy-31",
+    "category": "spirits",
+    "level": "easy",
+    "type": "true-false",
+    "prompt": "Under US law, Bourbon whiskey can only legally be distilled inside the state of Kentucky.",
+    "correctAnswer": false,
+    "tip": "While around 95% of Bourbon comes from Kentucky, US law permits Bourbon to be produced anywhere in the United States."
+  },
+  {
+    "id": "spirit-easy-32",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "How does an American Rye whiskey (such as Bulleit Rye) typically taste compared with a sweet, corn-rich Bourbon?",
+    "options": [
+      "Noticeably sweeter with richer vanilla and butterscotch",
+      "Lighter and more floral with soft orchard fruit",
+      "Heavily smoky with Scottish peat moss",
+      "Spicier, drier, and more peppery"
+    ],
+    "correctIndex": 3,
+    "tip": "American rye whiskey must use at least 51% rye grain, creating brisk black-pepper, clove, and dry spice notes."
+  },
+  {
+    "id": "spirit-easy-33",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which US state and town is home to the Jack Daniel’s distillery?",
+    "options": [
+      "Lynchburg, Tennessee",
+      "Lexington, Kentucky",
+      "Austin, Texas",
+      "Louisville, Kentucky"
+    ],
+    "correctIndex": 0,
+    "tip": "Jack Daniel’s has been distilled in Lynchburg, Tennessee since 1866—ironically located in Moore County, which is a dry county where alcohol is not sold in regular shops."
+  },
+  {
+    "id": "spirit-easy-34",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What signature step before barrelling sets Jack Daniel’s Tennessee Whiskey apart for extra smoothness?",
+    "options": [
+      "Distilling it three times with dried peat moss",
+      "Finishing it in sweet Spanish sherry casks",
+      "Slowly filtering it drop by drop through sugar maple charcoal (charcoal mellowing)",
+      "Blending it with aged Caribbean rum"
+    ],
+    "correctIndex": 2,
+    "tip": "This traditional Tennessee charcoal-mellowing step (the Lincoln County Process) softens harsh edges before the spirit enters new charred oak barrels."
+  },
+  {
+    "id": "spirit-easy-35",
+    "category": "spirits",
+    "level": "easy",
+    "type": "odd-one-out",
+    "prompt": "Which of these four bottles is NOT an American whiskey?",
+    "options": [
+      "Glenmorangie",
+      "Jack Daniel’s Old No. 7",
+      "Woodford Reserve",
+      "Bulleit Rye"
+    ],
+    "correctIndex": 0,
+    "tip": "Jack Daniel’s Old No. 7 (Tennessee whiskey), Woodford Reserve (Kentucky Bourbon), and Bulleit Rye are American whiskeys, whereas Glenmorangie is a Highland Scotch."
+  },
+  {
+    "id": "spirit-easy-36",
+    "category": "spirits",
+    "level": "easy",
+    "type": "multi-select",
+    "prompt": "Select ALL countries whose distillers traditionally spell the spirit \"whisky\" (without an \"e\").",
+    "options": [
+      "Scotland",
+      "Japan",
+      "United States",
+      "Canada"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "A handy bar memory aid: countries with an \"E\" in their name (United States, Ireland) generally spell it \"whiskey\", while Scotland, Japan, and Canada drop the \"e\"."
+  },
+  {
+    "id": "spirit-easy-37",
+    "category": "spirits",
+    "level": "easy",
+    "type": "true-false",
+    "prompt": "On a bottle of \"Kentucky Straight Bourbon Whiskey\", the word \"Straight\" guarantees at least 2 years of oak ageing with no added colouring or flavouring.",
+    "correctAnswer": true,
+    "tip": "\"Straight\" Bourbon is pure aged American whiskey (minimum 2 years in new charred oak) with zero artificial colours, caramel, or flavourings permitted."
+  },
+  {
+    "id": "spirit-easy-38",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which famous Bourbon is easy to spot by its hand-dipped red wax seal and uses soft winter wheat instead of rye for a rounder taste?",
+    "options": [
+      "Jack Daniel’s Old No. 7",
+      "Woodford Reserve",
+      "Maker’s Mark",
+      "Jim Beam White"
+    ],
+    "correctIndex": 2,
+    "tip": "Maker’s Mark swaps spicy rye for red winter wheat in its mash bill, producing a gentle, honeyed, crowd-pleasing Bourbon."
+  },
+  {
+    "id": "spirit-easy-39",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which country’s whisky tradition originally inspired the pioneers of Japanese whisky in the 1920s?",
+    "options": [
+      "United States (Bourbon)",
+      "Scotland (Scotch whisky)",
+      "France (Cognac)",
+      "Canada (Rye whisky)"
+    ],
+    "correctIndex": 1,
+    "tip": "Japanese whisky founders directly modelled their craft on Scottish malted barley, copper pot stills, and cask maturation."
+  },
+  {
+    "id": "spirit-easy-40",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Founded by Shinjiro Torii in 1923 near Kyoto, which distillery became Japan’s first commercial malt whisky distillery (Suntory)?",
+    "options": [
+      "Miyagikyo Distillery",
+      "Yoichi Distillery",
+      "Hakushu Distillery",
+      "Yamazaki Distillery"
+    ],
+    "correctIndex": 3,
+    "tip": "Yamazaki opened in 1923 in a misty valley near Kyoto and remains Suntory’s flagship single malt."
+  },
+  {
+    "id": "spirit-easy-41",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Who studied whisky-making in Scotland before helping establish Yamazaki and later founding Nikka Whisky in northern Japan?",
+    "options": [
+      "Masataka Taketsuru",
+      "Shinjiro Torii",
+      "Keizo Saji",
+      "Ichiro Akuto"
+    ],
+    "correctIndex": 0,
+    "tip": "Masataka Taketsuru is revered as the father of Japanese whisky; after studying distilling in Scotland, he founded Nikka and its Yoichi distillery in Hokkaido."
+  },
+  {
+    "id": "spirit-easy-42",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "On a Japanese whisky menu or bottle label, what is \"Mizunara\"?",
+    "options": [
+      "A sweet Japanese rice spirit blended into whisky",
+      "A smoky peat bog in northern Hokkaido",
+      "A rare native Japanese oak used for ageing casks, giving incense, sandalwood, and spice notes",
+      "A traditional Japanese pot still made of clay"
+    ],
+    "correctIndex": 2,
+    "tip": "Mizunara oak is porous and difficult to cooper, but it rewards mature Japanese whisky with signature sandalwood, coconut, and temple-incense aromas."
+  },
+  {
+    "id": "spirit-easy-43",
+    "category": "spirits",
+    "level": "easy",
+    "type": "odd-one-out",
+    "prompt": "Which of these four is NOT a Japanese whisky bottle or distillery from Suntory or Nikka?",
+    "options": [
+      "Yamazaki",
+      "Hibiki",
+      "Laphroaig",
+      "Yoichi"
+    ],
+    "correctIndex": 2,
+    "tip": "Suntory (Yamazaki, Hakushu, Hibiki) and Nikka (Yoichi, Miyagikyo, From The Barrel) are Japan’s two pioneering whisky houses, whereas Laphroaig is a smoky Islay Scotch."
+  },
+  {
+    "id": "spirit-easy-44",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "How is classic Japanese whisky style most often described to a curious guest?",
+    "options": [
+      "Heavily peated, tarry, and medicinal like Islay malt",
+      "Refined, balanced, and harmonious, blending Scotch-inspired craft with delicate precision",
+      "Sweet, corn-rich, and aged exclusively in charred new oak",
+      "Fiery, peppery, and distilled from 100% unmalted rye"
+    ],
+    "correctIndex": 1,
+    "tip": "Japanese blenders focus on harmony and elegance, crafting layered whiskies that shine neat or with a small splash of chilled water."
+  },
+  {
+    "id": "spirit-easy-45",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What raw agricultural crop is used to make all styles of rum?",
+    "options": [
+      "Sugarcane",
+      "Blue agave",
+      "Malted rye",
+      "White wine grapes"
+    ],
+    "correctIndex": 0,
+    "tip": "Every rum begins with sugarcane—most often as dark molasses, or as fresh-pressed sugarcane juice."
+  },
+  {
+    "id": "spirit-easy-46",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which syrupy by-product of sugar refining is used to make the vast majority of the world’s rum?",
+    "options": [
+      "Apple pomace",
+      "Corn mash",
+      "Barley malt",
+      "Molasses"
+    ],
+    "correctIndex": 3,
+    "tip": "After sugar crystals are extracted from cane juice, the rich dark molasses left behind is fermented and distilled into rum."
+  },
+  {
+    "id": "spirit-easy-47",
+    "category": "spirits",
+    "level": "easy",
+    "type": "match-pairs",
+    "prompt": "Match each rum style to its typical look and flavour profile.",
+    "pairs": [
+      {
+        "left": "White (Silver) Rum",
+        "right": "Crisp, clear, and light-bodied"
+      },
+      {
+        "left": "Gold (Amber) Rum",
+        "right": "Oak-aged warmth with smooth vanilla and honey notes"
+      },
+      {
+        "left": "Dark Rum",
+        "right": "Deep-coloured with rich molasses, toffee, and oak depth"
+      }
+    ],
+    "tip": "White rums are filtered for clean lightness, gold rums gain rounded warmth from oak barrels, and dark rums bring full-bodied treacle and toasted richness."
+  },
+  {
+    "id": "spirit-easy-48",
+    "category": "spirits",
+    "level": "easy",
+    "type": "odd-one-out",
+    "prompt": "Which of these four is NOT a style of sugarcane rum?",
+    "options": [
+      "Spiced Rum",
+      "Armagnac",
+      "Navy Rum",
+      "Rhum Agricole"
+    ],
+    "correctIndex": 1,
+    "tip": "Spiced Rum, Navy Rum, and Rhum Agricole are all rum styles made from sugarcane, whereas Armagnac is a historic French grape brandy from Gascony."
+  },
+  {
+    "id": "spirit-easy-49",
+    "category": "spirits",
+    "level": "easy",
+    "type": "multi-select",
+    "prompt": "Select ALL warming spices and flavourings commonly infused into Spiced Rum (such as Captain Morgan Original Spiced or Sailor Jerry).",
+    "options": [
+      "Vanilla",
+      "Cinnamon",
+      "Nutmeg",
+      "Peat moss"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Spiced rums pair rum with warming baking spices (like cinnamon, nutmeg, and clove) plus vanilla, making them sweeter and more aromatic than plain aged rums."
+  },
+  {
+    "id": "spirit-easy-50",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What does \"Overproof\" mean on a bottle of rum (such as Wray & Nephew White Overproof)?",
+    "options": [
+      "It has been aged for over 15 years in charred oak casks",
+      "It was distilled more than five times in a column still",
+      "It is blended with dark cane syrup after distillation",
+      "It is bottled at a significantly higher strength than standard ~40% ABV rum (commonly 57%–63%+ ABV)"
+    ],
+    "correctIndex": 3,
+    "tip": "Overproof rums pack intense aroma and high alcohol strength—always respect their ABV when pouring standard pub measures."
+  },
+  {
+    "id": "spirit-easy-51",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What style is traditional \"Navy Rum\" (such as Pusser’s or Lamb’s Navy)?",
+    "options": [
+      "A crisp, light white rum from Cuba",
+      "A rich, full-bodied dark rum blend inspired by the historic Royal Navy sailor’s daily tot",
+      "A grassy cane-juice rhum agricole from Martinique",
+      "A sweet vanilla-and-cinnamon spiced rum"
+    ],
+    "correctIndex": 1,
+    "tip": "Traditional British Navy rum blends rich pot- and column-still rums for deep treacle, dried fruit, and warming spice notes."
+  },
+  {
+    "id": "spirit-easy-52",
+    "category": "spirits",
+    "level": "easy",
+    "type": "true-false",
+    "prompt": "Rhum Agricole from French Caribbean islands such as Martinique is distilled directly from fresh-pressed sugarcane juice rather than molasses.",
+    "correctAnswer": true,
+    "tip": "Because it uses fresh sugarcane juice instead of molasses, Rhum Agricole has a lively, grassy, herbal, and earthy aroma."
+  },
+  {
+    "id": "spirit-easy-53",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which Caribbean island is home to Mount Gay (1703) and is widely celebrated as the birthplace of rum?",
+    "options": [
+      "Barbados",
+      "Jamaica",
+      "Cuba",
+      "Martinique"
+    ],
+    "correctIndex": 0,
+    "tip": "Barbados boasts the oldest surviving rum distillery deed (Mount Gay, 1703) and is known for balanced, elegant rums."
+  },
+  {
+    "id": "spirit-easy-54",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which Caribbean island is famous for bold, aromatic, fruit-rich pot-still rums (such as Appleton Estate and Wray & Nephew)?",
+    "options": [
+      "Cuba",
+      "Jamaica",
+      "Barbados",
+      "Puerto Rico"
+    ],
+    "correctIndex": 1,
+    "tip": "Jamaican rum is prized for its expressive pot-still character—bursting with ripe tropical fruit, banana, and savoury funk."
+  },
+  {
+    "id": "spirit-easy-55",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which specific plant variety must be used to produce Tequila?",
+    "options": [
+      "Red winter wheat",
+      "Sugarcane molasses",
+      "Espadín agave",
+      "Blue Weber agave"
+    ],
+    "correctIndex": 3,
+    "tip": "Only Blue Weber agave (Agave tequilana Weber Azul) is permitted for Tequila production."
+  },
+  {
+    "id": "spirit-easy-56",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which country and primary state is the authentic legal home of Tequila?",
+    "options": [
+      "Mexico — Jalisco",
+      "Mexico — Oaxaca",
+      "Peru — Ica",
+      "Brazil — Minas Gerais"
+    ],
+    "correctIndex": 0,
+    "tip": "Tequila is named after the town of Tequila in Jalisco, Mexico (whereas Oaxaca is the historic heartland of Mezcal)."
+  },
+  {
+    "id": "spirit-easy-57",
+    "category": "spirits",
+    "level": "easy",
+    "type": "match-pairs",
+    "prompt": "Match each Tequila style to its oak ageing requirement.",
+    "pairs": [
+      {
+        "left": "Blanco (Silver)",
+        "right": "Unaged (or rested under 2 months in neutral vessels)"
+      },
+      {
+        "left": "Reposado",
+        "right": "Rested in oak barrels for 2 months to 1 year"
+      },
+      {
+        "left": "Añejo",
+        "right": "Aged in oak barrels for at least 1 year (1–3 years)"
+      }
+    ],
+    "tip": "Blanco shows crisp, pure agave; Reposado (\"rested\") adds pale gold oak softness; Añejo (\"aged\") develops deep amber caramel, oak, and spice warmth."
+  },
+  {
+    "id": "spirit-easy-58",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which part of the Blue Weber agave plant is harvested, cooked, and crushed to make Tequila?",
+    "options": [
+      "The spiky green outer leaves",
+      "The heavy pineapple-shaped core (piña)",
+      "The thin underground roots",
+      "The tall yellow flowers"
+    ],
+    "correctIndex": 1,
+    "tip": "Skilled jimadores trim away the spiky leaves to harvest the dense, sugar-rich heart of the agave—called the piña—before steaming and pressing it."
+  },
+  {
+    "id": "spirit-easy-59",
+    "category": "spirits",
+    "level": "easy",
+    "type": "multi-select",
+    "prompt": "Select ALL statements that accurately describe traditional Mezcal compared with Tequila.",
+    "options": [
+      "It can be made from many varieties of agave, not only Blue Weber",
+      "It must legally be distilled in southern Spain",
+      "Its agave hearts are traditionally roasted in underground earth pits, often giving a smoky taste",
+      "It is distilled from fermented sugarcane molasses"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "tip": "Tequila uses only Blue Weber agave (typically steamed in ovens), whereas Mezcal embraces dozens of agave species and earth-pit roasting for its signature campfire smoke."
+  },
+  {
+    "id": "spirit-easy-60",
+    "category": "spirits",
+    "level": "easy",
+    "type": "true-false",
+    "prompt": "Just like Tequila, Mezcal can legally only be made from the Blue Weber agave plant.",
+    "correctAnswer": false,
+    "tip": "While Tequila is restricted strictly to Blue Weber agave, Mezcal can be crafted from many different wild and cultivated agave varieties (most commonly Espadín)."
+  },
+  {
+    "id": "spirit-easy-61",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What is \"brandy\" in its broadest definition?",
+    "options": [
+      "A spirit distilled from wine or fermented fruit juice",
+      "A bitter herbal liqueur served before dinner",
+      "A grain spirit flavoured with juniper berries",
+      "A dark rum aged in Spanish sherry casks"
+    ],
+    "correctIndex": 0,
+    "tip": "The word brandy comes from the Dutch brandewijn (\"burnt wine\")—referring to wine distilled over heat."
+  },
+  {
+    "id": "spirit-easy-62",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What base ingredient is Cognac distilled from, and in which country is it legally made?",
+    "options": [
+      "Apples and pears — France",
+      "White wine grapes — France",
+      "Grape skins (pomace) — Italy",
+      "Red wine grapes — Spain"
+    ],
+    "correctIndex": 1,
+    "tip": "All Cognac is brandy, made under strict rules in southwest France north of Bordeaux using white grapes (principally Ugni Blanc) and aged in French oak."
+  },
+  {
+    "id": "spirit-easy-63",
+    "category": "spirits",
+    "level": "easy",
+    "type": "match-pairs",
+    "prompt": "Match each Cognac age classification to the minimum oak ageing required for its youngest brandy.",
+    "pairs": [
+      {
+        "left": "VS (Very Special)",
+        "right": "Minimum 2 years in oak"
+      },
+      {
+        "left": "VSOP (Very Superior Old Pale)",
+        "right": "Minimum 4 years in oak"
+      },
+      {
+        "left": "XO (Extra Old)",
+        "right": "Minimum 10 years in oak"
+      }
+    ],
+    "tip": "Cognac age labels guarantee the minimum oak maturation of the youngest eau-de-vie in the blend: 2 years for VS, 4 years for VSOP, and 10 years for XO."
+  },
+  {
+    "id": "spirit-easy-64",
+    "category": "spirits",
+    "level": "easy",
+    "type": "multi-select",
+    "prompt": "Select ALL French grape brandies from this list.",
+    "options": [
+      "Grappa",
+      "Cognac",
+      "Pisco",
+      "Armagnac"
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "tip": "Cognac and Armagnac are France’s two famous grape brandies, whereas Grappa comes from Italy and Pisco comes from Peru and Chile."
+  },
+  {
+    "id": "spirit-easy-65",
+    "category": "spirits",
+    "level": "easy",
+    "type": "odd-one-out",
+    "prompt": "Which of these four brandies is NOT distilled from grapes?",
+    "options": [
+      "Cognac",
+      "Armagnac",
+      "Calvados",
+      "Pisco"
+    ],
+    "correctIndex": 2,
+    "tip": "Cognac, Armagnac, and Pisco are all grape brandies, whereas Calvados from Normandy is distilled from fermented apple (and sometimes pear) cider."
+  },
+  {
+    "id": "spirit-easy-66",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which other historic French grape brandy comes from Gascony in southwest France and is generally fuller, earthier, and more rustic than Cognac?",
+    "options": [
+      "Calvados",
+      "Armagnac",
+      "Grappa",
+      "Pisco"
+    ],
+    "correctIndex": 1,
+    "tip": "Armagnac is France’s oldest grape brandy, traditionally distilled once in a continuous column still for rich, robust dried-fruit and earthy depth."
+  },
+  {
+    "id": "spirit-easy-67",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What fruit is Calvados—the classic brandy from Normandy in northern France—distilled from?",
+    "options": [
+      "Blackcurrants and cherries",
+      "White Cognac grapes",
+      "Apples (and sometimes a proportion of pears)",
+      "Bitter Seville oranges"
+    ],
+    "correctIndex": 2,
+    "tip": "Calvados is distilled from fermented cider made with Normandy apples (and often perry pears), then aged in oak casks."
+  },
+  {
+    "id": "spirit-easy-68",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What is traditional Italian Grappa distilled from?",
+    "options": [
+      "Freshly pressed sugarcane juice",
+      "Malted barley and rye",
+      "Whole sweet lemons from Amalfi",
+      "Grape pomace (the leftover skins, seeds, and stems from winemaking)"
+    ],
+    "correctIndex": 3,
+    "tip": "Grappa turns winemaking leftovers—pressed grape skins, pips, and stems—into a fragrant, dry Italian digestif."
+  },
+  {
+    "id": "spirit-easy-69",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which clear, aromatic South American grape brandy comes from Peru and Chile?",
+    "options": [
+      "Pisco",
+      "Sambuca",
+      "Calvados",
+      "Armagnac"
+    ],
+    "correctIndex": 0,
+    "tip": "Pisco is distilled from fermented grape juice and rested in neutral vessels rather than oak, preserving bright floral and Muscat-like grape aromas."
+  },
+  {
+    "id": "spirit-easy-70",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What fundamentally separates a liqueur from a dry base spirit like vodka or Scotch whisky?",
+    "options": [
+      "Liqueurs must always be aged in charred oak barrels",
+      "Liqueurs are sweetened with sugar and flavoured with ingredients like fruit, herbs, spices, nuts, coffee, or cream",
+      "Liqueurs are always bottled above 50% ABV",
+      "Liqueurs are fortified wines rather than distilled spirits"
+    ],
+    "correctIndex": 1,
+    "tip": "Every liqueur starts with a spirit base infused or compounded with flavourings plus added sweetness—generally making them richer and lower in ABV than straight spirits."
+  },
+  {
+    "id": "spirit-easy-71",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "A guest spots The King’s Ginger on the shelf and asks what it is. How should you describe it?",
+    "options": [
+      "A dry, ginger-infused London Dry gin",
+      "A non-alcoholic ginger beer cordial",
+      "A warming golden ginger liqueur created in 1903 by Berry Bros. & Rudd for King Edward VII",
+      "A spiced Caribbean rum infused with fiery root ginger"
+    ],
+    "correctIndex": 2,
+    "tip": "Berry Bros. & Rudd created The King’s Ginger in 1903 to warm King Edward VII during winter drives in his open-top car."
+  },
+  {
+    "id": "spirit-easy-72",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "What is the signature flavour and country of origin of Sambuca?",
+    "options": [
+      "Sweet lemon zest from southern Italy",
+      "Bitter orange peel from France",
+      "Cream and Irish whiskey from Dublin",
+      "Sweet anise (star anise) liqueur from Italy"
+    ],
+    "correctIndex": 3,
+    "tip": "Sambuca is a sweet Italian liqueur led by star anise essential oils and is available in both classic clear (white) and dark (black) styles."
+  },
+  {
+    "id": "spirit-easy-73",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which bright yellow, zesty southern Italian liqueur is traditionally made by macerating lemon zest in neutral spirit?",
+    "options": [
+      "Limoncello",
+      "Campari",
+      "Sambuca",
+      "Disaronno Amaretto"
+    ],
+    "correctIndex": 0,
+    "tip": "Limoncello captures aromatic essential oils from yellow lemon peel (avoiding the bitter white pith) and is best served chilled as a refreshing digestif."
+  },
+  {
+    "id": "spirit-easy-74",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "How do the classic Italian bitter aperitifs Campari and Aperol compare at a glance?",
+    "options": [
+      "Both are bright orange and identical in bitterness and ABV",
+      "Campari is deep ruby-red and markedly more bitter, while Aperol is bright orange, sweeter, and lower in alcohol",
+      "Aperol is deep ruby-red and more bitter, while Campari is bright orange and sweeter",
+      "Campari is a fortified red wine, while Aperol is an orange triple sec"
+    ],
+    "correctIndex": 1,
+    "tip": "Aperitifs are designed to whet the appetite before a meal; Aperol (11% ABV in the UK) is softer and sweeter, while Campari packs a bolder bitter herbal punch."
+  },
+  {
+    "id": "spirit-easy-75",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "A guest asks for a Martini (such as Martini Rosso, Bianco, or Extra Dry) over ice. What kind of drink is Martini & Rossi?",
+    "options": [
+      "A dry Italian gin infused with Mediterranean botanicals",
+      "A bitter herbal digestif liqueur like Campari",
+      "A fortified, aromatised wine (vermouth) infused with herbs and botanicals—not a distilled spirit",
+      "An aged Italian grape brandy served chilled"
+    ],
+    "correctIndex": 2,
+    "tip": "Martini & Rossi produces Italian vermouths—fortified wine flavoured with wormwood and botanicals—typically served in larger measures (such as 50 ml) than straight spirits."
+  },
+  {
+    "id": "spirit-easy-76",
+    "category": "spirits",
+    "level": "easy",
+    "type": "match-pairs",
+    "prompt": "Match each Martini & Rossi vermouth to its colour and flavour profile.",
+    "pairs": [
+      {
+        "left": "Martini Rosso",
+        "right": "Dark amber-red, sweet and richly herbal"
+      },
+      {
+        "left": "Martini Bianco",
+        "right": "Pale golden, sweet with vanilla and floral notes"
+      },
+      {
+        "left": "Martini Extra Dry",
+        "right": "Pale, crisp, tart and dry"
+      }
+    ],
+    "tip": "Always check the label and colour before pouring Martini vermouths: Rosso is dark and richly herbal-sweet, Bianco is pale and vanilla-sweet, and Extra Dry is pale and crisp."
+  },
+  {
+    "id": "spirit-easy-77",
+    "category": "spirits",
+    "level": "easy",
+    "type": "true-false",
+    "prompt": "Once a bottle of Martini vermouth is opened behind the bar, it should be sealed tightly and kept chilled in the fridge.",
+    "correctAnswer": true,
+    "tip": "Because vermouth is fortified wine rather than a 40% ABV distilled spirit, leaving opened bottles warm on the shelf makes them oxidise and turn stale within weeks."
+  },
+  {
+    "id": "spirit-easy-78",
+    "category": "spirits",
+    "level": "easy",
+    "prompt": "Which regulated UK allergen must bar staff immediately flag before serving Baileys Original?",
+    "options": [
+      "Tree nuts",
+      "Dairy (milk and cream)",
+      "Gluten (barley)",
+      "Eggs"
+    ],
+    "correctIndex": 1,
+    "tip": "Baileys blends Irish whiskey with fresh dairy cream, so it always carries a milk/dairy allergen warning and should never be served to dairy-allergic or vegan guests."
+  },
+  {
+    "id": "spirit-easy-79",
+    "category": "spirits",
+    "level": "easy",
+    "type": "match-pairs",
+    "prompt": "Match each staple back-bar liqueur to its signature flavour.",
+    "pairs": [
+      {
+        "left": "Cointreau",
+        "right": "Clear orange (triple sec)"
+      },
+      {
+        "left": "Kahlúa",
+        "right": "Mexican coffee"
+      },
+      {
+        "left": "Malibu",
+        "right": "Rum-based sweet coconut"
+      }
+    ],
+    "tip": "Knowing these three staple liqueurs by sight—clear orange Cointreau, dark coffee Kahlúa, and white-bottle coconut Malibu—speeds up everyday bar service."
+  },
+  {
+    "id": "spirit-easy-80",
+    "category": "spirits",
+    "level": "easy",
+    "type": "multi-select",
+    "prompt": "Select ALL liqueurs from this list that originate in Italy.",
+    "options": [
+      "Jägermeister",
+      "Disaronno Amaretto",
+      "Limoncello",
+      "The King’s Ginger"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "tip": "Disaronno Amaretto (sweet almond-flavoured) and Limoncello (lemon zest) are Italian icons, while Jägermeister is a 56-botanical German herbal liqueur and The King’s Ginger is British."
+  },
+  {
+    "id": "spirit-medium-01",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Comparing Chopin Potato Vodka with wheat-based Grey Goose, what palate difference should you describe to a guest?",
+    "options": [
+      "Wheat feels heavier and earthy; potato feels thin and crisp",
+      "Both share identical texture because starch never shapes spirit",
+      "Potato feels creamier; wheat feels lighter and softer",
+      "Potato is sharp and peppery; wheat is thick and syrupy"
+    ],
+    "correctIndex": 2,
+    "tip": "Base ingredients subtly shape mouthfeel: potato lends creamy weight and gentle earthiness, while French winter wheat gives a lighter, softer, crisper feel."
+  },
+  {
+    "id": "spirit-medium-02",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does a rye-based vodka such as Belvedere typically differ on the palate from a wheat-based vodka?",
+    "options": [
+      "Subtle black-pepper spice with a brisk, dry finish",
+      "Sweeter creamy weight with soft honey and vanilla notes",
+      "Bright orchard-pear fruitiness and delicate floral lift",
+      "Heavy charred-oak smoke and rich dark caramel depth"
+    ],
+    "correctIndex": 0,
+    "tip": "Polish Dankowskie rye imparts gentle savoury spice and a crisp peppery edge; recommend wheat vodkas to guests who prefer a rounder, softer sip."
+  },
+  {
+    "id": "spirit-medium-03",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "What flavour and mouthfeel characterise a grape-based vodka such as Cîroc compared with classic grain vodkas?",
+    "options": [
+      "Earthy potato starch with crisp cracked black pepper",
+      "Dry herbal bitterness with sharp piney juniper notes",
+      "Heavy dark toffee, roasted coffee, and charred oak",
+      "Silky texture with crisp citrus and orchard fruit"
+    ],
+    "correctIndex": 3,
+    "tip": "Distilled from cold-fermented French grapes, Cîroc retains delicate citrus and orchard-fruit sweetness alongside a smooth, silky texture."
+  },
+  {
+    "id": "spirit-medium-04",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Ketel One blends column-distilled wheat spirit with spirit re-distilled in copper pot stills. Why does that matter?",
+    "options": [
+      "Copper pot stills push the spirit above 99% ABV purity",
+      "Pot-still spirit preserves gentle grain character and body",
+      "Copper stills strip all aroma for completely tasteless spirit",
+      "Pot-still distillation turns the vodka pale amber with sherry"
+    ],
+    "correctIndex": 1,
+    "tip": "Multi-plate column stills deliver crisp purity, while blending in copper pot-still spirit preserves gentle grain aromatics and rounded mouthfeel."
+  },
+  {
+    "id": "spirit-medium-05",
+    "type": "true-false",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "True or False: Passing finished vodka through activated charcoal or quartz filtration adds smoky flavour and pale golden colour.",
+    "correctAnswer": false,
+    "tip": "False! Charcoal and quartz filtration polishes out trace harsh congeners to soften alcohol edges while keeping vodka crystal clear and clean."
+  },
+  {
+    "id": "spirit-medium-06",
+    "type": "match-pairs",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Match each premium vodka to its country of production and primary base ingredient:",
+    "pairs": [
+      {
+        "left": "Belvedere",
+        "right": "Poland — Dankowskie rye"
+      },
+      {
+        "left": "Grey Goose",
+        "right": "France — winter wheat"
+      },
+      {
+        "left": "Ketel One",
+        "right": "Netherlands — wheat"
+      }
+    ],
+    "tip": "Belvedere (Poland, rye), Grey Goose (France, Picardy wheat), and Ketel One (Netherlands, wheat) sit alongside Latvia’s Stolichnaya (wheat and rye) and Poland’s Chopin."
+  },
+  {
+    "id": "spirit-medium-07",
+    "type": "true-false",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "True or False: Unlike \"Distilled Gin\", a \"London Dry Gin\" cannot have artificial flavourings or colour added after re-distillation.",
+    "correctAnswer": true,
+    "tip": "True! London Dry is a strict production method—all natural botanical flavours must come through re-distillation, with no post-distillation flavouring or colour allowed."
+  },
+  {
+    "id": "spirit-medium-08",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does a \"Compound Gin\" (cold-compounded gin) differ in method from a London Dry or Distilled Gin?",
+    "options": [
+      "Botanicals or essences steep in neutral spirit without re-distilling",
+      "Botanicals sit in a vapour basket high above boiling neutral spirit",
+      "Juniper berries are fermented directly into mash without grain spirit",
+      "The finished gin ages for five years in charred Cognac oak barrels"
+    ],
+    "correctIndex": 0,
+    "tip": "Cold-compounding steeps botanicals or extracts directly into neutral spirit without a second distillation, often leaving subtle tint and richer oiliness."
+  },
+  {
+    "id": "spirit-medium-09",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "A guest finds standard London Dry gin too sharp and piney. How does Plymouth Gin differ in style?",
+    "options": [
+      "Triple-distilled in Amsterdam and aged in dry sherry casks",
+      "Bottled at 57% ABV for heightened pine oil and citrus bite",
+      "Sweetened with wild blackthorn berries at around 26% ABV",
+      "Softer, earthier citrus balance with gentler juniper"
+    ],
+    "correctIndex": 3,
+    "tip": "Made at a single historic distillery in Devon, Plymouth Gin sits between crisp London Dry and richer Old Tom—smooth, earthy, and citrus-rounded."
+  },
+  {
+    "id": "spirit-medium-10",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "When would you recommend an \"Old Tom Gin\" over a classic London Dry Gin to a guest?",
+    "options": [
+      "When they want a bone-dry, bracing 57% ABV spirit",
+      "When they want a heavy malt-wine Dutch grain spirit",
+      "When they want a slightly sweeter, fuller-bodied gin",
+      "When they want an unflavoured grain vodka with zero herbs"
+    ],
+    "correctIndex": 2,
+    "tip": "Old Tom bridges malty Genever and crisp London Dry; its gentle sweetness and rounder palate appeal to guests who find London Dry austere."
+  },
+  {
+    "id": "spirit-medium-11",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does \"Navy Strength\" gin (around 57% ABV) taste compared with standard 40% ABV gin?",
+    "options": [
+      "Noticeably sweeter and rounder with softer juniper oil",
+      "More intense and oil-rich, carrying extra botanical aroma",
+      "Lighter and cleaner because higher proof strips citrus oils",
+      "Identical in flavour, differing solely by dark oak colour"
+    ],
+    "correctIndex": 1,
+    "tip": "Higher alcohol holds far more volatile citrus and pine oils; politely remind guests that Navy Strength packs ~57% ABV versus standard ~40%."
+  },
+  {
+    "id": "spirit-medium-12",
+    "type": "odd-one-out",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Which of these four European botanical spirits is NOT a juniper-led gin?",
+    "options": [
+      "Beefeater London Dry",
+      "Plymouth Original",
+      "Scandinavian Aquavit",
+      "Monkey 47"
+    ],
+    "correctIndex": 2,
+    "tip": "Aquavit is a classic Nordic botanical spirit led by caraway or dill rather than juniper—whereas Beefeater, Plymouth, and Monkey 47 are true gins."
+  },
+  {
+    "id": "spirit-medium-13",
+    "type": "multi-select",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Select ALL botanicals below that form the traditional backbone of classic dry gin:",
+    "options": [
+      "Juniper berries",
+      "Roasted coffee beans",
+      "Coriander seed",
+      "Angelica root"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "tip": "Juniper leads, coriander seed adds warm citrus-pepper spice, and earthy angelica root acts as a dry fixative binding volatile aromas together."
+  },
+  {
+    "id": "spirit-medium-14",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does vapour infusion (such as in a Carterhead still) change a gin’s flavour compared with pot-steeping botanicals?",
+    "options": [
+      "It extracts heavier, oilier root spice and deep earthy weight",
+      "It chars the citrus peel for a toasted, smoky aroma profile",
+      "It lowers the legal minimum bottling strength down to 20% ABV",
+      "It extracts lighter floral and bright fresh-citrus notes"
+    ],
+    "correctIndex": 3,
+    "tip": "Passing gentle alcohol vapour through a suspended botanical basket yields airy, bright aromatics—ideal for delicate florals and fresh citrus zest."
+  },
+  {
+    "id": "spirit-medium-15",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does traditional Dutch Genever taste different from modern English London Dry Gin?",
+    "options": [
+      "Bready, malty grain depth alongside gentle juniper",
+      "Crisper and cleaner with sharper lemon zest and pine needles",
+      "Delicately floral with fresh cucumber and rose-petal aroma",
+      "Intensely sweet with dark molasses and spiced vanilla warmth"
+    ],
+    "correctIndex": 0,
+    "tip": "Genever is the Dutch ancestor of gin: its malted grain base (\"malt wine\") gives biscuity, grainy depth—especially in rich Oude Genever."
+  },
+  {
+    "id": "spirit-medium-16",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "A guest prefers fresh floral and cucumber flavours over sharp piney juniper. Which gin suits them best?",
+    "options": [
+      "Tanqueray Export Strength",
+      "Beefeater London Dry",
+      "Hendrick’s Gin",
+      "Plymouth Navy Strength"
+    ],
+    "correctIndex": 2,
+    "tip": "Every true gin features juniper, yet Hendrick’s infuses rose petal and cucumber essences to soften pine sharpness for a lighter, floral serve."
+  },
+  {
+    "id": "spirit-medium-17",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Which 19th-century innovation enabled gin to evolve from coarse, sweetened styles into crisp London Dry?",
+    "options": [
+      "Switching juniper berries out for bitter Seville orange peel",
+      "The continuous column still making clean neutral spirit",
+      "Maturing raw grain spirit in toasted American oak casks",
+      "A French law requiring all dry gin to use grape wine base"
+    ],
+    "correctIndex": 1,
+    "tip": "Before column stills, heavy sugar and aromatics (as in Old Tom) masked rough pot-still spirit; pure neutral spirit made crisp London Dry possible."
+  },
+  {
+    "id": "spirit-medium-18",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "A guest wants a smooth Scotch with honey, orchard pear, vanilla, and little or no smoke. Which region fits best?",
+    "options": [
+      "Islay",
+      "Speyside",
+      "Campbeltown",
+      "Lowlands"
+    ],
+    "correctIndex": 1,
+    "tip": "Speyside malts (such as Glenfiddich, The Glenlivet, and The Macallan) are famed for sweet orchard fruit, honey, and elegant bourbon or sherry oak."
+  },
+  {
+    "id": "spirit-medium-19",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How should you describe the Highland Scotch whisky region’s flavour character to a curious guest?",
+    "options": [
+      "Uniformly light, grassy, and triple-distilled with zero oak",
+      "Exclusively heavy medicinal iodine, tar, and thick bonfire smoke",
+      "Always sweet corn-led caramel matching Kentucky straight bourbon",
+      "Broad in style, spanning heather honey to coastal smoke"
+    ],
+    "correctIndex": 3,
+    "tip": "Covering a vast area (including islands outside Islay), Highland malts range from lush fruitcake (Dalmore, Glenmorangie) to coastal smoke (Oban, Talisker)."
+  },
+  {
+    "id": "spirit-medium-20",
+    "type": "multi-select",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Select ALL single malts below from southern Islay famed for intense medicinal peat smoke, seaweed, and coastal brine:",
+    "options": [
+      "Laphroaig",
+      "Lagavulin",
+      "Glenkinchie",
+      "Ardbeg"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "Laphroaig, Lagavulin, and Ardbeg are southern Islay’s smoky powerhouses—always check if a guest likes peat before pouring. Glenkinchie is a light, unpeated Lowland malt."
+  },
+  {
+    "id": "spirit-medium-21",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does triple-distilled Lowland malt Auchentoshan contrast with double-distilled Glenkinchie or richer Speysides?",
+    "options": [
+      "Extra-light, floral, and lemon-citrus with silky body",
+      "Heavier oily body with rich dried-fig sherry and dark spice",
+      "Concentrated phenolic peat smoke with maritime seaweed and ash",
+      "Bold sweet corn caramel matured strictly in new charred barrels"
+    ],
+    "correctIndex": 0,
+    "tip": "Lowland malts sit at the gentle, unpeated end of Scotch—Auchentoshan’s triple distillation makes it especially crisp and airy, while Glenkinchie shows fuller honeyed orchard fruit."
+  },
+  {
+    "id": "spirit-medium-22",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "What signature style do Campbeltown single malts (such as Springbank and Glen Scotia) bring to the Scotch map?",
+    "options": [
+      "Delicate triple-distilled blossom with minimal body or oil",
+      "Intense medicinal iodine with zero fruit or sweet toffee",
+      "Oily, salty coastal body with toffee and light smoke",
+      "Sweet vanilla-corn richness aged solely in brand-new charred oak"
+    ],
+    "correctIndex": 2,
+    "tip": "Once home to dozens of distilleries, Campbeltown’s surviving malts are prized for balanced maritime oiliness, orchard fruit, toffee, and gentle earthy peat."
+  },
+  {
+    "id": "spirit-medium-23",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How do ex-Bourbon casks and ex-Oloroso Sherry casks shape a Scotch whisky’s flavour differently?",
+    "options": [
+      "Bourbon adds dried figs and spice; Sherry adds light vanilla",
+      "Bourbon adds vanilla and honey; Sherry adds raisins and spice",
+      "Bourbon adds heavy peat smoke; Sherry removes all oak notes",
+      "Both impart identical flavour since all oak casks toast alike"
+    ],
+    "correctIndex": 1,
+    "tip": "Cask type is the fastest cue to Scotch flavour: ex-Bourbon American oak brings bright vanilla, coconut, and golden honey; ex-Oloroso Sherry brings dried fruit, dark chocolate, and warm spice."
+  },
+  {
+    "id": "spirit-medium-24",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "What flavour twist does a Port cask finish typically give Scotch compared with a Caribbean Rum cask finish?",
+    "options": [
+      "Port adds smoky sea salt; Rum adds medicinal coastal iodine",
+      "Port adds crisp grassy herbs; Rum adds dry cracked black pepper",
+      "Port strips away sweetness; Rum turns the spirit colourless",
+      "Port adds red berries and plum; Rum adds tropical fruit"
+    ],
+    "correctIndex": 3,
+    "tip": "Secondary cask finishing layers extra personality onto whisky: Port pipes bring jammy red berry and plum depth, whereas Caribbean rum casks bring banana, pineapple, and brown sugar."
+  },
+  {
+    "id": "spirit-medium-25",
+    "type": "match-pairs",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Match each Scotch whisky category on the label to its exact composition:",
+    "pairs": [
+      {
+        "left": "Single Malt",
+        "right": "100% malted barley, one distillery"
+      },
+      {
+        "left": "Blended Malt",
+        "right": "100% malted barley, multiple distilleries"
+      },
+      {
+        "left": "Single Grain",
+        "right": "Column-distilled wheat or corn, one distillery"
+      }
+    ],
+    "tip": "Bottles like Monkey Shoulder are Blended Malts (formerly Vatted Malts) with no grain whisky, whereas Single Grain Scotch uses column stills for a lighter, vanilla-sweet style."
+  },
+  {
+    "id": "spirit-medium-26",
+    "type": "odd-one-out",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Which of these four Scotch whisky styles does NOT consist of 100% malted barley?",
+    "options": [
+      "Single Malt Scotch",
+      "Blended Malt Scotch",
+      "Cask Strength Malt",
+      "Single Grain Scotch"
+    ],
+    "correctIndex": 3,
+    "tip": "Single Grain Scotch is column-distilled at one distillery using mostly wheat or corn (plus a small portion of malted barley), yielding a softer, gently sweet vanilla-toffee dram."
+  },
+  {
+    "id": "spirit-medium-27",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "A Scotch is labelled \"Cask Strength\". What does that tell you about its strength and how to serve it?",
+    "options": [
+      "Bottled undiluted at ~55–62% ABV; offer still water on the side",
+      "Diluted carefully to 40% ABV after ageing in extra-thick oak",
+      "Guaranteed heavily peated so it must always be served over ice",
+      "Matured in stainless-steel tanks to preserve raw 65% ABV heat"
+    ],
+    "correctIndex": 0,
+    "tip": "Cask Strength whiskies are bottled straight from the cask without water reduction, packing concentrated aromas and alcohol heat that open beautifully with a few drops of still water."
+  },
+  {
+    "id": "spirit-medium-28",
+    "type": "true-false",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "True or False: A light misty haze in a Non-Chill Filtered Scotch when chilled with ice or cold water is natural and shows retained flavour oils, not spoilage.",
+    "correctAnswer": true,
+    "tip": "True! Skipping chill filtration preserves fatty esters that boost mouthfeel and aroma; reassure guests that gentle \"Scotch mist\" when chilled is a mark of craft."
+  },
+  {
+    "id": "spirit-medium-29",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How do classic American Bourbon and American Rye Whiskey contrast when a guest is choosing between them?",
+    "options": [
+      "Bourbon is drier and peppery; Rye is softer with vanilla and honey",
+      "Both taste nearly identical since both use at least 51% malted corn",
+      "Bourbon is rounder and caramel-sweet; Rye is drier and pepper-spicy",
+      "Bourbon is always peat-smoked; Rye is unaged and crystal clear"
+    ],
+    "correctIndex": 2,
+    "tip": "Corn-led Bourbon brings round vanilla, caramel, and oak sweetness, whereas rye-led Rye Whiskey delivers a drier, zestier palate with cracked black pepper and baking spice."
+  },
+  {
+    "id": "spirit-medium-30",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does Maker’s Mark achieve a noticeably softer, rounder palate than traditional rye-recipe Bourbons?",
+    "options": [
+      "Double filtration through sugar maple charcoal before barrelling",
+      "Using soft winter wheat instead of rye as the secondary grain",
+      "Ageing the finished whiskey exclusively in used ex-Sherry casks",
+      "Distilling three times in copper pot stills like Irish whiskey"
+    ],
+    "correctIndex": 1,
+    "tip": "Swapping peppery rye for gentle winter wheat removes sharp spice, leaving warm honey, caramel, and biscuity smoothness—great for guests wanting easy-drinking oak."
+  },
+  {
+    "id": "spirit-medium-31",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "If a Bourbon highlights a \"High-Rye Mashbill\", what flavour shift should the guest expect in the glass?",
+    "options": [
+      "Softer butterscotch sweetness with almost zero spicy grip",
+      "Delicate floral apple notes with light coastal peat smoke",
+      "Syrupy dark maple sweetness and bright candied banana",
+      "Cracked pepper and dry spice balancing corn sweetness"
+    ],
+    "correctIndex": 3,
+    "tip": "High-Rye Bourbons remain at least 51% corn, yet raise rye to ~20–35% for lively pepper, cinnamon, and herbal grip balancing rich caramel."
+  },
+  {
+    "id": "spirit-medium-32",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Why do Bourbons develop rich vanilla, toffee, and toasted coconut flavours so reliably compared with many Scotches?",
+    "options": [
+      "Maturation in brand-new charred American oak barrels",
+      "Mandatory ageing for at least twelve years in ex-Port casks",
+      "Adding natural vanilla pods directly into each maturing barrel",
+      "Roasting raw corn kernels over smoky peat fires before mashing"
+    ],
+    "correctIndex": 0,
+    "tip": "Freshly charred virgin American oak releases abundant vanillin and caramelised wood sugars quickly, whereas Scotch predominantly uses refill/used casks."
+  },
+  {
+    "id": "spirit-medium-33",
+    "type": "multi-select",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Select ALL legal requirements for a bottle labelled \"Straight Bourbon Whiskey\":",
+    "options": [
+      "Must be distilled strictly in Kentucky",
+      "Aged at least 2 years in new charred oak",
+      "Contains zero added colouring or flavouring",
+      "Mashbill contains at least 51% corn"
+    ],
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "tip": "\"Straight Bourbon\" guarantees ≥51% corn, ≥2 years in new charred oak, and zero added colour or flavour—and despite popular myth, it can be made anywhere in the US."
+  },
+  {
+    "id": "spirit-medium-34",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "When you see \"Bottled-in-Bond\" on a Bourbon or Rye label, what style and strength can you promise the guest?",
+    "options": [
+      "A gentle 35% ABV honeyed whiskey blended across distilleries",
+      "A cask-strength 62% ABV single barrel aged at least ten years",
+      "A structured 50% ABV single-distillery whiskey aged ≥4 years",
+      "An unaged clear grain spirit bottled straight off a pot still"
+    ],
+    "correctIndex": 2,
+    "tip": "Bottled-in-Bond is a US quality standard: 50% ABV (100 proof), at least 4 years old, made by one distiller in one season at a single distillery."
+  },
+  {
+    "id": "spirit-medium-35",
+    "type": "true-false",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "True or False: Jack Daniel’s meets the federal grain and new-charred-oak rules for Bourbon, yet defines itself as Tennessee Whiskey due to pre-barrel charcoal mellowing.",
+    "correctAnswer": true,
+    "tip": "True! Jack Daniel’s satisfies Bourbon’s federal criteria (≥51% corn, new charred oak), then drips raw spirit through sugar-maple charcoal (the Lincoln County Process) before ageing."
+  },
+  {
+    "id": "spirit-medium-36",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does filtering raw spirit through sugar maple charcoal actually change Jack Daniel’s taste?",
+    "options": [
+      "It infuses heavy medicinal campfire smoke like Islay Scotch",
+      "It strips harsh edges for softer, cleaner caramel notes",
+      "It boosts bottling strength above 55% ABV with fiery pepper heat",
+      "It colours the fresh spirit dark amber before it enters any barrel"
+    ],
+    "correctIndex": 1,
+    "tip": "Charcoal mellowing purifies rather than smokes—activated sugar-maple charcoal adsorbs rough oily congeners, leaving a smoother, subtly sweet whiskey."
+  },
+  {
+    "id": "spirit-medium-37",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does Gentleman Jack differ in production and mouthfeel from classic Jack Daniel’s Old No. 7?",
+    "options": [
+      "It replaces corn with 100% malted rye for bold pepper spice",
+      "It is bottled unfiltered at 50% ABV from top-rack barrels",
+      "It finishes in smoky Islay peat barrels for extra wood ash",
+      "It is charcoal-mellowed twice—before and after oak ageing"
+    ],
+    "correctIndex": 3,
+    "tip": "A second pass through sugar-maple charcoal after maturation makes Gentleman Jack noticeably lighter, cleaner, and silkier than Old No. 7."
+  },
+  {
+    "id": "spirit-medium-38",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "What sets Jack Daniel’s Single Barrel Select apart from Old No. 7 in the glass?",
+    "options": [
+      "Higher strength (45% UK) from one upper-rack barrel with richer oak",
+      "Lower strength (35% UK) blended with natural Tennessee honey notes",
+      "Double charcoal mellowing after ageing for an ultra-light finish",
+      "Unaged clear corn whiskey matured briefly in neutral glass vats"
+    ],
+    "correctIndex": 0,
+    "tip": "Upper-warehouse racks experience bigger temperature swings, giving Single Barrel Select deeper toasted oak, dark caramel, and bolder spice at 45% ABV in the UK."
+  },
+  {
+    "id": "spirit-medium-39",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "What flavour philosophy generally distinguishes classic Japanese whisky from bolder Bourbons or heavy Islay Scotches?",
+    "options": [
+      "Maximum phenolic peat smoke and fiery cask-strength alcohol heat",
+      "Thick virgin-oak sweetness dominated by dark treacle and corn",
+      "Silky texture, precision, and harmonious subtle balance",
+      "Raw unaged grain sharpness bottled directly off copper stills"
+    ],
+    "correctIndex": 2,
+    "tip": "Japanese blenders prize elegance and seamless harmony—layering delicate orchard fruit, floral lift, and nuanced oak so no single note overwhelms."
+  },
+  {
+    "id": "spirit-medium-40",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "When Japanese whisky matures in rare Mizunara (Japanese oak) casks, which signature tasting notes emerge?",
+    "options": [
+      "Fresh lime zest, crushed mint, and crisp green bell pepper",
+      "Exotic sandalwood, temple incense, coconut, and warm spice",
+      "Heavy medicinal iodine, seaweed, and dark coal tar smoke",
+      "Jammy blackcurrant cordial with bright sweet marzipan notes"
+    ],
+    "correctIndex": 1,
+    "tip": "Porous and tricky to cooper, rare Mizunara oak rewards long maturation with unmistakable incense, sandalwood, coconut, and warm oriental spice."
+  },
+  {
+    "id": "spirit-medium-41",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How do Suntory’s two flagship single malts—Yamazaki and Hakushu—contrast in the glass?",
+    "options": [
+      "Yamazaki is lush and fruity; Hakushu is crisp and lightly smoky",
+      "Yamazaki is heavily peated and briny; Hakushu is syrupy and corn-sweet",
+      "Yamazaki is light and grassy-floral; Hakushu is dark and sherry-heavy",
+      "Both taste identical because they share one distillery site and stillhouse"
+    ],
+    "correctIndex": 0,
+    "tip": "Pour Yamazaki for rich peach, honey, and sherry/Mizunara spice; pour Hakushu (\"forest distillery\") for crisp green apple, mint, and a mountain-air wisp of smoke."
+  },
+  {
+    "id": "spirit-medium-42",
+    "type": "match-pairs",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Match each Japanese whisky distillery to its signature house style:",
+    "pairs": [
+      {
+        "left": "Nikka Yoichi",
+        "right": "Coastal, oily & coal-fired peat"
+      },
+      {
+        "left": "Nikka Miyagikyo",
+        "right": "Soft, floral & orchard-fruity"
+      },
+      {
+        "left": "Suntory Chita",
+        "right": "Light, silky single grain whisky"
+      }
+    ],
+    "tip": "Yoichi (Hokkaido) is Nikka’s muscular, smoky coastal malt; Miyagikyo (Honshu) is its delicate pear-and-floral counterpart; Chita supplies Suntory’s refined grain whisky."
+  },
+  {
+    "id": "spirit-medium-43",
+    "type": "multi-select",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Select ALL Suntory distilleries whose whiskies are blended together to create Hibiki Japanese Harmony:",
+    "options": [
+      "Yamazaki (malt)",
+      "Hakushu (malt)",
+      "Chita (grain)",
+      "Yoichi (malt)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Hibiki Harmony unites Suntory’s Yamazaki and Hakushu malts with Chita grain whisky for honey, orange blossom, and candied peel. Yoichi belongs to rival house Nikka."
+  },
+  {
+    "id": "spirit-medium-44",
+    "type": "true-false",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "True or False: Under stricter Japanese industry standards, a whisky must be distilled, matured, and bottled in Japan to qualify as true Japanese whisky rather than a \"world blend\".",
+    "correctAnswer": true,
+    "tip": "True! Historically some bottles blended imported Scotch or Canadian whisky in Japan. World blends (like Nikka From The Barrel) are great drams, just distinct from 100% Japanese whisky."
+  },
+  {
+    "id": "spirit-medium-45",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does a Spanish/Cuban-heritage column-still rum (such as Bacardí) compare with a Jamaican pot-still rum?",
+    "options": [
+      "Spanish-style is heavy and funky; Jamaican is ultra-clean and neutral",
+      "Spanish-style uses fresh cane juice; Jamaican uses malted barley grain",
+      "Both share identical ester weight because all rum uses copper pot stills",
+      "Spanish-style is light and crisp; Jamaican is full-bodied and ester-rich"
+    ],
+    "correctIndex": 3,
+    "tip": "Column stills yield clean, smooth citrus-vanilla rum (Spanish tradition); copper pot stills preserve hefty tropical-fruit congeners (British/Jamaican tradition)."
+  },
+  {
+    "id": "spirit-medium-46",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "What signature aroma and taste set Jamaican pot-still rums (such as Appleton Estate or Wray & Nephew) apart?",
+    "options": [
+      "Neutral mineral crispness with light citrus zest",
+      "Dry green-pepper brightness and earthy agave smoke",
+      "Overripe banana, pineapple, and tropical \"funk\"",
+      "Minty herbal bitterness with bright alpine saffron"
+    ],
+    "correctIndex": 2,
+    "tip": "Longer fermentation and copper pot stills create vibrant tropical esters (\"hogo\" or funk)—overripe banana, pineapple, molasses, and baking spice."
+  },
+  {
+    "id": "spirit-medium-47",
+    "type": "odd-one-out",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Which of these four rum styles is the odd one out because it is distilled from fresh sugarcane juice rather than molasses?",
+    "options": [
+      "Jamaican Pot-Still Rum",
+      "Martinique Rhum Agricole",
+      "Guyanese Demerara Rum",
+      "Barbados Aged Rum"
+    ],
+    "correctIndex": 1,
+    "tip": "French Caribbean Rhum Agricole ferments fresh-pressed sugarcane juice instead of cooked molasses, giving lively grassy, herbaceous, floral, and white-pepper character."
+  },
+  {
+    "id": "spirit-medium-48",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "In general, what flavour shift takes a guest from a White (Silver) rum to a Gold (Amber) rum?",
+    "options": [
+      "White is bright and cane-forward; Gold adds soft vanilla and oak warmth",
+      "White is aged ten years in sherry; Gold is bottled completely unaged",
+      "White is always 57% ABV overproof; Gold is a 20% ABV spiced liqueur",
+      "Gold is distilled strictly from grapes; White uses dark burnt treacle"
+    ],
+    "correctIndex": 0,
+    "tip": "Some white rums are lightly aged and charcoal-filtered clear, yet overall White delivers crisp brightness while Gold brings rounded oak, caramel, and vanilla."
+  },
+  {
+    "id": "spirit-medium-49",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "A guest asks for a \"Dark Rum\" versus a \"Spiced Rum\". How do their flavours typically differ?",
+    "options": [
+      "Dark rum is crisp and herbal; Spiced rum is dry and smoky",
+      "Dark rum leans into molasses and treacle; Spiced rum infuses sweet spice",
+      "Dark rum is bottled under 21% ABV; Spiced rum must exceed 55% ABV",
+      "Spiced rum uses neutral potato spirit; Dark rum uses roasted blue agave"
+    ],
+    "correctIndex": 1,
+    "tip": "Check whether a guest wants rich dark-molasses and burnt-caramel depth (Dark rum) or sweet dessert aromatics like vanilla, cinnamon, clove, and nutmeg (Spiced rum)."
+  },
+  {
+    "id": "spirit-medium-50",
+    "type": "multi-select",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Select ALL characteristics that accurately define traditional \"Navy Rum\" or Navy-Strength rum:",
+    "options": [
+      "Light 21% ABV coconut-flavoured liqueur",
+      "High bottling strength (~54.5–57% ABV)",
+      "Unaged crystal-clear white rum with sea salt",
+      "Rich blend of heavy Demerara and pot-still rums"
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "tip": "Traditional Royal Navy blends united Guyana, Barbados, and Jamaican rums at high strength for hefty dark-fruit, treacle, and warming spice."
+  },
+  {
+    "id": "spirit-medium-51",
+    "type": "match-pairs",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Match each Caribbean rum heritage to its hallmark tasting profile:",
+    "pairs": [
+      {
+        "left": "Guyanese Demerara",
+        "right": "Burnt brown sugar, treacle & roasted coffee"
+      },
+      {
+        "left": "Barbados Aged Rum",
+        "right": "Dry, balanced toasted coconut & vanilla oak"
+      },
+      {
+        "left": "Jamaican Pot-Still",
+        "right": "Overripe banana, pineapple & ester funk"
+      }
+    ],
+    "tip": "Guyana’s historic wooden stills (e.g. El Dorado) build dark caramel and coffee richness, Barbados (Mount Gay, Foursquare) offers polished dry balance, and Jamaica brings bold tropical funk."
+  },
+  {
+    "id": "spirit-medium-52",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Why is classic aged Barbados rum (such as Mount Gay or Foursquare) an easy bridge for whisky or Cognac drinkers?",
+    "options": [
+      "It is heavily sweetened with dark treacle and added vanilla",
+      "It is unaged and intensely grassy like French Rhum Agricole",
+      "It is smoked over Scottish peat fires for medicinal brine",
+      "It is dry, structured, and balanced from ex-Bourbon oak"
+    ],
+    "correctIndex": 3,
+    "tip": "Barbados blends column and pot stills in ex-Bourbon casks without heavy dosing, yielding refined toasted coconut, vanilla, subtle banana, and crisp oak."
+  },
+  {
+    "id": "spirit-medium-53",
+    "type": "true-false",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "True or False: A rum’s deep mahogany colour is reliable proof that it has been aged for many years in oak casks.",
+    "correctAnswer": false,
+    "tip": "False! Producers may add caramel colouring (E150a) or molasses to darken young rum without adding genuine oak maturity—always check age statements and distillery origin."
+  },
+  {
+    "id": "spirit-medium-54",
+    "type": "true-false",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "True or False: Hot, humid tropical warehouses cause Caribbean rum to extract oak richness and evaporate several times faster than whisky ageing in cool Scotland.",
+    "correctAnswer": true,
+    "tip": "True! Tropical heat drives rapid spirit-to-wood interaction and a steep Angel’s Share (~6–8% a year), packing deep maturity into an 8-year Caribbean rum."
+  },
+  {
+    "id": "spirit-medium-55",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "When reading a Tequila bottle for a guest, what flavour difference separates \"100% de Agave\" from a \"Mixto\"?",
+    "options": [
+      "Mixto tastes richer because it must age five years in oak",
+      "Both taste identical; Mixto simply means organic farming",
+      "100% Agave is clean and crisp; Mixto is thinner and harsher",
+      "Mixto uses wild Oaxaca agave; 100% Agave uses Blue Weber"
+    ],
+    "correctIndex": 2,
+    "tip": "Mixto Tequila can use up to 49% non-agave sugars (often cane sugar), yielding a thinner, harsher finish; always look for \"100% de Agave\" for neat sipping."
+  },
+  {
+    "id": "spirit-medium-56",
+    "type": "match-pairs",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Match each Mexican agave spirit term to what it represents:",
+    "pairs": [
+      {
+        "left": "Blue Weber agave",
+        "right": "The sole legal agave for Tequila"
+      },
+      {
+        "left": "Espadín agave",
+        "right": "The most common agave used for Mezcal"
+      },
+      {
+        "left": "Extra Añejo",
+        "right": "Tequila aged 3+ years in oak casks"
+      }
+    ],
+    "tip": "Tequila relies strictly on Blue Weber agave (reaching Extra Añejo at 3+ years), whereas Mezcal draws on dozens of agaves led by Espadín."
+  },
+  {
+    "id": "spirit-medium-57",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "What happens to Tequila’s flavour as it moves from Añejo (1–3 years) to Extra Añejo (3+ years in oak)?",
+    "options": [
+      "Green agave recedes behind butterscotch, dark cocoa, and oak",
+      "Fresh herbal agave grows sharper, greener, and more peppery",
+      "Extended barrel contact mellows oak so it tastes like Blanco",
+      "Agave fruit grows brighter while the amber colour fades out"
+    ],
+    "correctIndex": 0,
+    "tip": "Extra Añejo develops silky butterscotch, dried fruit, dark chocolate, and toasted-oak depth—a brilliant pour for Bourbon, Cognac, or aged rum lovers."
+  },
+  {
+    "id": "spirit-medium-58",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How do Highland (Los Altos) Tequilas generally contrast in taste with Lowland (El Valle) Tequilas?",
+    "options": [
+      "Highland is earthier and peppery; Lowland is sweeter and floral",
+      "Highland is sweeter and floral; Lowland is earthy and peppery",
+      "Lowland is always a sweet liqueur; Highland is strictly Mixto",
+      "Highland is heavily peated; Lowland tastes of toasted coconut"
+    ],
+    "correctIndex": 1,
+    "tip": "Red volcanic soils at high altitude produce larger, sweeter agaves with floral citrus fruit; darker valley soils yield savoury earth, herbs, and black pepper."
+  },
+  {
+    "id": "spirit-medium-59",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Why does Mezcal usually have a noticeable smoky character that most Tequilas lack?",
+    "options": [
+      "Mezcal must mature exclusively in peated Islay Scotch casks",
+      "Mezcal ages for ten years in heavy-char bourbon barrels",
+      "Mezcal distils agave leaves alongside charred oak chips",
+      "Mezcal roasts agave in wood-fired underground earthen pits"
+    ],
+    "correctIndex": 3,
+    "tip": "Tequila typically steams Blue Weber agave in above-ground ovens or autoclaves, whereas traditional Mezcal pit-roasts agave over wood and hot stones."
+  },
+  {
+    "id": "spirit-medium-60",
+    "type": "odd-one-out",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "A Bourbon fan wants a smooth, oak-mellowed neat agave spirit without harsh bite. Which option does NOT suit them?",
+    "options": [
+      "Unaged Mixto Blanco",
+      "100% Agave Reposado",
+      "100% Agave Añejo",
+      "Extra Añejo Tequila"
+    ],
+    "correctIndex": 0,
+    "tip": "Unaged Mixto Blanco lacks oak softness and pure-agave clarity; recommend a 100% de Agave Reposado, Añejo, or Extra Añejo matured in ex-Bourbon American oak."
+  },
+  {
+    "id": "spirit-medium-61",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How do France’s two great grape brandies—Cognac and Armagnac—typically differ in distillation and style?",
+    "options": [
+      "Cognac uses single column stills; Armagnac uses double pot stills",
+      "Cognac is made from apples; Armagnac uses leftover grape pomace",
+      "Cognac is pot-distilled and floral; Armagnac is column-distilled",
+      "Armagnac is bottled unaged and clear; Cognac must be 65% ABV"
+    ],
+    "correctIndex": 2,
+    "tip": "Cognac’s double distillation in copper Charentais pot stills builds floral, orchard-fruit elegance; Armagnac’s single continuous alembic column gives rustic dried-plum and earthy spice."
+  },
+  {
+    "id": "spirit-medium-62",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "What makes Spanish Brandy de Jerez taste noticeably richer, nuttier, and sweeter-fruited than many Cognacs?",
+    "options": [
+      "Ageing in ex-Sherry oak casks using the traditional Solera system",
+      "Distilling the wine from roasted sugarcane molasses and ginger",
+      "Steeping fresh Mediterranean lemon peel after oak maturation",
+      "Triple-distilling grape spirit with juniper berries and coriander"
+    ],
+    "correctIndex": 0,
+    "tip": "Look for Solera, Solera Reserva, and Solera Gran Reserva on Brandy de Jerez labels—ex-Sherry casks impart walnuts, raisins, figs, and dark caramel."
+  },
+  {
+    "id": "spirit-medium-63",
+    "type": "odd-one-out",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Which of these four classic brandies is typically bottled clear and unaged rather than matured in oak?",
+    "options": [
+      "Cognac VSOP",
+      "Peruvian Pisco",
+      "Brandy de Jerez Solera",
+      "Bas-Armagnac"
+    ],
+    "correctIndex": 1,
+    "tip": "Peruvian Pisco is rested in inert vessels rather than oak so its floral Muscat/grape aromatics stay crisp and crystal-clear."
+  },
+  {
+    "id": "spirit-medium-64",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does Italian Grappa differ fundamentally from Cognac in raw material and typical style?",
+    "options": [
+      "Distilled from fermented pears and aged ten years in oak",
+      "Distilled from solid grape pomace for a punchy, clear digestif",
+      "Sweetened with apricot kernels to make a 28% ABV almond liqueur",
+      "Distilled from fermented white grapes and aged ten years in oak"
+    ],
+    "correctIndex": 1,
+    "tip": "Distilling solid grape skins, seeds, and stems (pomace) rather than clear wine gives Grappa an aromatic, herbaceous, grapier punch—most often bottled unaged and clear."
+  },
+  {
+    "id": "spirit-medium-65",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How does South American Pisco (from Peru or Chile) compare in taste with aged French Cognac?",
+    "options": [
+      "Dark mahogany and nutty from twelve years in ex-Sherry casks",
+      "Grassy and vegetal from fresh-pressed Brazilian sugarcane juice",
+      "Flavoured with star anise so it turns cloudy with chilled water",
+      "Unaged or neutrally rested, showcasing bright floral muscat grapes"
+    ],
+    "correctIndex": 3,
+    "tip": "Pisco lets aromatic grape varieties (such as Muscat/Italia) shine crystal-clear and vibrant without heavy oak vanilla or tannin."
+  },
+  {
+    "id": "spirit-medium-66",
+    "type": "true-false",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "True or False: A Cognac labelled \"Fine Champagne\" contains a blend of sparkling Champagne wine alongside aged grape brandy.",
+    "correctAnswer": false,
+    "tip": "False! \"Champagne\" here refers to Cognac’s top two chalky vineyard crus—Grande Champagne and Petite Champagne (with at least 50% Grande Champagne), not sparkling wine."
+  },
+  {
+    "id": "spirit-medium-67",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "What flavour profile should a guest expect from a Cognac labelled \"VS\" (Very Special)?",
+    "options": [
+      "Lively fresh grape, pear, citrus blossom, and light vanilla oak",
+      "Deep dark chocolate, old leather, cigar box, and nutty rancio",
+      "Dry, fiery grape-pomace heat bottled unaged and clear",
+      "Nutty walnut and dark raisin from Solera sherry casks"
+    ],
+    "correctIndex": 0,
+    "tip": "VS (minimum 2 years in oak) is Cognac’s youngest tier—vibrant, crisp, and fruit-driven rather than deeply nutty or leathery."
+  },
+  {
+    "id": "spirit-medium-68",
+    "type": "match-pairs",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Match each European brandy to its historic home region:",
+    "pairs": [
+      {
+        "left": "Cognac",
+        "right": "Charente, southwest France"
+      },
+      {
+        "left": "Armagnac",
+        "right": "Gascony, southwest France"
+      },
+      {
+        "left": "Calvados",
+        "right": "Normandy, northern France"
+      }
+    ],
+    "tip": "France’s three great AOC brandies each hail from a distinct home: Cognac (Charente), Armagnac (Gascony), and apple-based Calvados (Normandy)."
+  },
+  {
+    "id": "spirit-medium-69",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "What tasting profile does \"XO\" (Extra Old) signal on a Cognac label when recommending an after-dinner pour?",
+    "options": [
+      "Crisp, unaged green apple meant to be poured straight from the freezer",
+      "Bright lemon peel and neutral spirit with zero oak tannin",
+      "Dried fig, candied orange, dark chocolate, rancio, and cedar",
+      "Fresh green-grape snap with light two-year vanilla warmth"
+    ],
+    "correctIndex": 2,
+    "tip": "With at least 10 years of oak maturation, XO Cognac rewards slow sipping with velvety spice, nutty rancio, dried fruit, and a long silky finish."
+  },
+  {
+    "id": "spirit-medium-70",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How would you describe the flavour profile of The King’s Ginger liqueur to a curious guest?",
+    "options": [
+      "Creamy spiced ginger blended with Irish whiskey and dairy cream",
+      "Fiery fresh root ginger balanced with bright zesty lemon oil",
+      "Dry smoky ginger spirit aged ten years in Islay whisky casks",
+      "Sweet dark-molasses rum liqueur spiced with ginger and nutmeg"
+    ],
+    "correctIndex": 1,
+    "tip": "Created by Berry Bros. & Rudd (~29.9% ABV), The King’s Ginger brings genuine spicy ginger warmth lifted by crisp lemon zest rather than cloying syrup."
+  },
+  {
+    "id": "spirit-medium-71",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Which core botanicals give Italian Sambuca its sweet liquorice profile and traditional heritage?",
+    "options": [
+      "Fresh Sorrento lemon zest and sweet Mediterranean basil",
+      "Roasted Piedmont hazelnuts paired with dark cocoa nibs",
+      "Alpine saffron, heather honey, and aged Scotch whisky",
+      "Star anise oils paired with elderberry or elderflower"
+    ],
+    "correctIndex": 3,
+    "tip": "High anise-oil (anethole) content gives Sambuca its punchy aniseed flavour and causes it to turn milky white (\"louche\") when ice or cold water is added."
+  },
+  {
+    "id": "spirit-medium-72",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How is authentic Italian Limoncello made, and how is it traditionally served after a meal?",
+    "options": [
+      "Lemon zest steeped in alcohol with sugar, served well chilled",
+      "Whole lemon pulp aged in oak barrels, served warm in a snifter",
+      "Bitter orange peel blended with Cognac, served at room temperature",
+      "Distilled lime leaves blended with dark rum, served over crushed ice"
+    ],
+    "correctIndex": 0,
+    "tip": "Steeping only aromatic yellow zest avoids bitter white pith; serving Limoncello cold straight from the fridge or freezer keeps its sweet-tart burst crisp."
+  },
+  {
+    "id": "spirit-medium-73",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "A guest is choosing between Campari and Aperol as an Italian aperitif. How do they compare in the UK?",
+    "options": [
+      "Aperol (25%) is bold and bitter; Campari (11%) is lighter and sweeter",
+      "Both are 15% ABV fortified wines flavoured with wormwood",
+      "Campari (25%) is bold and bitter; Aperol (11%) is lighter and sweeter",
+      "Campari is a dry orange triple sec; Aperol is a sweet red vermouth"
+    ],
+    "correctIndex": 2,
+    "tip": "In the UK, ruby-red Campari packs more than double Aperol’s ABV with serious herbal bitterness, while bright-orange Aperol is gentler, zesty, and sweeter."
+  },
+  {
+    "id": "spirit-medium-74",
+    "type": "multi-select",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Select ALL statements below that are TRUE about Martini Rosso and Martini Bianco vermouths:",
+    "options": [
+      "Both are fortified, wormwood-aromatised wines",
+      "Both are distilled from grain spirit like gin",
+      "Opened bottles should be kept refrigerated",
+      "Both must age ten years in charred oak casks"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "tip": "Because Martini vermouths are wine-based, refrigerate opened bottles to prevent oxidation. Rosso is bittersweet and caramel-herbal; Bianco is pale with soft vanilla-floral notes."
+  },
+  {
+    "id": "spirit-medium-75",
+    "type": "match-pairs",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Match each Martini vermouth expression to its signature flavour profile:",
+    "pairs": [
+      {
+        "left": "Martini Extra Dry",
+        "right": "Crisp, tart citrus & dry herbs"
+      },
+      {
+        "left": "Martini Rosato",
+        "right": "Red berries, cinnamon & clove"
+      },
+      {
+        "left": "Martini Fiero",
+        "right": "Bright, zesty blood orange"
+      }
+    ],
+    "tip": "Remember the Martini range cues: Extra Dry = crisp dry citrus; Rosato = red-and-white wine blend with warm clove spice; Fiero = bold blood-orange citrus."
+  },
+  {
+    "id": "spirit-medium-76",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How do the two iconic French orange liqueurs Cointreau and Grand Marnier contrast in base spirit and taste?",
+    "options": [
+      "Grand Marnier is clear and vodka-based; Cointreau is aged dark rum",
+      "Both are identical triple secs distinguished purely by bottle colour",
+      "Cointreau uses aged Cognac; Grand Marnier uses neutral spirit",
+      "Cointreau is crisp neutral triple sec; Grand Marnier adds aged Cognac"
+    ],
+    "correctIndex": 3,
+    "tip": "Recommend crystal-clear Cointreau for bright, crisp orange peel, and Grand Marnier when a guest wants richer bitter-orange depth backed by vanilla-oak Cognac."
+  },
+  {
+    "id": "spirit-medium-77",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How do Disaronno Amaretto and Frangelico compare when a guest asks for a nutty-tasting liqueur?",
+    "options": [
+      "Disaronno tastes of roasted hazelnut; Frangelico of sweet almond",
+      "Disaronno tastes of sweet almond-marzipan; Frangelico of hazelnut",
+      "Both are sweet hazelnut liqueurs from Piedmont, northern Italy",
+      "Disaronno is aged walnut liqueur; Frangelico is bitter pistachio"
+    ],
+    "correctIndex": 1,
+    "tip": "Disaronno derives its almond-marzipan flavour from apricot kernels, while Frangelico uses roasted Piedmont hazelnuts with cocoa and vanilla—always check your allergen matrix for nut-allergic guests."
+  },
+  {
+    "id": "spirit-medium-78",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "How do Green Chartreuse and Yellow Chartreuse differ in strength and flavour profile?",
+    "options": [
+      "Yellow is 55% ABV and peppery; Green is 20% ABV and melon-sweet",
+      "Both share identical strength and taste, differing only by colour",
+      "Green (55%) is bold and herbal; Yellow (40%) is softer and honeyed",
+      "Green is aged in sherry oak; Yellow is an unaged lemon liqueur"
+    ],
+    "correctIndex": 2,
+    "tip": "Crafted by Carthusian monks with 130 alpine botanicals, Green Chartreuse is piney and intense at 55% ABV, whereas Yellow is gentler with saffron and honey."
+  },
+  {
+    "id": "spirit-medium-79",
+    "type": "multi-select",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Select ALL statements below that are TRUE when comparing Tia Maria and Kahlúa:",
+    "options": [
+      "Tia Maria contains fresh dairy cream like Baileys",
+      "Both are 20% ABV rum-based coffee liqueurs",
+      "Kahlúa tastes thicker and darker than vanilla-led Tia Maria",
+      "Kahlúa is a bone-dry 50% ABV overproof spirit"
+    ],
+    "correctIndices": [
+      1,
+      2
+    ],
+    "tip": "Both are 20% ABV rum-based coffee liqueurs: Tia Maria (cold-brew coffee, Jamaican rum) feels lighter with clear vanilla, while Kahlúa (Mexican Veracruz rum) is thicker and darker-roast."
+  },
+  {
+    "id": "spirit-medium-80",
+    "type": "odd-one-out",
+    "category": "spirits",
+    "level": "medium",
+    "prompt": "Which of these four famous back-bar liqueurs is the odd one out because it is crystal-clear and dry rather than brightly coloured and sweet?",
+    "options": [
+      "Chambord",
+      "Midori",
+      "Luxardo Maraschino",
+      "Licor 43"
+    ],
+    "correctIndex": 2,
+    "tip": "Luxardo Maraschino is a clear, dry cherry and bitter-almond-pit liqueur; Chambord (raspberry), Midori (melon), Licor 43 (vanilla-citrus), and St-Germain (elderflower) are sweet and vibrant."
+  },
+  {
+    "id": "spirit-hard-01",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which country is the wheat vodka Grey Goose distilled in?",
+    "options": [
+      "France",
+      "Sweden",
+      "Poland",
+      "The Netherlands"
+    ],
+    "correctIndex": 0,
+    "tip": "Grey Goose is crafted in the Cognac region of France using soft winter wheat from Picardy and limestone-filtered spring water."
+  },
+  {
+    "id": "spirit-hard-02",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What is the primary raw ingredient used to distil Polish vodka Belvedere?",
+    "options": [
+      "Winter wheat",
+      "Dankowskie rye",
+      "Starchy potatoes",
+      "French wine grapes"
+    ],
+    "correctIndex": 1,
+    "tip": "Belvedere uses Polish Dankowskie rye, giving a subtle white-pepper spice and crisp finish compared with softer wheat vodkas."
+  },
+  {
+    "id": "spirit-hard-03",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which premium vodka is distilled in France from cold-fermented wine grapes rather than grain or potatoes?",
+    "options": [
+      "Grey Goose",
+      "Ketel One",
+      "Cîroc",
+      "Chopin"
+    ],
+    "correctIndex": 2,
+    "tip": "Cîroc is distilled five times from French Mauzac Blanc and Ugni Blanc grapes, making it naturally gluten-free with crisp citrus lift."
+  },
+  {
+    "id": "spirit-hard-04",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Why is the \"heart cut\" the only part of a pot-still distillation run kept for bottling quality spirits?",
+    "options": [
+      "Heads and tails contain the lowest alcohol strength of the entire run",
+      "Heads carry harsh solvents; the heart cut is clean",
+      "Only the heart cut turns clear after oak ageing in the warehouse",
+      "The heart cut is the only portion that retains natural fruit sugar"
+    ],
+    "correctIndex": 1,
+    "tip": "Distillers discard early \"heads\" (sharp, nail-polish volatiles) and late \"tails\" (oily, bitter compounds), keeping the clean, aromatic middle \"heart\"."
+  },
+  {
+    "id": "spirit-hard-05",
+    "category": "spirits",
+    "level": "hard",
+    "type": "true-false",
+    "prompt": "True or False: Even when distilled from wheat, rye, or barley, pure unflavoured distilled spirits are generally considered gluten-free because gluten proteins do not pass through distillation.",
+    "correctAnswer": true,
+    "tip": "True! Distillation leaves heavy gluten proteins behind in the still—only watch out for post-distillation flavourings, colourings, or cream additives for coeliac guests."
+  },
+  {
+    "id": "spirit-hard-06",
+    "category": "spirits",
+    "level": "hard",
+    "type": "odd-one-out",
+    "prompt": "Three of these famous vodkas are distilled from cereal grains (wheat or rye), while one is classically made from potatoes. Spot the odd one out.",
+    "options": [
+      "Grey Goose",
+      "Belvedere",
+      "Absolut",
+      "Chopin"
+    ],
+    "correctIndex": 3,
+    "tip": "Chopin Potato Vodka (Poland) delivers a noticeably creamier, fuller mouthfeel than wheat- or rye-based vodkas."
+  },
+  {
+    "id": "spirit-hard-07",
+    "category": "spirits",
+    "level": "hard",
+    "type": "true-false",
+    "prompt": "True or False: In the UK and EU, a spirit must be bottled at a minimum of 37.5% ABV to legally be sold as Gin.",
+    "correctAnswer": true,
+    "tip": "True! Standard gin requires at least 37.5% ABV—lower-strength sweet fruit bottles (20%–28% ABV) are legally gin liqueurs, not full-strength gin."
+  },
+  {
+    "id": "spirit-hard-08",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which famous Scottish gin is infused with rose petal and cucumber essences after distillation?",
+    "options": [
+      "Hendrick’s",
+      "The Botanist",
+      "Tanqueray No. Ten",
+      "Caorunn"
+    ],
+    "correctIndex": 0,
+    "tip": "Hendrick’s is distilled in Girvan, Ayrshire using both a Bennett pot still and a Carterhead still before adding signature rose and cucumber."
+  },
+  {
+    "id": "spirit-hard-09",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which Scottish island is home to The Botanist gin, distilled with 22 hand-foraged local botanicals?",
+    "options": [
+      "Isle of Skye",
+      "Islay",
+      "Orkney",
+      "Isle of Mull"
+    ],
+    "correctIndex": 1,
+    "tip": "The Botanist is crafted at Bruichladdich Distillery on Islay in a rare Lomond pot still affectionately nicknamed \"Ugly Betty\"."
+  },
+  {
+    "id": "spirit-hard-10",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which Japanese craft gin from Suntory highlights six seasonal Japanese botanicals including yuzu peel, sakura blossom, and sencha tea?",
+    "options": [
+      "Ki No Bi",
+      "Nikka Coffey Gin",
+      "Roku Gin",
+      "Jinzu"
+    ],
+    "correctIndex": 2,
+    "tip": "\"Roku\" means six in Japanese—its six-sided bottle honours its six native botanicals (yuzu, sakura flower & leaf, sencha, gyokuro, and sansho pepper)."
+  },
+  {
+    "id": "spirit-hard-11",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which German craft gin from the Black Forest is rested in earthenware crocks and accented with local lingonberries?",
+    "options": [
+      "Elephant Gin",
+      "Ferdinand’s Saar",
+      "Berliner Brandstifter",
+      "Monkey 47"
+    ],
+    "correctIndex": 3,
+    "tip": "Monkey 47 is rich, spicy, and lingonberry-accented—rested in traditional earthenware crocks before bottling."
+  },
+  {
+    "id": "spirit-hard-12",
+    "category": "spirits",
+    "level": "hard",
+    "type": "odd-one-out",
+    "prompt": "Three of these gins are distilled in Scotland, while one is distilled in England. Spot the odd one out.",
+    "options": [
+      "Hendrick’s",
+      "The Botanist",
+      "Sipsmith London Dry",
+      "Caorunn"
+    ],
+    "correctIndex": 2,
+    "tip": "Sipsmith is distilled in Chiswick, West London (just down the Thames from The Mute Swan!), while Hendrick’s, The Botanist, and Caorunn are Scottish."
+  },
+  {
+    "id": "spirit-hard-13",
+    "category": "spirits",
+    "level": "hard",
+    "type": "true-false",
+    "prompt": "True or False: Tanqueray No. Ten gets its name from its tenth copper still (\"Tiny Ten\") and uses fresh whole citrus fruits rather than only dried peel.",
+    "correctAnswer": true,
+    "tip": "True! Distilling whole fresh grapefruits, oranges, and limes in still No. 10 gives Tanqueray No. Ten its vivid, juicy citrus heart."
+  },
+  {
+    "id": "spirit-hard-14",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "During London’s 18th-century \"Gin Craze\", how did the famous \"Puss and Mew\" street signs relate to Old Tom Gin?",
+    "options": [
+      "Drop a coin in a cat plaque for gin via a pipe",
+      "Cat statues marked breweries that refused to serve distilled spirits",
+      "Royal inspectors painted cats on barrels that failed strength tests",
+      "Pubs traded stray cats for discounted barrels of Dutch genever"
+    ],
+    "correctIndex": 0,
+    "tip": "To dodge tough 1736 Gin Act taxes, secret sellers mounted black tomcat plaques on London alleys—say \"Puss\", drop a penny in its mouth, and Old Tom poured through a lead pipe."
+  },
+  {
+    "id": "spirit-hard-15",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What gives \"pink gin\" styles like Gordon’s Pink or Beefeater Pink their colour and softer profile?",
+    "options": [
+      "Ageing London Dry Gin inside red Bordeaux wine barrels",
+      "Sweet berry flavourings added after distillation",
+      "Using pink Himalayan rock salt during copper pot distillation",
+      "Harvesting rare pink juniper berries grown in southern Spain"
+    ],
+    "correctIndex": 1,
+    "tip": "Modern pink gins are sweeter, fruit-infused distilled gins—great for guests who find classic London Dry too sharp and piney."
+  },
+  {
+    "id": "spirit-hard-16",
+    "category": "spirits",
+    "level": "hard",
+    "type": "multi-select",
+    "prompt": "Select ALL true statements about traditional London Dry Gin:",
+    "options": [
+      "All botanical flavour must be introduced during redistillation",
+      "No artificial flavourings or colourings may be added after distillation",
+      "It must be aged at least 6 months in oak casks",
+      "It can legally be distilled anywhere in the world"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "London Dry is a crisp, dry method—not a postcode. Only water and neutral spirit may be added after distillation, with virtually zero sugar."
+  },
+  {
+    "id": "spirit-hard-17",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "If a richly botanical, non-chill-filtered gin turns slightly pearlescent or cloudy when ice or cold tonic hits the glass, what has happened?",
+    "options": [
+      "Hard tap water minerals have curdled the alcohol",
+      "Natural botanical oils clouding out (\"louching\")",
+      "Added cane sugar has frozen into cloudy crystals",
+      "The gin has oxidised and gone stale on the shelf"
+    ],
+    "correctIndex": 1,
+    "tip": "Louching is a badge of quality in craft gin—it simply means the distiller kept generous natural botanical oils in the bottle."
+  },
+  {
+    "id": "spirit-hard-18",
+    "category": "spirits",
+    "level": "hard",
+    "type": "multi-select",
+    "prompt": "Select ALL rules that legally apply to EVERY bottle of Scotch Whisky:",
+    "options": [
+      "Distilled and matured in Scotland for at least 3 years",
+      "Aged exclusively in brand-new charred oak barrels",
+      "Matured in oak casks no larger than 700 litres",
+      "Bottled at a minimum strength of 40% ABV"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "tip": "Unlike Bourbon (which mandates new charred oak), Scotch routinely reuses ex-Bourbon and ex-Sherry casks across its minimum 3-year maturation."
+  },
+  {
+    "id": "spirit-hard-19",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which Scotch whisky region is home to Talisker Single Malt, famous for peppery smoke and maritime sea salt?",
+    "options": [
+      "Speyside",
+      "Lowlands",
+      "Campbeltown",
+      "Highlands"
+    ],
+    "correctIndex": 3,
+    "tip": "Officially classed within the Highlands region, Isle of Skye’s Talisker is famed for warming cracked black pepper, brine, and balanced peat smoke."
+  },
+  {
+    "id": "spirit-hard-20",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which famous Highland distillery in Tain is known for Scotland’s tallest copper pot stills, producing a light, floral, citrus-vanilla single malt?",
+    "options": [
+      "Glenmorangie",
+      "Laphroaig",
+      "Springbank",
+      "Lagavulin"
+    ],
+    "correctIndex": 0,
+    "tip": "Glenmorangie’s giraffe-high stills (over 5 metres tall) let only the lightest, cleanest alcohol vapours reach the top for an elegant, citrusy house style."
+  },
+  {
+    "id": "spirit-hard-21",
+    "category": "spirits",
+    "level": "hard",
+    "type": "true-false",
+    "prompt": "True or False: Plain spirit caramel (E150a) is legally allowed in Scotch Whisky for colour consistency, which is why \"Natural Colour\" on a label is a point of pride.",
+    "correctAnswer": true,
+    "tip": "True! Water and plain spirit caramel are the only additives permitted in Scotch—distilleries that skip caramel often highlight \"Natural Colour\" on the bottle."
+  },
+  {
+    "id": "spirit-hard-22",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "How does a \"Single Cask\" Scotch differ from a \"Cask Strength\" Scotch?",
+    "options": [
+      "Single Cask uses one oak type; Cask Strength is diluted to 46% ABV",
+      "Both always mean undiluted whisky poured from one single barrel",
+      "Single Cask = one barrel; Cask Strength = undiluted",
+      "Cask Strength forbids age statements; Single Cask requires 18 years"
+    ],
+    "correctIndex": 2,
+    "tip": "A whisky can be Single Cask without being Cask Strength (if water is added), or Cask Strength from a blend of many barrels with zero water added."
+  },
+  {
+    "id": "spirit-hard-23",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What kind of Scotch whisky is Monkey Shoulder, famously created from three Speyside distilleries?",
+    "options": [
+      "Single Malt Scotch",
+      "Blended Malt Scotch",
+      "Single Grain Scotch",
+      "Blended Scotch Whisky"
+    ],
+    "correctIndex": 1,
+    "tip": "Monkey Shoulder is a Blended Malt (100% malted barley from multiple Speyside distilleries, with zero grain whisky)—named after an old malt-shovelling shoulder injury."
+  },
+  {
+    "id": "spirit-hard-24",
+    "category": "spirits",
+    "level": "hard",
+    "type": "odd-one-out",
+    "prompt": "Three of these famous single malts hail from Speyside, while one comes from Islay. Spot the odd one out.",
+    "options": [
+      "Ardbeg",
+      "Glenfiddich",
+      "The Glenlivet",
+      "The Macallan"
+    ],
+    "correctIndex": 0,
+    "tip": "Ardbeg is a powerhouse heavily peated Islay malt; Glenfiddich, The Glenlivet, and The Macallan are Speyside icons."
+  },
+  {
+    "id": "spirit-hard-25",
+    "category": "spirits",
+    "level": "hard",
+    "type": "match-pairs",
+    "prompt": "Match each iconic Scotch whisky bottle to its official region:",
+    "pairs": [
+      {
+        "left": "Auchentoshan",
+        "right": "Lowlands"
+      },
+      {
+        "left": "Springbank",
+        "right": "Campbeltown"
+      },
+      {
+        "left": "Oban",
+        "right": "Highlands"
+      }
+    ],
+    "tip": "Auchentoshan (Lowlands, triple-distilled), Springbank (Campbeltown, coastal & robust), and Oban (West Highlands, balanced fruit & gentle smoke) showcase Scotland’s regional diversity."
+  },
+  {
+    "id": "spirit-hard-26",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What is the \"Angel’s Share\" in whisky and brandy ageing?",
+    "options": [
+      "The first 5% of alcohol discarded at the start of distillation",
+      "The tax paid to the Crown on every barrel filled in Scotland",
+      "The sweet malt sediment left behind at the bottom of the mash tun",
+      "Spirit that naturally evaporates from oak casks"
+    ],
+    "correctIndex": 3,
+    "tip": "In cool Scotland, around 2% of a cask evaporates every year as the \"Angel’s Share\"—meaning a 20-year-old barrel loses roughly a third of its original volume."
+  },
+  {
+    "id": "spirit-hard-27",
+    "category": "spirits",
+    "level": "hard",
+    "type": "true-false",
+    "prompt": "True or False: Every Lowland Single Malt distillery in Scotland is legally required to triple-distil its whisky.",
+    "correctAnswer": false,
+    "tip": "False! While triple distillation is a famous hallmark of Auchentoshan, it is not a legal rule—Glenkinchie and most other Lowland distilleries double-distil."
+  },
+  {
+    "id": "spirit-hard-28",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What does \"Single\" actually mean on a bottle of \"Single Grain Scotch Whisky\" (like Haig Club)?",
+    "options": [
+      "Bottled from one single oak barrel",
+      "Distilled from one single cereal grain only",
+      "One Scottish distillery using mixed cereal grains",
+      "Aged for a single year before bottling"
+    ],
+    "correctIndex": 2,
+    "tip": "Just like Single Malt, \"Single\" in Single Grain means one single distillery—not one grain."
+  },
+  {
+    "id": "spirit-hard-29",
+    "category": "spirits",
+    "level": "hard",
+    "type": "match-pairs",
+    "prompt": "Match each famous whiskey bottle to its exact style:",
+    "pairs": [
+      {
+        "left": "Redbreast 12",
+        "right": "Irish Single Pot Still Whiskey"
+      },
+      {
+        "left": "Woodford Reserve",
+        "right": "Kentucky Straight Bourbon"
+      },
+      {
+        "left": "Bulleit 95",
+        "right": "American Straight Rye Whiskey"
+      }
+    ],
+    "tip": "Knowing Redbreast (rich, spiced Irish pot still), Woodford Reserve (classic Bourbon), and Bulleit 95 (spicy Rye) lets you guide whiskey drinkers effortlessly."
+  },
+  {
+    "id": "spirit-hard-30",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which two key rules strictly separate Straight Bourbon from Scotch Whisky?",
+    "options": [
+      "Bourbon allows reused sherry oak and undeclared caramel colouring",
+      "New charred oak barrels and zero added flavouring",
+      "Bourbon requires at least 3 years in Kentucky and allows added honey",
+      "Bourbon uses 100% malted barley and must be triple-distilled"
+    ],
+    "correctIndex": 1,
+    "tip": "Bourbon must mature in brand-new charred oak and forbids all colouring or flavouring—whereas Scotch reuses casks and allows plain caramel."
+  },
+  {
+    "id": "spirit-hard-31",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "If a bottle is labelled \"Straight Bourbon\" with NO age number printed on the front, how old must it be by US law?",
+    "options": [
+      "At least 4 years old",
+      "At least 2 years old",
+      "At least 6 years old",
+      "At least 10 years old"
+    ],
+    "correctIndex": 0,
+    "tip": "Straight Bourbon requires 2+ years in new charred oak, and anything aged between 2 and 4 years MUST display an age statement—so no age statement means at least 4 years old."
+  },
+  {
+    "id": "spirit-hard-32",
+    "category": "spirits",
+    "level": "hard",
+    "type": "multi-select",
+    "prompt": "Select ALL rules guaranteed by a \"Bottled-in-Bond\" American whiskey label:",
+    "options": [
+      "Must be distilled strictly in Kentucky",
+      "Aged at least 4 years in a bonded warehouse",
+      "Bottled at exactly 50% ABV (100 US proof)",
+      "Made by one distiller at one distillery in one season"
+    ],
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "tip": "Passed in 1897 to guarantee authentic, unadulterated whiskey, Bottled-in-Bond is a brilliant value badge for guests wanting bold 50% ABV Bourbon or Rye."
+  },
+  {
+    "id": "spirit-hard-33",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Guests sometimes avoid \"Sour Mash\" whiskey assuming it tastes sour—what does \"Sour Mash\" actually mean?",
+    "options": [
+      "Wild sour bacteria are added to the oak barrel during ageing",
+      "Rye grain is soaked in cider vinegar before mashing",
+      "Fresh lemon juice is added to balance sweet corn before bottling",
+      "Recycled previous mash stabilising fermentation"
+    ],
+    "correctIndex": 3,
+    "tip": "Almost all major Bourbons and Tennessee Whiskeys use the sour mash method to keep fermentation consistent and clean—it never makes the whiskey taste sour."
+  },
+  {
+    "id": "spirit-hard-34",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What uniquely defines traditional Irish \"Single Pot Still\" whiskey (such as Redbreast or Green Spot)?",
+    "options": [
+      "It is always heavily peated over coastal Irish turf",
+      "A mix of malted and unmalted barley in pot stills",
+      "It is distilled from 100% corn and aged in new charred oak",
+      "It must be aged inside ex-Guinness stout casks for five years"
+    ],
+    "correctIndex": 1,
+    "tip": "Born from an 18th-century British tax on malted barley, adding unmalted barley gives Irish Single Pot Still its signature creamy mouthfeel and lively spice."
+  },
+  {
+    "id": "spirit-hard-35",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Why are Jack Daniel’s Tennessee Honey and Tennessee Fire (35% ABV) legally whiskey liqueurs rather than straight Tennessee Whiskey?",
+    "options": [
+      "35% ABV and added flavourings make them liqueurs",
+      "They are distilled from wheat instead of corn",
+      "They are aged in used Scottish oak casks instead of new barrels",
+      "They are bottled outside the United States"
+    ],
+    "correctIndex": 0,
+    "tip": "True Tennessee Whiskey must be bottled at 40% ABV minimum with zero added flavouring or sweetener; honey and cinnamon expressions at 35% ABV are flavoured whiskey liqueurs."
+  },
+  {
+    "id": "spirit-hard-36",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which iconic Irish whiskey is triple-distilled at Midleton Distillery in County Cork and is the world’s best-selling Irish whiskey?",
+    "options": [
+      "Bushmills",
+      "Jameson",
+      "Tullamore D.E.W.",
+      "Teeling"
+    ],
+    "correctIndex": 1,
+    "tip": "Jameson blends smooth pot-still and grain whiskeys—triple distillation gives it its famous soft, approachable honeyed finish."
+  },
+  {
+    "id": "spirit-hard-37",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which historic distillery in County Antrim, Northern Ireland holds a royal distilling licence dating back to 1608?",
+    "options": [
+      "Midleton",
+      "Kilbeggan",
+      "Teeling",
+      "Bushmills"
+    ],
+    "correctIndex": 3,
+    "tip": "Old Bushmills Distillery celebrates its 1608 licence on every bottle and is renowned for triple-distilled Irish single malts and blends."
+  },
+  {
+    "id": "spirit-hard-38",
+    "category": "spirits",
+    "level": "hard",
+    "type": "true-false",
+    "prompt": "True or False: Under Canadian law, a bottle labelled \"Canadian Rye Whisky\" must contain at least 51% rye grain, just like American Rye.",
+    "correctAnswer": false,
+    "tip": "False! Unlike the US 51% rule, Canadian law treats \"Canadian Whisky\" and \"Canadian Rye Whisky\" as traditional synonyms with no mandatory 51% rye minimum."
+  },
+  {
+    "id": "spirit-hard-39",
+    "category": "spirits",
+    "level": "hard",
+    "type": "multi-select",
+    "prompt": "Under Japan’s stricter modern Japanese Whisky standards (in full effect since 2024), select ALL requirements for a bottle to qualify:",
+    "options": [
+      "Distilled in Japan using water sourced in Japan",
+      "Matured for at least 3 years in wooden casks in Japan",
+      "Aged exclusively in native Mizunara oak",
+      "Bottled in Japan at 40% ABV or higher"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "Modern Japanese whisky rules guarantee genuine domestic distillation, 3+ years of wooden cask ageing in Japan, and bottling in Japan at ≥40% ABV (any oak type is allowed)."
+  },
+  {
+    "id": "spirit-hard-40",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Before Japan’s 2024 labelling standards took full effect, why were some bottles marketed as \"Japanese whisky\" actually \"world blends\"?",
+    "options": [
+      "They were distilled purely from fermented rice sake",
+      "They legally had to blend 50% Kentucky Bourbon into every batch",
+      "Imported whisky bottled in Japan with local labels",
+      "They were aged for under six months in stainless-steel tanks"
+    ],
+    "correctIndex": 2,
+    "tip": "World blends (like Nikka From The Barrel or Suntory Ao) can be fantastic pours—just explain honestly when a bottle blends Scottish or world whiskies with Japanese spirit."
+  },
+  {
+    "id": "spirit-hard-41",
+    "category": "spirits",
+    "level": "hard",
+    "type": "true-false",
+    "prompt": "True or False: Nikka From The Barrel is bottled at a bold 51.4% ABV in an iconic square apothecary-style bottle.",
+    "correctAnswer": true,
+    "tip": "True! Nikka From The Barrel is a high-strength (51.4% ABV) rich blend of malt and grain whiskies—let guests know it packs more punch than standard 40%–43% pours."
+  },
+  {
+    "id": "spirit-hard-42",
+    "category": "spirits",
+    "level": "hard",
+    "type": "match-pairs",
+    "prompt": "Match each landmark Japanese whisky founder or distillery to its milestone:",
+    "pairs": [
+      {
+        "left": "Shinjiro Torii (Suntory)",
+        "right": "Opened Yamazaki near Kyoto in 1923"
+      },
+      {
+        "left": "Masataka Taketsuru (Nikka)",
+        "right": "Founded coastal Yoichi in Hokkaido in 1934"
+      },
+      {
+        "left": "Hakushu Distillery",
+        "right": "Suntory’s crisp forest distillery in the Alps"
+      }
+    ],
+    "tip": "Torii launched Yamazaki in 1923 with Scotland-trained Taketsuru; Taketsuru later went north to Hokkaido to build Nikka’s smoky, coastal Yoichi distillery."
+  },
+  {
+    "id": "spirit-hard-43",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Why do individual Japanese distilleries like Yamazaki operate so many different copper pot-still shapes under one roof?",
+    "options": [
+      "Japanese law forbids owning two stills of identical shape",
+      "Houses rarely swap casks, so each crafts variety",
+      "Each still shape is restricted to a different grain like rice or corn",
+      "Native Mizunara casks only hold spirit from wide-necked stills"
+    ],
+    "correctIndex": 1,
+    "tip": "Unlike Scotland where distilleries freely trade casks for blending, Japanese houses stay self-sufficient by creating light, medium, and heavy malts inside their own stillhouses."
+  },
+  {
+    "id": "spirit-hard-44",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Why is native Japanese Mizunara oak so rare and expensive for whisky ageing?",
+    "options": [
+      "200-year growth and porous leaky wood, rich spice",
+      "It grows only on Mount Fuji and requires a royal harvest permit",
+      "It can only be used once before turning whisky bitter and green",
+      "It imparts heavy medicinal peat smoke without needing a kiln"
+    ],
+    "correctIndex": 0,
+    "tip": "Mizunara oak is notoriously leaky and difficult for coopers to bend, but rewards long ageing with signature incense, coconut, and sandalwood warmth."
+  },
+  {
+    "id": "spirit-hard-45",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "When a Latin-style rum carries a number like \"23\" under a Sistema Solera method (such as Zacapa 23), what should a bartender clarify?",
+    "options": [
+      "The youngest rum in the bottle spent 23 full years in oak",
+      "23 is the exact average age of every barrel in the batch",
+      "23 is the number of Caribbean islands contributing to the blend",
+      "Oldest solera tier blended with younger rums"
+    ],
+    "correctIndex": 3,
+    "tip": "Unlike Scotch where an age statement equals the youngest drop, Solera numbers reflect fractional cascading blends containing much younger rums alongside older drops."
+  },
+  {
+    "id": "spirit-hard-46",
+    "category": "spirits",
+    "level": "hard",
+    "type": "multi-select",
+    "prompt": "Select ALL famous rum brands that originate from Jamaica:",
+    "options": [
+      "Appleton Estate",
+      "Wray & Nephew",
+      "Mount Gay",
+      "Hampden Estate"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "Appleton Estate, Wray & Nephew, and Hampden Estate are iconic Jamaican rum producers; Mount Gay (founded 1703) comes from Barbados."
+  },
+  {
+    "id": "spirit-hard-47",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What does \"Black Tot Day\" (31 July 1970) commemorate in British rum history?",
+    "options": [
+      "The first shipment of Caribbean molasses arriving in London",
+      "Final day of the Royal Navy daily rum ration",
+      "The founding of Mount Gay Distillery in Barbados",
+      "The invention of black spiced rum in Trinidad"
+    ],
+    "correctIndex": 1,
+    "tip": "For over 300 years British sailors received a daily rum \"tot\" until 31 July 1970—sailors wore black armbands and piped the final ration over the side."
+  },
+  {
+    "id": "spirit-hard-48",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which country produces Diplomatico Reserva Exclusiva, known for its lush, sweet toffee, orange peel, and dark-chocolate sipping style?",
+    "options": [
+      "Jamaica",
+      "Barbados",
+      "Venezuela",
+      "Martinique"
+    ],
+    "correctIndex": 2,
+    "tip": "Venezuela’s Diplomatico Reserva Exclusiva is a crowd-pleasing, velvety sipping rum—great for guests who find dry Scotch or Barbados rum too sharp."
+  },
+  {
+    "id": "spirit-hard-49",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "In Jamaican rum production, what is \"dunder\" and why do distillers use it?",
+    "options": [
+      "Charred oak dust added to barrels to darken white rum",
+      "Spiced brown cane syrup stirred in right before bottling",
+      "Dried coconut husk burned under the copper pot still",
+      "Recycled acidic stillage boosting tropical funk"
+    ],
+    "correctIndex": 3,
+    "tip": "Dunder works a bit like bourbon’s sour mash—creating intense overripe banana, pineapple, and savoury tropical \"funk\" (hogo) prized in Jamaican pot-still rum."
+  },
+  {
+    "id": "spirit-hard-50",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which famous dark spiced rum takes its name from a legendary sea monster and is known for bold molasses, vanilla, and cinnamon notes?",
+    "options": [
+      "The Kraken",
+      "Havana Club 7",
+      "Mount Gay XO",
+      "El Dorado 12"
+    ],
+    "correctIndex": 0,
+    "tip": "The Kraken is a richly spiced black rum (typically 40% ABV in the UK) with deep treacle, clove, ginger, and vanilla notes."
+  },
+  {
+    "id": "spirit-hard-51",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Why are Demerara rums (such as El Dorado from Guyana) celebrated for their rich, smoky treacle and coffee depth?",
+    "options": [
+      "Guyana is the only Caribbean country that smokes cane over peat",
+      "Rare heritage wooden pot and Coffey stills",
+      "Demerara rum must be aged at least 25 years in port pipes",
+      "It is distilled from dark roasted coffee beans and cane juice"
+    ],
+    "correctIndex": 1,
+    "tip": "Guyana’s Diamond Distillery saved historic Greenheart-wood stills from old Demerara River sugar estates—giving its rums unmistakable burnt-sugar and espresso richness."
+  },
+  {
+    "id": "spirit-hard-52",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What is Brazilian Cachaça distilled from, making it closer in heritage to Rhum Agricole than to standard molasses rum?",
+    "options": [
+      "Roasted blue agave hearts",
+      "Dark blackstrap molasses",
+      "Fresh-pressed sugarcane juice",
+      "Fermented tropical pineapple juice"
+    ],
+    "correctIndex": 2,
+    "tip": "Cachaça is Brazil’s national spirit—distilled exclusively from fresh sugarcane juice (never molasses), giving lively grassy, bright, fruity notes."
+  },
+  {
+    "id": "spirit-hard-53",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which famous rum producer in Barbados (founded in 1703) is widely regarded as the oldest commercial rum distillery in the world?",
+    "options": [
+      "Appleton Estate",
+      "Bacardí",
+      "Havana Club",
+      "Mount Gay"
+    ],
+    "correctIndex": 3,
+    "tip": "Mount Gay’s surviving land deed dates to 1703 in Barbados, crafting dry, polished, toasted-coconut and vanilla rums."
+  },
+  {
+    "id": "spirit-hard-54",
+    "category": "spirits",
+    "level": "hard",
+    "type": "match-pairs",
+    "prompt": "Match each famous rum brand to its island or country of origin:",
+    "pairs": [
+      {
+        "left": "Havana Club",
+        "right": "Cuba"
+      },
+      {
+        "left": "El Dorado",
+        "right": "Guyana"
+      },
+      {
+        "left": "Clément",
+        "right": "Martinique"
+      }
+    ],
+    "tip": "Havana Club (crisp Cuban column style), El Dorado (rich Guyanese Demerara), and Clément (grassy Martinique agricole) span the three great rum traditions."
+  },
+  {
+    "id": "spirit-hard-55",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What does the four-digit \"NOM\" number printed on every authentic bottle of Tequila tell bar staff?",
+    "options": [
+      "The year the agave plants were harvested",
+      "The registered Mexican distillery that made it",
+      "The percentage of Blue Weber agave inside the bottle",
+      "The number of months the Tequila rested in oak"
+    ],
+    "correctIndex": 1,
+    "tip": "Looking up a Tequila’s NOM (Norma Oficial Mexicana) code shows which distillery actually made it—handy for spotting heritage estates versus contract brands."
+  },
+  {
+    "id": "spirit-hard-56",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Beyond using 100% Blue Weber agave, what bottling rule separates \"100% de Agave\" Tequila from \"Mixto\" Tequila?",
+    "options": [
+      "Mixto cannot legally be aged into Reposado or Añejo styles",
+      "Both must always be bottled exclusively in Jalisco, Mexico",
+      "100% Agave bottles in Mexico; Mixto ships bulk",
+      "Mixto must be bottled above 50% ABV; 100% de Agave is capped at 38% ABV"
+    ],
+    "correctIndex": 2,
+    "tip": "100% de Agave Tequila must be bottled inside Mexico’s regulated region, whereas Mixto (minimum 51% agave sugars) can be exported in tankers and bottled overseas."
+  },
+  {
+    "id": "spirit-hard-57",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "How is a \"Cristalino\" Tequila made, and why does it taste smooth and oaky despite looking crystal clear?",
+    "options": [
+      "Unaged Blanco is distilled five times through volcanic sand",
+      "Blanco Tequila is rested three years in glass jars to avoid wood tint",
+      "White rum is blended into aged Reposado to lighten its colour",
+      "Aged Tequila charcoal-filtered to look clear"
+    ],
+    "correctIndex": 3,
+    "tip": "Cristalino strips amber barrel colour with activated charcoal while leaving smooth vanilla-oak notes behind—popular for neat sipping over ice."
+  },
+  {
+    "id": "spirit-hard-58",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What is a \"Tahona\" in traditional artisanal Tequila and Mezcal production?",
+    "options": [
+      "A heavy volcanic stone wheel used to crush cooked agave piñas",
+      "A copper pot still lined with oak staves",
+      "A sharp curved blade used to slice off spiky agave leaves",
+      "A charred Mexican oak barrel used for Extra Añejo"
+    ],
+    "correctIndex": 0,
+    "tip": "Crushing cooked agave gently with a giant stone tahona wheel preserves rich sweet juices and earthy fibres—often highlighted on craft bottles like Olmeca Altos or Fortaleza."
+  },
+  {
+    "id": "spirit-hard-59",
+    "category": "spirits",
+    "level": "hard",
+    "type": "true-false",
+    "prompt": "True or False: Even a bottle labelled \"100% de Agave\" Tequila may legally contain up to 1% of undisclosed mellowing additives (such as caramel, oak extract, or sugar syrup).",
+    "correctAnswer": true,
+    "tip": "True! That small legal allowance explains why some aged Tequilas taste unusually sweet or cupcake-vanilla—whereas \"additive-free\" craft brands taste cleaner and more agave-forward."
+  },
+  {
+    "id": "spirit-hard-60",
+    "category": "spirits",
+    "level": "hard",
+    "type": "match-pairs",
+    "prompt": "Match each traditional agave term to its meaning:",
+    "pairs": [
+      {
+        "left": "Jimador",
+        "right": "Skilled farmer who harvests agave piñas"
+      },
+      {
+        "left": "Horno",
+        "right": "Brick oven used to slow-steam Tequila agave"
+      },
+      {
+        "left": "Palenque",
+        "right": "Traditional small-scale Mezcal distillery"
+      }
+    ],
+    "tip": "Knowing jimador (harvester), horno (brick steam oven), and palenque (Mezcal distillery) makes talking about craft agave spirits effortless."
+  },
+  {
+    "id": "spirit-hard-61",
+    "category": "spirits",
+    "level": "hard",
+    "type": "odd-one-out",
+    "prompt": "Three of these are official growing crus of Cognac, while one is an Armagnac region instead. Spot the odd one out.",
+    "options": [
+      "Grande Champagne",
+      "Borderies",
+      "Ténarèze",
+      "Fins Bois"
+    ],
+    "correctIndex": 2,
+    "tip": "Ténarèze is one of Armagnac’s three sub-regions (alongside Bas-Armagnac and Haut-Armagnac). Grande Champagne, Petite Champagne, Borderies, and Fins Bois are Cognac crus."
+  },
+  {
+    "id": "spirit-hard-62",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which white grape variety makes up roughly 98% of Cognac’s vineyards because its crisp, high-acid wine distils so cleanly?",
+    "options": [
+      "Ugni Blanc (Trebbiano)",
+      "Chardonnay",
+      "Sauvignon Blanc",
+      "Riesling"
+    ],
+    "correctIndex": 0,
+    "tip": "Ugni Blanc yields thin, high-acid, low-ABV wine that resists spoilage without sulphur—perfect for double distillation in copper Charentais stills."
+  },
+  {
+    "id": "spirit-hard-63",
+    "category": "spirits",
+    "level": "hard",
+    "type": "match-pairs",
+    "prompt": "Match each famous brandy house or style to its home country:",
+    "pairs": [
+      {
+        "left": "Hennessy & Rémy Martin",
+        "right": "France (Cognac)"
+      },
+      {
+        "left": "Torres 10 & Carlos I",
+        "right": "Spain (Brandy)"
+      },
+      {
+        "left": "Metaxa",
+        "right": "Greece (amber brandy-wine spirit)"
+      }
+    ],
+    "tip": "Hennessy and Rémy Martin anchor Cognac, Carlos I and Torres lead Spanish brandy, and Greek Metaxa blends aged wine distillates with sweet Muscat wine and rose petals."
+  },
+  {
+    "id": "spirit-hard-64",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "In Cognac, which tier sits between VSOP (min 4 years) and XO (min 10 years), requiring a minimum of 6 years in oak?",
+    "options": [
+      "VS",
+      "Hors d’Âge",
+      "Napoléon",
+      "Fine Champagne"
+    ],
+    "correctIndex": 2,
+    "tip": "When XO moved up to 10 years minimum in 2018, Napoléon stayed at 6 years minimum—offering rich, mature sipping quality at a friendlier price than XO."
+  },
+  {
+    "id": "spirit-hard-65",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "How do Cognac’s Charentais pot still and Armagnac’s traditional column still shape their flavours differently?",
+    "options": [
+      "Armagnac distils to 96% ABV for neutral lightness; Cognac is rustic",
+      "Both regions use identical double pot stills, differing only in grapes",
+      "Cognac distils grape skins; Armagnac distils fermented apple cider",
+      "Cognac double-distils; Armagnac single-distils"
+    ],
+    "correctIndex": 3,
+    "tip": "Cognac’s double pot distillation creates lifted floral elegance, while Armagnac’s single pass at lower proof keeps richer prune, spice, and earthy weight."
+  },
+  {
+    "id": "spirit-hard-66",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which famous Normandy Calvados appellation requires double distillation in pot stills and is prized for delicate, long-ageing apple elegance?",
+    "options": [
+      "Calvados Pays d’Auge",
+      "Calvados Domfrontais",
+      "Bas-Armagnac",
+      "Grande Champagne"
+    ],
+    "correctIndex": 0,
+    "tip": "Calvados Pays d’Auge is Normandy’s prestige apple-brandy sub-region (whereas Calvados Domfrontais is famed for using at least 30% pears)."
+  },
+  {
+    "id": "spirit-hard-67",
+    "category": "spirits",
+    "level": "hard",
+    "type": "odd-one-out",
+    "prompt": "Three of these are grape-pomace brandies distilled from leftover grape skins and stems, while one is distilled from whole wine. Spot the odd one out.",
+    "options": [
+      "Cognac",
+      "Italian Grappa",
+      "French Marc",
+      "Spanish Orujo"
+    ],
+    "correctIndex": 0,
+    "tip": "Grappa (Italy), Marc (France), and Orujo (Spain) are pomace brandies made from leftover pressed grape skins; Cognac is distilled from clear white wine."
+  },
+  {
+    "id": "spirit-hard-68",
+    "category": "spirits",
+    "level": "hard",
+    "type": "multi-select",
+    "prompt": "Select ALL classic characteristics of authentic Peruvian Pisco:",
+    "options": [
+      "Distilled from fermented grape juice (wine)",
+      "Zero water added after distillation",
+      "Aged for at least 4 years in toasted oak barrels",
+      "Bottled clear with bright floral grape aroma"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "Peruvian Pisco forbids wood ageing, colouring, and dilution water—it is distilled directly to bottling strength (38%–48% ABV) for pure, aromatic grape lift."
+  },
+  {
+    "id": "spirit-hard-69",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What does the French tasting word \"rancio\" describe in very old XO or Hors d’Âge Cognac?",
+    "options": [
+      "A spoiled, vinegary fault from a leaking cork",
+      "Sharp, green unripe-grape acidity in young VS Cognac",
+      "Burnt sulphur smoke from overheating the copper still",
+      "Prized walnut, dried fruit, and leather depth"
+    ],
+    "correctIndex": 3,
+    "tip": "Despite sounding like \"rancid\", rancio is a treasured sign of long, slow oak ageing in top Cognacs, Armagnacs, and old sherries."
+  },
+  {
+    "id": "spirit-hard-70",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What is the signature flavour of the French liqueur St-Germain, housed in an ornate fluted Art Deco bottle?",
+    "options": [
+      "Fresh hand-picked elderflowers",
+      "Sweet black raspberries and vanilla",
+      "Bitter Seville orange peel and Cognac",
+      "Roasted Piedmont hazelnuts and cocoa"
+    ],
+    "correctIndex": 0,
+    "tip": "St-Germain (20% ABV) captures delicate spring elderflower blossoms—giving pear, lychee, and floral sweetness."
+  },
+  {
+    "id": "spirit-hard-71",
+    "category": "spirits",
+    "level": "hard",
+    "type": "multi-select",
+    "prompt": "Select ALL liqueurs below that are traditionally built on a Whisky or Brandy base rather than neutral spirit:",
+    "options": [
+      "Grand Marnier",
+      "Drambuie",
+      "Limoncello",
+      "Baileys"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "Grand Marnier uses Cognac, Drambuie uses aged Scotch with heather honey and spices, and Baileys uses Irish whiskey—whereas Limoncello steeps lemon zest in neutral spirit."
+  },
+  {
+    "id": "spirit-hard-72",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Why must authentic Limoncello producers peel ONLY the bright yellow outer skin of the lemon and avoid the white pith underneath?",
+    "options": [
+      "The white pith prevents sugar from dissolving in alcohol",
+      "White pith makes the liqueur harshly bitter",
+      "The white pith turns the liqueur cloudy brown overnight",
+      "Only the yellow skin contains natural alcohol"
+    ],
+    "correctIndex": 1,
+    "tip": "Thinly shaved yellow zest (traditionally from Sorrento or Amalfi lemons) delivers bright perfume without astringent pith bitterness."
+  },
+  {
+    "id": "spirit-hard-73",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What major ingredient change did Campari make in 2006 that matters for vegan guests at the bar?",
+    "options": [
+      "It added wildflower honey to soften bitterness, making it non-vegan",
+      "It began fining the herbal infusion with fish isinglass",
+      "Swapped insect cochineal dye for vegan colour",
+      "It switched to a dairy-whey neutral spirit base"
+    ],
+    "correctIndex": 2,
+    "tip": "Campari’s crimson hue historically came from crushed cochineal insects (carmine/E120); modern UK/EU Campari uses synthetic red dye and is vegan-friendly."
+  },
+  {
+    "id": "spirit-hard-74",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What style of Italian spirit is Fernet-Branca, famous among bartenders as a bold after-dinner digestif?",
+    "options": [
+      "Intensely bitter, menthol-herbal Italian amaro",
+      "A sweet, creamy pistachio liqueur from Sicily",
+      "A light 11% ABV bright orange aperitif",
+      "A sweet white vermouth flavoured with vanilla blossom"
+    ],
+    "correctIndex": 0,
+    "tip": "Fernet-Branca (39% ABV) is a fiercely bitter, bracing Milanese amaro with saffron, myrrh, rhubarb, and peppermint notes—warn newcomers before pouring!"
+  },
+  {
+    "id": "spirit-hard-75",
+    "category": "spirits",
+    "level": "hard",
+    "type": "match-pairs",
+    "prompt": "Match each classic back-bar liqueur to its signature flavour:",
+    "pairs": [
+      {
+        "left": "Chambord",
+        "right": "French black raspberry & vanilla"
+      },
+      {
+        "left": "Midori",
+        "right": "Bright green Japanese melon"
+      },
+      {
+        "left": "Drambuie",
+        "right": "Scottish heather honey, herbs & Scotch"
+      }
+    ],
+    "tip": "Spotting Chambord (orb bottle, raspberry), Midori (bright green melon), and Drambuie (golden honey-spiced Scotch) speeds up after-dinner recommendations."
+  },
+  {
+    "id": "spirit-hard-76",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "A guest with a tree-nut allergy asks about Disaronno Amaretto’s marzipan aroma. What actually gives Disaronno its almond taste?",
+    "options": [
+      "Toasted Sicilian almonds and walnuts steeped in brandy",
+      "Apricot kernel oil rather than tree nuts",
+      "Roasted Piedmont hazelnuts blended with sweet vanilla",
+      "Crushed pistachio shells macerated in grappa"
+    ],
+    "correctIndex": 1,
+    "tip": "Disaronno derives its almond-marzipan flavour from apricot kernel oil rather than tree nuts—though guests with severe allergies should always check the label/allergen chart."
+  },
+  {
+    "id": "spirit-hard-77",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Which golden Spanish liqueur from Cartagena is famous for its lush sweet vanilla and Mediterranean citrus recipe of secret herbs and fruits?",
+    "options": [
+      "Galliano",
+      "Bénédictine",
+      "Licor 43",
+      "Pacharán"
+    ],
+    "correctIndex": 2,
+    "tip": "Licor 43 (\"Cuarenta y Tres\", 31% ABV) is lush, silky, and vanilla-custard forward—delicious simply over ice or paired with espresso."
+  },
+  {
+    "id": "spirit-hard-78",
+    "category": "spirits",
+    "level": "hard",
+    "type": "odd-one-out",
+    "prompt": "Three of these Caribbean-branded bottles legally qualify as full-strength \"Rum\" in the UK, while one is legally a lower-strength flavoured liqueur/spirit drink. Spot the odd one out.",
+    "options": [
+      "Mount Gay Eclipse",
+      "Malibu Original",
+      "Havana Club 3 Años",
+      "Appleton Estate Signature"
+    ],
+    "correctIndex": 1,
+    "tip": "At 21% ABV with added sugar and coconut flavouring, Malibu is legally a coconut rum liqueur/spirit drink—not a full-strength 37.5%+ rum."
+  },
+  {
+    "id": "spirit-hard-79",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "What happens when you pour Baileys Original Irish Cream alongside acidic mixers like lime juice or tonic water?",
+    "options": [
+      "It turns bright emerald green from natural tannins",
+      "The dairy cream curdles immediately on contact with acid",
+      "It loses all alcohol content within two minutes",
+      "It foams up like a draught pint of Guinness"
+    ],
+    "correctIndex": 1,
+    "tip": "Because Baileys contains real Irish dairy cream, high acidity curdles it—always serve it neat, over ice, or with coffee rather than citrus."
+  },
+  {
+    "id": "spirit-hard-80",
+    "category": "spirits",
+    "level": "hard",
+    "prompt": "Who crafts Green and Yellow Chartreuse using a secret 130-botanical recipe in the French Alps?",
+    "options": [
+      "Benedictine monks in Normandy",
+      "Trappist monks in southern Belgium",
+      "Italian vermouth makers in Turin",
+      "Carthusian monks in France"
+    ],
+    "correctIndex": 3,
+    "tip": "Only two Carthusian monks know the full 130-herb recipe: Green Chartreuse is fiery and piney at 55% ABV, while Yellow Chartreuse is softer and honeyed at 43% ABV."
+  },
+  {
+    "id": "spirit-extreme-01",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Why have distillers used copper stills for centuries when making whisky, gin, and fine spirits?",
+    "options": [
+      "Copper reacts with foul sulphur compounds to keep the spirit clean",
+      "Copper adds natural amber colour during the first distillation",
+      "Copper raises the alcohol strength automatically above 96% ABV",
+      "Copper prevents ethanol from boiling until 100°C is reached"
+    ],
+    "correctIndex": 0,
+    "tip": "Copper acts as a natural purifier—it strips out meaty, eggy sulphur off-notes during distillation so the finished spirit tastes crisp and clean."
+  },
+  {
+    "id": "spirit-extreme-02",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "true-false",
+    "prompt": "True or False: Reyka Vodka from Iceland is filtered through natural volcanic lava rocks using glacial spring water.",
+    "correctAnswer": true,
+    "tip": "True! Reyka is small-batch distilled in Borgarnes using geothermal energy and filtered through porous Icelandic lava rock for crisp mineral smoothness."
+  },
+  {
+    "id": "spirit-extreme-03",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "multi-select",
+    "prompt": "Under official Polish Vodka (Polska Wódka) heritage rules, select ALL raw materials legally permitted as the base:",
+    "options": [
+      "Polish sugar-beet molasses",
+      "Polish cereal grains (like rye or wheat)",
+      "Polish orchard apples",
+      "Polish potatoes"
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "tip": "Authentic Polish Vodka GI must be made solely from Polish-grown traditional grains (rye, wheat, barley, oats, triticale) or Polish potatoes."
+  },
+  {
+    "id": "spirit-extreme-04",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which famous American craft vodka is distilled six times in pot stills from 100% yellow corn in Austin, Texas?",
+    "options": [
+      "Ketel One",
+      "Belvedere",
+      "Tito’s Handmade Vodka",
+      "Skyy Vodka"
+    ],
+    "correctIndex": 2,
+    "tip": "Tito’s is distilled from corn rather than wheat or rye, giving a naturally soft, subtly sweet finish—and it is certified gluten-free."
+  },
+  {
+    "id": "spirit-extreme-05",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which family-run Dutch distillery in Schiedam has crafted Ketel One Vodka for over 300 years?",
+    "options": [
+      "Bols Distillery",
+      "Nolet Distillery",
+      "De Kuyper Distillery",
+      "Bolsward Distillery"
+    ],
+    "correctIndex": 1,
+    "tip": "The Nolet family (founded 1691 in Schiedam) named Ketel One after their original coal-fired copper pot still, Distilleerketel #1."
+  },
+  {
+    "id": "spirit-extreme-06",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "odd-one-out",
+    "prompt": "Three of these spirits are unaged neutral vodkas, while one is a traditional caraway- and dill-flavoured Nordic spirit. Spot the odd one out.",
+    "options": [
+      "Absolut",
+      "Reyka",
+      "Finlandia",
+      "Linie Aquavit"
+    ],
+    "correctIndex": 3,
+    "tip": "Aquavit is Scandinavia’s spiced botanical spirit (led by caraway or dill)—Linie Aquavit is famously matured in oak casks shipped across the Equator and back."
+  },
+  {
+    "id": "spirit-extreme-07",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "How did Britain’s Gin Act 1751 finally curb London’s chaotic \"Gin Craze\"?",
+    "options": [
+      "It banned all juniper berry imports across Britain for twenty years",
+      "It raised licence fees and barred distillers from unlicensed shops",
+      "It capped all British gin strength at 30% ABV nationwide",
+      "It forced every London distiller to relocate north to Scotland"
+    ],
+    "correctIndex": 1,
+    "tip": "By restricting sales to respectable licensed premises, the 1751 Act ended illicit back-street dram shops and paved the way for quality London distilleries."
+  },
+  {
+    "id": "spirit-extreme-08",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which iconic London Dry gin is famously distilled using just four core botanicals: juniper, coriander, angelica root, and liquorice?",
+    "options": [
+      "Bombay Sapphire",
+      "Beefeater",
+      "Hendrick’s",
+      "Tanqueray"
+    ],
+    "correctIndex": 3,
+    "tip": "Charles Tanqueray’s 1830 recipe proves less can be more—its bold, punchy four-botanical balance makes it a benchmark classic dry gin."
+  },
+  {
+    "id": "spirit-extreme-09",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Where is Bombay Sapphire distilled inside its famous glasshouse botanical complex?",
+    "options": [
+      "Laverstoke Mill, Hampshire",
+      "Kennington, South London",
+      "Chiswick, West London",
+      "Plymouth, Devon"
+    ],
+    "correctIndex": 0,
+    "tip": "Bombay Sapphire distils at historic Laverstoke Mill in Hampshire using vapour-infusion Carterhead stills across 10 exotic botanicals."
+  },
+  {
+    "id": "spirit-extreme-10",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which pioneering West London craft distiller won a historic licence in 2009 to launch London’s first new copper pot still in nearly 200 years?",
+    "options": [
+      "Beefeater",
+      "Hayman’s",
+      "Sipsmith",
+      "Gordon’s"
+    ],
+    "correctIndex": 2,
+    "tip": "Sipsmith’s 2009 launch in Hammersmith/Chiswick overturned old minimum-still-size laws and sparked the entire modern British craft gin boom."
+  },
+  {
+    "id": "spirit-extreme-11",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which famous London Dry gin has been distilled in Kennington, South London using 9 botanicals including Seville orange and lemon peel?",
+    "options": [
+      "Beefeater",
+      "Tanqueray",
+      "Bombay Sapphire",
+      "Plymouth Gin"
+    ],
+    "correctIndex": 0,
+    "tip": "Beefeater steeps its 9 botanicals in neutral spirit for a full 24 hours before distillation, creating bold citrus-and-juniper richness."
+  },
+  {
+    "id": "spirit-extreme-12",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "odd-one-out",
+    "prompt": "Three of these are classic dry English gins, while one is a richly spiced, juniper-and-cardamom French grape-based gin. Spot the odd one out.",
+    "options": [
+      "Beefeater",
+      "G’Vine Floraison",
+      "Sipsmith",
+      "Hayman’s London Dry"
+    ],
+    "correctIndex": 1,
+    "tip": "G’Vine Floraison is crafted in France’s Cognac region from neutral grape spirit and rare vine blossoms—giving a silky, floral twist on gin."
+  },
+  {
+    "id": "spirit-extreme-13",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "true-false",
+    "prompt": "True or False: In Dutch Genever, \"Oude\" (old) and \"Jonge\" (young) refer to the recipe style and malt-wine percentage, not how many years the bottle spent in oak.",
+    "correctAnswer": true,
+    "tip": "True! \"Oude\" means the older, richer recipe (≥15% malty grain \"malt wine\"), while \"Jonge\" is the newer, lighter, more neutral style."
+  },
+  {
+    "id": "spirit-extreme-14",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which famous historical event is linked to Plymouth Gin’s 1431 Black Friars Distillery in Devon?",
+    "options": [
+      "Pilgrim Fathers stayed before the Mayflower",
+      "Arthur Guinness signed his 9,000-year brewery lease in its cellar",
+      "Charles Tanqueray invented the column still in its courtyard",
+      "King Edward VII brewed the first batch of The King’s Ginger there"
+    ],
+    "correctIndex": 0,
+    "tip": "Plymouth’s Refectory Room dates back to 1431, and local history records the Pilgrim Fathers spending their final night in England there in 1620."
+  },
+  {
+    "id": "spirit-extreme-15",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What is \"Barr Hill\" or \"Cask-Rested\" / \"Yellow Gin\" known for on a specialist gin shelf?",
+    "options": [
+      "It is distilled exclusively from fermented honey and apples",
+      "It is infused with saffron and bottled below 25% ABV",
+      "Resting gin in oak casks adds pale gold hue and gentle vanilla spice",
+      "It is made without any juniper berries for whisky drinkers"
+    ],
+    "correctIndex": 2,
+    "tip": "Oak-aged or cask-rested gins (like Citadelle Réserve or Bathtub Cask-Aged) bridge crisp botanical gin and smooth sipping whisky."
+  },
+  {
+    "id": "spirit-extreme-16",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "multi-select",
+    "prompt": "Select ALL gins below that are distilled in Japan:",
+    "options": [
+      "Roku Gin (Suntory)",
+      "Ki No Bi (Kyoto Distillery)",
+      "Monkey 47",
+      "Nikka Coffey Gin"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "tip": "Roku, Ki No Bi (rice-spirit Kyoto dry gin), and Nikka Coffey Gin (yuzu & sansho pepper) showcase Japanese botanicals; Monkey 47 comes from Germany’s Black Forest."
+  },
+  {
+    "id": "spirit-extreme-17",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What flavour note does orris root (dried iris rhizome) contribute to classic gin recipes?",
+    "options": [
+      "Sharp cayenne chilli heat and smoky black pepper",
+      "Delicate violet florals while acting as a fixative for aromas",
+      "Bright sour lime acidity and bitter grapefruit pith",
+      "Thick sweet treacle and dark roasted espresso"
+    ],
+    "correctIndex": 1,
+    "tip": "Like angelica root, dried orris root binds volatile citrus and juniper aromas together while adding a faint powdery violet note."
+  },
+  {
+    "id": "spirit-extreme-18",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "multi-select",
+    "prompt": "Select ALL Islay distilleries known primarily for UNPEATED or lightly peated house-style flagship malts:",
+    "options": [
+      "Bunnahabhain",
+      "Bruichladdich (Classic Laddie)",
+      "Laphroaig",
+      "Ardbeg"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "tip": "Not every Islay whisky is a smoke bomb! Bunnahabhain (sherry-nutty) and Bruichladdich’s Classic Laddie (floral, unpeated) surprise guests who think Islay always means heavy peat."
+  },
+  {
+    "id": "spirit-extreme-19",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which Scottish island archipelago is home to Highland Park Single Malt, famed for aromatic heather peat and sherry-oak balance?",
+    "options": [
+      "Islay",
+      "Isle of Skye",
+      "Isle of Arran",
+      "Orkney"
+    ],
+    "correctIndex": 3,
+    "tip": "Highland Park on Orkney burns treeless, heather-rich island peat—giving sweet, floral heather smoke rather than Islay’s medicinal seaweed smoke."
+  },
+  {
+    "id": "spirit-extreme-20",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "How does the height and shape of a Scotch copper pot still generally influence the spirit’s body?",
+    "options": [
+      "Tall stills = lighter; squat stills = heavier",
+      "Short, squat stills yield lighter, floral spirit; tall stills yield oily heavy body",
+      "Still height only changes the final alcohol strength, never the flavour",
+      "Tall stills add heavy peat smoke; short stills remove all oak colour"
+    ],
+    "correctIndex": 0,
+    "tip": "In tall stills (like Glenmorangie), heavier vapours condense and fall back down (\"reflux\"), so only light, floral spirits reach the top; short stills (like Macallan) give richer, oilier weight."
+  },
+  {
+    "id": "spirit-extreme-21",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "true-false",
+    "prompt": "True or False: A \"First-Fill\" sherry or bourbon cask imparts bolder wood colour and flavour to Scotch whisky than a \"Refill\" cask.",
+    "correctAnswer": true,
+    "tip": "True! First-Fill means the first time Scotch whisky enters a freshly emptied bourbon or sherry barrel—packing maximum vanilla or dried-fruit punch."
+  },
+  {
+    "id": "spirit-extreme-22",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What actually is \"peat\", burned in Scottish kilns to give whiskies like Laphroaig and Lagavulin their smoky taste?",
+    "options": [
+      "Charred oak sawdust swept from cooperage floors",
+      "Dried coastal kelp and smoked Atlantic driftwood",
+      "Compressed, partially decayed bog moss, heather, and vegetation",
+      "Volcanic coal mined beneath the Scottish Lowlands"
+    ],
+    "correctIndex": 2,
+    "tip": "Cutting and burning dried bog peat beneath malted barley coats the grain in smoky compounds—coastal Islay peat tastes briny and medicinal, while Highland peat tastes earthy and heathery."
+  },
+  {
+    "id": "spirit-extreme-23",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which Speyside distillery is famous for maintaining its own traditional floor maltings and popularising \"DoubleWood\" cask finishing?",
+    "options": [
+      "Glenkinchie",
+      "The Balvenie",
+      "Talisker",
+      "Oban"
+    ],
+    "correctIndex": 1,
+    "tip": "The Balvenie (Dufftown, Speyside) finishes its honeyed ex-bourbon 12-Year-Old in European Oloroso sherry casks—a gold-standard intro to cask finishing."
+  },
+  {
+    "id": "spirit-extreme-24",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "odd-one-out",
+    "prompt": "Three of these Scottish distilleries are located on Scottish islands, while one is on the mainland. Spot the odd one out.",
+    "options": [
+      "Dalwhinnie",
+      "Talisker",
+      "Highland Park",
+      "Jura"
+    ],
+    "correctIndex": 0,
+    "tip": "Dalwhinnie sits high in the mainland Cairngorm mountains (famed for gentle heather honey), whereas Talisker (Skye), Highland Park (Orkney), and Jura are island malts."
+  },
+  {
+    "id": "spirit-extreme-25",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "match-pairs",
+    "prompt": "Match each celebrated Scotch distillery to its signature flavour cue:",
+    "pairs": [
+      {
+        "left": "Clynelish",
+        "right": "Beeswax, orchard fruit & coastal lift"
+      },
+      {
+        "left": "Glenfarclas",
+        "right": "Rich family-owned Oloroso sherry bomb"
+      },
+      {
+        "left": "Laphroaig",
+        "right": "Medicinal peat smoke, iodine & brine"
+      }
+    ],
+    "tip": "Knowing signature house cues—waxy Clynelish, sherried Glenfarclas, and medicinal Laphroaig—lets you nail guest recommendations instantly."
+  },
+  {
+    "id": "spirit-extreme-26",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What does \"cask finishing\" mean on a bottle of Scotch whisky?",
+    "options": [
+      "Blending two completed whiskies from different distilleries",
+      "Filtering matured whisky through activated charcoal",
+      "Bottling whisky straight from the barrel without adding water",
+      "Secondary ageing in Port, Rum, or Sherry casks"
+    ],
+    "correctIndex": 3,
+    "tip": "A whisky might age 10 years in ex-bourbon oak, then spend 6–24 months \"finishing\" in Port, Rum, or Sherry casks for an extra layer of fruit and spice."
+  },
+  {
+    "id": "spirit-extreme-27",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "true-false",
+    "prompt": "True or False: Johnnie Walker Blue Label is a 25-year-old Single Malt Scotch whisky from Speyside.",
+    "correctAnswer": false,
+    "tip": "False! Johnnie Walker Blue Label is a luxury No-Age-Statement Blended Scotch combining rare malt and grain whiskies from across Scotland."
+  },
+  {
+    "id": "spirit-extreme-28",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which famous blended Scotch takes its name from Scotland’s national game bird and blends Highland Park and Macallan among its malts?",
+    "options": [
+      "Chivas Regal",
+      "Ballantine’s",
+      "The Famous Grouse",
+      "Dewar’s"
+    ],
+    "correctIndex": 2,
+    "tip": "The Famous Grouse (founded in Perth in 1896) has long been one of Britain’s favourite house pours thanks to its smooth, malty, sherry-kissed balance."
+  },
+  {
+    "id": "spirit-extreme-29",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "match-pairs",
+    "prompt": "Match each pioneering world whisky distillery to its home nation:",
+    "pairs": [
+      {
+        "left": "Penderyn",
+        "right": "Wales"
+      },
+      {
+        "left": "Cotswolds Distillery",
+        "right": "England"
+      },
+      {
+        "left": "Kavalan",
+        "right": "Taiwan"
+      }
+    ],
+    "tip": "World whisky is booming—Wales’s Penderyn (Madeira-finished), England’s Cotswolds, and Taiwan’s tropical-aged Kavalan win global awards alongside Scotch."
+  },
+  {
+    "id": "spirit-extreme-30",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which Kentucky Bourbon—instantly recognisable by its spherical bottle and brass horse-and-jockey stopper—pioneered the modern Single Barrel Bourbon category in 1984?",
+    "options": [
+      "Wild Turkey 101",
+      "Blanton’s",
+      "Jim Beam Black",
+      "Knob Creek"
+    ],
+    "correctIndex": 1,
+    "tip": "Crafted at Buffalo Trace Distillery, Blanton’s features eight collectible horse-stopper letters spelling B-L-A-N-T-O-N-S."
+  },
+  {
+    "id": "spirit-extreme-31",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which Kentucky Bourbon brand is famous for using 10 distinct recipes (combining two mashbills and five proprietary yeast strains) to build its blends?",
+    "options": [
+      "Four Roses",
+      "Maker’s Mark",
+      "Woodford Reserve",
+      "Elijah Craig"
+    ],
+    "correctIndex": 0,
+    "tip": "Four Roses’ high-rye recipes and floral yeast strains give its Bourbons a bright, fruity, spicy lift compared with heavier caramel styles."
+  },
+  {
+    "id": "spirit-extreme-32",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "multi-select",
+    "prompt": "Select ALL famous \"Wheated Bourbons\" (using wheat instead of rye as the secondary flavouring grain):",
+    "options": [
+      "Maker’s Mark",
+      "W.L. Weller",
+      "Pappy Van Winkle",
+      "Bulleit Bourbon"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Maker’s Mark, Weller, and Pappy Van Winkle all swap spicy rye for soft winter wheat; Bulleit Bourbon is famously high-rye (~28% rye)."
+  },
+  {
+    "id": "spirit-extreme-33",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which popular Kentucky Bourbon finishes its aged whiskey in ruby Port wine barrels for subtle berry-and-chocolate warmth?",
+    "options": [
+      "Buffalo Trace",
+      "Wild Turkey 101",
+      "Eagle Rare",
+      "Angel’s Envy"
+    ],
+    "correctIndex": 3,
+    "tip": "Angel’s Envy (created by legendary master distiller Lincoln Henderson) is a brilliant recommendation for Scotch or Port lovers exploring Bourbon."
+  },
+  {
+    "id": "spirit-extreme-34",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "In Irish whiskey, how does Yellow Spot (12 Years Old) differ from sibling Green Spot in cask ageing?",
+    "options": [
+      "Adds Malaga sweet wine casks to bourbon & sherry",
+      "Yellow Spot is heavily peated over Islay turf for medicinal smoke",
+      "Yellow Spot is distilled from 100% corn in American column stills",
+      "Yellow Spot is bottled completely unaged straight off the copper still"
+    ],
+    "correctIndex": 0,
+    "tip": "The historic \"Spot\" whiskeys got their names from coloured paint daubs Dublin wine merchants Mitchell & Son marked on maturing casks (Blue, Green, Yellow, Red)."
+  },
+  {
+    "id": "spirit-extreme-35",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What strength is Wild Turkey 101 bottled at in UK ABV terms?",
+    "options": [
+      "50.5% ABV",
+      "40.0% ABV",
+      "45.0% ABV",
+      "57.5% ABV"
+    ],
+    "correctIndex": 0,
+    "tip": "US proof is double ABV, so 101 US proof equals a bold, spicy 50.5% ABV—a favourite high-rye powerhouse."
+  },
+  {
+    "id": "spirit-extreme-36",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "How does Jameson Black Barrel gain its deeper butterscotch, toasted-wood, and spice notes compared with standard Jameson?",
+    "options": [
+      "It is infused with dark molasses and vanilla syrup",
+      "It matures in double-charred (\"flame-charred\") bourbon barrels",
+      "It swaps malted barley for 100% smoky Scottish peat",
+      "It is bottled at 60% ABV straight from a single sherry butt"
+    ],
+    "correctIndex": 1,
+    "tip": "Double-charring bourbon barrels caramelises more wood sugars, giving Jameson Black Barrel richer vanilla, fudge, and warm spice while keeping Irish smoothness."
+  },
+  {
+    "id": "spirit-extreme-37",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which iconic purple-bagged Canadian whisky was originally created in 1939 to celebrate King George VI and Queen Elizabeth’s royal visit to Canada?",
+    "options": [
+      "Canadian Club",
+      "Lot 40",
+      "Forty Creek",
+      "Crown Royal"
+    ],
+    "correctIndex": 3,
+    "tip": "Crown Royal blends up to 50 distinct Canadian whiskies for velvety, crowd-pleasing vanilla and light rye warmth."
+  },
+  {
+    "id": "spirit-extreme-38",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "true-false",
+    "prompt": "True or False: In the United States, \"Proof\" is simply double the ABV percentage (so 80 US proof equals 40% ABV).",
+    "correctAnswer": true,
+    "tip": "True! Unlike the historic British proof scale (where 100 proof was ~57.15% ABV), modern US proof is always exactly 2 × ABV."
+  },
+  {
+    "id": "spirit-extreme-39",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "multi-select",
+    "prompt": "Select ALL true facts about Nikka Coffey Grain and Nikka Coffey Malt whiskies:",
+    "options": [
+      "They are named after Aeneas Coffey’s continuous column still",
+      "They are infused with roasted Japanese coffee beans",
+      "Coffey Malt is unusual because 100% malted barley runs through a column still",
+      "Both offer lush, sweet vanilla, corn/toffee, and silky body"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "tip": "Guests often assume \"Coffey\" means coffee-flavoured—explain that it honours Aeneas Coffey’s vintage 1960s Scottish column stills imported to Miyagikyo."
+  },
+  {
+    "id": "spirit-extreme-40",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What do the 24 facets sculpted around Suntory’s iconic Hibiki whisky bottle symbolise?",
+    "options": [
+      "The 24 distilleries owned by Suntory across Japan",
+      "The 24-year minimum age of every drop inside",
+      "The 24 micro-seasons of the traditional Japanese lunar calendar",
+      "The 24 copper pot stills operating inside Yamazaki"
+    ],
+    "correctIndex": 2,
+    "tip": "Hibiki means \"resonance\" in Japanese, and its 24 facets celebrate the 24 traditional seasonal shifts (\"sekki\") of Japan’s year."
+  },
+  {
+    "id": "spirit-extreme-41",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "true-false",
+    "prompt": "True or False: Nikka’s Yoichi Distillery in Hokkaido still heats its copper pot stills using traditional direct coal fires—a method almost extinct in Scotland.",
+    "correctAnswer": true,
+    "tip": "True! Hand-shovelled direct coal firing creates scorching caramelisation on the still floor, giving Yoichi its rich, oily, smoky maritime punch."
+  },
+  {
+    "id": "spirit-extreme-42",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "match-pairs",
+    "prompt": "Match each Japanese whisky bottle to its style:",
+    "pairs": [
+      {
+        "left": "Suntory Toki",
+        "right": "Light, crisp blend highlighting Hakushu & Chita"
+      },
+      {
+        "left": "Nikka From The Barrel",
+        "right": "Rich, bold 51.4% ABV square-bottle blend"
+      },
+      {
+        "left": "Chichibu",
+        "right": "Cult craft single malt by Ichiro Akuto"
+      }
+    ],
+    "tip": "Toki shines crisp and citrusy over ice or soda; Nikka From The Barrel delivers rich 51.4% depth; Chichibu is Japan’s legendary modern craft distillery."
+  },
+  {
+    "id": "spirit-extreme-43",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What flavour nuance does a rare Japanese \"Sakura\" (cherry blossom wood) cask finish add to whisky?",
+    "options": [
+      "Heavy tarry campfire smoke and briny seaweed",
+      "Delicate cherry blossom and light herbal spice",
+      "Thick burnt-sugar molasses and roasted espresso",
+      "Sharp juniper pine and bitter grapefruit pith"
+    ],
+    "correctIndex": 1,
+    "tip": "Alongside Mizunara oak, Japanese distillers occasionally finish whisky in native Sakura wood for floral, aromatic spice."
+  },
+  {
+    "id": "spirit-extreme-44",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which Japanese whisky house created the cult \"Mars\" single malts at Japan’s highest-altitude distillery in Nagano?",
+    "options": [
+      "Hombo Shuzo",
+      "Suntory",
+      "Nikka",
+      "Kirin"
+    ],
+    "correctIndex": 0,
+    "tip": "Hombo Shuzo’s Mars Shinshu Distillery sits nearly 800 metres up in the Japanese Alps, producing refined, crisp mountain single malts."
+  },
+  {
+    "id": "spirit-extreme-45",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Why is Guatemala’s Ron Zacapa famous for ageing its rums \"above the clouds\"?",
+    "options": [
+      "Cool 2,300 m altitude slows warehouse ageing",
+      "Its stills are powered solely by rainwater from cloud forests",
+      "Its rum is distilled in copper stills suspended above open fires",
+      "Its bottles are sealed with pressurised mountain air"
+    ],
+    "correctIndex": 0,
+    "tip": "Ageing at cool high altitude in Quetzaltenango slows evaporation and deepens Zacapa’s silky dried-fruit, honey, and spiced sherry-cask notes."
+  },
+  {
+    "id": "spirit-extreme-46",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "multi-select",
+    "prompt": "Select ALL rum producers widely celebrated for \"no added sugar\" (additive-free) traditional aged rum:",
+    "options": [
+      "Foursquare (Barbados)",
+      "Mount Gay (Barbados)",
+      "Appleton Estate (Jamaica)",
+      "Captain Morgan Spiced"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Barbados icons (Foursquare, Mount Gay) and Jamaica’s Appleton Estate bottle dry, unadulterated aged rums—ideal recommendations for Scotch and Bourbon drinkers."
+  },
+  {
+    "id": "spirit-extreme-47",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What makes Planteray (formerly Plantation) rums distinct in their maturation process?",
+    "options": [
+      "They are aged exclusively underwater in Caribbean reefs",
+      "Double ageing: Caribbean oak, then Cognac casks",
+      "They are fermented from pressed white Cognac grapes instead of cane",
+      "They are always bottled clear and unaged at 63% ABV"
+    ],
+    "correctIndex": 1,
+    "tip": "Maison Ferrand ships tropically aged Caribbean rums to France for secondary finishing in French Cognac oak, marrying tropical fruit with refined vanilla spice."
+  },
+  {
+    "id": "spirit-extreme-48",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which famous Barbados distillery, led by Master Distiller Richard Seale, is hailed by rum enthusiasts as the \"Pappy Van Winkle of rum\"?",
+    "options": [
+      "Havana Club",
+      "Flor de Caña",
+      "Foursquare",
+      "Brugal"
+    ],
+    "correctIndex": 2,
+    "tip": "Foursquare (maker of Doorly’s, R.L. Seale’s, and Exceptional Cask Series) crafts dry, zero-sugar, transparent Barbados rums prized by whisky lovers."
+  },
+  {
+    "id": "spirit-extreme-49",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which Trinidadian house—famous worldwide for its tiny paper-wrapped aromatic bitters—is also Trinidad’s major rum distillery?",
+    "options": [
+      "Peychaud’s",
+      "Fee Brothers",
+      "Campari",
+      "Angostura"
+    ],
+    "correctIndex": 3,
+    "tip": "House of Angostura crafts both iconic Angostura Bitters and smooth, lightly sweet Trinidadian column-still rums (like Angostura 1919 and 1824)."
+  },
+  {
+    "id": "spirit-extreme-50",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which Nicaraguan rum producer ages its dry, smooth rums naturally at the foot of the active San Cristóbal volcano?",
+    "options": [
+      "Flor de Caña",
+      "Ron Zacapa",
+      "Diplomatico",
+      "Santa Teresa"
+    ],
+    "correctIndex": 0,
+    "tip": "Flor de Caña is certified carbon-neutral and Fair Trade, producing clean, dry, zero-added-sugar Latin-style rums."
+  },
+  {
+    "id": "spirit-extreme-51",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What bottling strength does Pusser’s \"Gunpowder Proof\" Navy Rum use to honour traditional British Admiralty strength?",
+    "options": [
+      "40.0% ABV",
+      "54.5% ABV",
+      "63.0% ABV",
+      "37.5% ABV"
+    ],
+    "correctIndex": 1,
+    "tip": "At 54.5% ABV (95.5 British proof), Pusser’s Gunpowder Proof delivers rich Demerara treacle, dried fig, and bold maritime warmth."
+  },
+  {
+    "id": "spirit-extreme-52",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Unlike oak-only whisky ageing, what unique wood option do Brazilian Cachaça makers often use to add warm cinnamon and vanilla spice?",
+    "options": [
+      "Peated Scottish pine",
+      "Japanese Hinoki cypress",
+      "Native Brazilian woods such as Amburana",
+      "Charred Mexican agave stalks"
+    ],
+    "correctIndex": 2,
+    "tip": "Ageing Cachaça in native Brazilian Amburana (or Jequitibá) barrels imparts captivating gingerbread, cinnamon, and vanilla notes unlike any oak cask."
+  },
+  {
+    "id": "spirit-extreme-53",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which historic Jamaican estate in Trelawny Parish is legendary for wild-fermented, ultra-high-ester (\"funky\") pot-still rums?",
+    "options": [
+      "Mount Gay",
+      "Bacardí",
+      "Brugal",
+      "Hampden Estate"
+    ],
+    "correctIndex": 3,
+    "tip": "Hampden Estate’s dunder-rich, 100% pot-still rums burst with wild pineapple, overripe banana, and savoury spice—catnip for rum geeks."
+  },
+  {
+    "id": "spirit-extreme-54",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "match-pairs",
+    "prompt": "Match each Caribbean/Latin rum brand to its home country:",
+    "pairs": [
+      {
+        "left": "Brugal",
+        "right": "Dominican Republic"
+      },
+      {
+        "left": "Ron Zacapa",
+        "right": "Guatemala"
+      },
+      {
+        "left": "Diplomatico",
+        "right": "Venezuela"
+      }
+    ],
+    "tip": "Brugal (crisp, dry Dominican), Zacapa (lush Guatemalan high-altitude), and Diplomatico (velvety Venezuelan) cover the spectrum of Spanish-heritage rums."
+  },
+  {
+    "id": "spirit-extreme-55",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which Mexican state produces the vast majority (over 85%) of the world’s Mezcal?",
+    "options": [
+      "Jalisco",
+      "Oaxaca",
+      "Yucatán",
+      "Sinaloa"
+    ],
+    "correctIndex": 1,
+    "tip": "While Jalisco is the heartland of Tequila, mountainous Oaxaca is the cultural capital of artisanal Mezcal."
+  },
+  {
+    "id": "spirit-extreme-56",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "On a Tequila bottle, what is a \"Joven\" (or \"Gold\") Tequila?",
+    "options": [
+      "A Tequila aged for at least 5 years in new French oak",
+      "A smoky Mezcal blended with Blue Weber agave",
+      "Blanco + aged Tequila (or caramel in Mixtos)",
+      "A Tequila distilled exclusively from young 2-year-old agaves"
+    ],
+    "correctIndex": 2,
+    "tip": "Watch out on the shelf: cheap Mixto \"Gold\" Tequila is often unaged spirit tinted with caramel, whereas quality 100% Agave Joven blends crisp Blanco with a splash of Reposado/Añejo."
+  },
+  {
+    "id": "spirit-extreme-57",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Why are rare wild-agave Mezcals (such as Tobalá or Tepeztate) far more expensive than everyday Espadín Mezcal?",
+    "options": [
+      "They must be aged 15 years in imported Spanish sherry casks",
+      "They can only be distilled once every decade by government decree",
+      "They are bottled strictly at 70% ABV cask strength",
+      "Wild agaves take 12–25+ years to mature and yield very little juice"
+    ],
+    "correctIndex": 3,
+    "tip": "Cultivated Espadín matures in ~7–8 years, whereas tiny mountain Tobalá or cliff-growing Tepeztate can take 15–25+ years before a single harvest."
+  },
+  {
+    "id": "spirit-extreme-58",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What is \"Mezcal Ancestral\" distinguished by during its distillation step?",
+    "options": [
+      "Distilling in traditional clay pots rather than copper or steel stills",
+      "Ageing underground in buried glass bottles for ten years",
+      "Adding a roasted agave worm to every single bottle",
+      "Distilling exclusively from Blue Weber agave in Jalisco"
+    ],
+    "correctIndex": 0,
+    "tip": "Clay-pot (\"ancestral\") distillation imparts an unmistakable earthy, mineral texture that copper stills cannot replicate."
+  },
+  {
+    "id": "spirit-extreme-59",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "true-false",
+    "prompt": "True or False: Putting a worm (gusano) inside a Tequila bottle is an authentic centuries-old Tequila quality tradition.",
+    "correctAnswer": false,
+    "tip": "False! Tequila regulations actually FORBID worms in Tequila; the gusano was a 1950s marketing gimmick used exclusively in certain commercial Mezcals."
+  },
+  {
+    "id": "spirit-extreme-60",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "match-pairs",
+    "prompt": "Match each traditional Mexican spirit to its plant base:",
+    "pairs": [
+      {
+        "left": "Tequila",
+        "right": "Blue Weber agave only"
+      },
+      {
+        "left": "Mezcal",
+        "right": "Many agave varieties (often Espadín)"
+      },
+      {
+        "left": "Sotol",
+        "right": "Desert Spoon (Dasylirion) plant"
+      }
+    ],
+    "tip": "Sotol (from Chihuahua in northern Mexico) isn’t technically an agave at all—it’s distilled from the wild Desert Spoon plant, tasting grassy, bright, and gently smoky."
+  },
+  {
+    "id": "spirit-extreme-61",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "odd-one-out",
+    "prompt": "Three of these are among Cognac’s famous \"Big Four\" houses, while one is a historic Armagnac producer. Spot the odd one out.",
+    "options": [
+      "Hennessy",
+      "Rémy Martin",
+      "Janneau",
+      "Martell"
+    ],
+    "correctIndex": 2,
+    "tip": "Cognac’s Big Four are Hennessy, Rémy Martin, Martell, and Courvoisier; Janneau (founded 1851) is one of the oldest great Armagnac houses."
+  },
+  {
+    "id": "spirit-extreme-62",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which of Cognac’s \"Big Four\" houses is famous for distilling clear wines (without yeast lees) and showcasing floral Borderies eaux-de-vie?",
+    "options": [
+      "Martell",
+      "Hennessy",
+      "Courvoisier",
+      "Rémy Martin"
+    ],
+    "correctIndex": 0,
+    "tip": "Founded in 1715 (oldest of the Big Four), Martell’s clear-wine distillation and Borderies focus give it a signature silky, floral, stone-fruit elegance."
+  },
+  {
+    "id": "spirit-extreme-63",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "match-pairs",
+    "prompt": "Match each clear, unsweetened European fruit eau-de-vie to its fruit:",
+    "pairs": [
+      {
+        "left": "Kirsch (Kirschwasser)",
+        "right": "Dark morello cherries"
+      },
+      {
+        "left": "Poire Williams",
+        "right": "Ripe Williams pears"
+      },
+      {
+        "left": "Framboise",
+        "right": "Fresh red raspberries"
+      }
+    ],
+    "tip": "Unlike sweet fruit liqueurs, Alsatian and German eaux-de-vie are crystal-clear, bone-dry (~40%–45% ABV) fruit brandies packed with pure fruit perfume."
+  },
+  {
+    "id": "spirit-extreme-64",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Why is Armagnac far more likely than Cognac to be sold as a single-year \"Vintage\" bottle (such as 1985 or 1998)?",
+    "options": [
+      "Armagnac is legally forbidden from blending different years",
+      "Small single-estate Gascony producers prize distinct harvest-year character",
+      "Armagnac grapes can only be harvested once every five years",
+      "Cognac must always be bottled within 12 months of harvest"
+    ],
+    "correctIndex": 1,
+    "tip": "While Cognac excels at consistent multi-vintage house blends, vintage Armagnac is a killer upsell for guests celebrating a birth year or anniversary."
+  },
+  {
+    "id": "spirit-extreme-65",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which French oak forest supplies wide-grained, tannic barrels prized in Cognac for bold vanilla and spice extraction?",
+    "options": [
+      "Sherwood Forest",
+      "Black Forest",
+      "Limousin Forest",
+      "Bordeaux Pines"
+    ],
+    "correctIndex": 2,
+    "tip": "Cognac coopers balance wide-grained Limousin oak (bold colour, tannin, and vanilla) with tight-grained Tronçais oak (delicate, slow-ageing elegance)."
+  },
+  {
+    "id": "spirit-extreme-66",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "How does Normandy’s \"Calvados Domfrontais\" differ from standard apple-only Calvados?",
+    "options": [
+      "It must contain at least 30% pears (perry) alongside apples",
+      "It is distilled exclusively from white Chardonnay grapes",
+      "It is infused with sweet honey and bottled at 20% ABV",
+      "It is never aged in oak barrels before bottling"
+    ],
+    "correctIndex": 0,
+    "tip": "High pear content gives Calvados Domfrontais a lifted, bright, floral fruitiness alongside crisp apple spice."
+  },
+  {
+    "id": "spirit-extreme-67",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "odd-one-out",
+    "prompt": "Three of these are classic French grape-brandy regions or styles, while one is a Greek amber spirit blended with sweet Muscat wine. Spot the odd one out.",
+    "options": [
+      "Metaxa",
+      "Cognac",
+      "Armagnac",
+      "Marc de Bourgogne"
+    ],
+    "correctIndex": 0,
+    "tip": "Greek Metaxa marries aged wine distillates with sweet Samos Muscat wine and Mediterranean botanicals (including rose petals)—smooth, honeyed, and distinct from dry French brandy."
+  },
+  {
+    "id": "spirit-extreme-68",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "multi-select",
+    "prompt": "Select ALL classic Pisco styles recognised in Peru:",
+    "options": [
+      "Puro (single grape variety)",
+      "Acholado (blend of grape varieties)",
+      "Mosto Verde (distilled from partially fermented must)",
+      "Añejo (aged 5 years in charred oak)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "tip": "Peruvian Pisco is never oak-aged: Puro highlights one grape, Acholado blends several, and velvety Mosto Verde distils partially fermented grape juice."
+  },
+  {
+    "id": "spirit-extreme-69",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What is \"Pineau des Charentes\", often served chilled as an aperitif alongside Cognac?",
+    "options": [
+      "A dry sparkling white wine from Normandy",
+      "A 55% ABV cask-strength vintage Cognac",
+      "A bitter herbal amaro made from pine needles",
+      "Fresh grape juice fortified with young Cognac eau-de-vie"
+    ],
+    "correctIndex": 3,
+    "tip": "Legend says a winemaker accidentally poured grape must into a Cognac-soaked barrel in 1589—creating sweet, luscious Pineau des Charentes (~17% ABV)."
+  },
+  {
+    "id": "spirit-extreme-70",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which unusual vegetable forms the signature bittersweet base ingredient of the Italian aperitif Cynar?",
+    "options": [
+      "Artichoke leaves",
+      "Roasted beetroot",
+      "Fennel bulbs",
+      "Green celery"
+    ],
+    "correctIndex": 0,
+    "tip": "Cynar (16.5% ABV) blends artichoke leaves with 13 herbs and plants—it tastes gently bittersweet, earthy, and caramel-herbal rather than vegetal."
+  },
+  {
+    "id": "spirit-extreme-71",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "In Italian bar tradition, what does serving Sambuca \"con la mosca\" (\"with the fly\") mean?",
+    "options": [
+      "Serving it warm over crushed ice and lemon zest",
+      "Floating three roasted coffee beans for health, wealth, and happiness",
+      "Chilling the glass with a splash of dry white vermouth",
+      "Garnishing the rim with coarse sea salt and star anise"
+    ],
+    "correctIndex": 1,
+    "tip": "Chewing a roasted coffee bean while sipping sweet Sambuca balances the intense aniseed sweetness with crisp espresso bitterness."
+  },
+  {
+    "id": "spirit-extreme-72",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What is the signature botanical behind the bright yellow French bittersweet aperitif Suze?",
+    "options": [
+      "Sorrento lemon zest",
+      "Wild blackthorn sloes",
+      "Alpine gentian root",
+      "Crushed star anise"
+    ],
+    "correctIndex": 2,
+    "tip": "Earthy, intensely bitter gentian root gives Suze (15%–20% ABV) its vivid golden hue and bracing, palate-awakening bitterness."
+  },
+  {
+    "id": "spirit-extreme-73",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What kind of drink is Lillet (Blanc or Rosé), crafted in Podensac near Bordeaux?",
+    "options": [
+      "A dry 40% ABV French botanical gin",
+      "An aged Cognac blended with sweet orange peel",
+      "A high-strength alpine herbal digestif",
+      "A French aromatised fortified wine infused with citrus and cinchona"
+    ],
+    "correctIndex": 3,
+    "tip": "Like Martini vermouth, Lillet (~17% ABV) is a wine-based aperitif—always keep opened bottles chilled in the fridge so they stay crisp and floral."
+  },
+  {
+    "id": "spirit-extreme-74",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "true-false",
+    "prompt": "True or False: Modern legal Absinthe causes hallucinations because of high levels of thujone from wormwood.",
+    "correctAnswer": false,
+    "tip": "False! That 19th-century myth was fuelled by cheap adulterated spirits and high ABV (~55%–70%)—modern absinthe is simply a strong, anise-fennel-wormwood spirit."
+  },
+  {
+    "id": "spirit-extreme-75",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "match-pairs",
+    "prompt": "Match each famous European liqueur to its signature flavour:",
+    "pairs": [
+      {
+        "left": "Italicus",
+        "right": "Calabrian bergamot citrus"
+      },
+      {
+        "left": "Galliano L’Autentico",
+        "right": "Sweet vanilla, anise & alpine herbs"
+      },
+      {
+        "left": "Crème de Cassis",
+        "right": "Rich Burgundy blackcurrant"
+      }
+    ],
+    "tip": "Italicus shines bright bergamot, tall-bottle Galliano brings golden vanilla-anise, and Dijon’s Crème de Cassis delivers luscious blackcurrant."
+  },
+  {
+    "id": "spirit-extreme-76",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What does the Latin abbreviation \"D.O.M.\" on a bottle of French herbal liqueur Bénédictine stand for?",
+    "options": [
+      "Distillerie Originale de Marseille",
+      "Deo Optimo Maximo (\"To God, most good, most great\")",
+      "Domaine d’Orléans Monastique",
+      "Doux Orange et Miel"
+    ],
+    "correctIndex": 1,
+    "tip": "Crafted in Fécamp, Normandy with 27 herbs and spices, Bénédictine (40% ABV) is luscious, honeyed, saffron-kissed, and warming."
+  },
+  {
+    "id": "spirit-extreme-77",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "Which Italian bitter digestif family includes Averna (Sicily), Montenegro (Bologna), and Ramazzotti (Milan)?",
+    "options": [
+      "Grappa",
+      "Vermouth",
+      "Amaro",
+      "Rosolio"
+    ],
+    "correctIndex": 2,
+    "tip": "\"Amaro\" means bitter in Italian—Averna is rich and cola-caramel, Montenegro is floral and citrusy, and Ramazzotti leans warm orange-root spice."
+  },
+  {
+    "id": "spirit-extreme-78",
+    "category": "spirits",
+    "level": "extreme",
+    "type": "odd-one-out",
+    "prompt": "Three of these are high-strength (~40%–55% ABV) herbal/anise spirits or liqueurs, while one is a low-ABV (~11%) bright orange aperitif. Spot the odd one out.",
+    "options": [
+      "Green Chartreuse",
+      "Aperol",
+      "Bénédictine",
+      "Fernet-Branca"
+    ],
+    "correctIndex": 1,
+    "tip": "Aperol sits at a gentle 11% ABV in the UK, whereas Fernet-Branca (39%), Bénédictine (40%), and Green Chartreuse (55%) pack serious spirit strength."
+  },
+  {
+    "id": "spirit-extreme-79",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "How many botanicals are macerated in German herbal liqueur Jägermeister, and what does its famous stag-with-cross logo honour?",
+    "options": [
+      "12 alpine roots; honours Bavarian mountain brewers",
+      "56 botanicals; honours Saint Hubert of hunters",
+      "130 secret herbs; honours French Carthusian monks",
+      "27 coastal spices; honours North Sea sailors"
+    ],
+    "correctIndex": 1,
+    "tip": "Jägermeister (\"Master Hunter\", 35% ABV) macerates 56 botanicals in Wolfenbüttel, Germany and rests in oak vats for a full year—serve well chilled."
+  },
+  {
+    "id": "spirit-extreme-80",
+    "category": "spirits",
+    "level": "extreme",
+    "prompt": "What gives Italian Luxardo Maraschino its distinctive dry, nutty cherry flavour rather than syrupy sweet cherry taste?",
+    "options": [
+      "Blending dark rum with artificial cherry essence",
+      "Ageing sweet cherries in heavily charred bourbon barrels",
+      "Macerating bitter Seville orange peels with dark sugar",
+      "Distilling sour Marasca cherries with their pits"
+    ],
+    "correctIndex": 3,
+    "tip": "Distilling both fruit and crushed pits (then resting in Finnish ash wood so it stays crystal clear) gives Luxardo Maraschino its signature dry, floral marzipan-cherry finish."
+  }
+]
